@@ -437,15 +437,15 @@ const download = page({
         <p>Both programs are code-signed by <strong>Central PC Service Bt.</strong> with a Microsoft-trusted code-signing certificate (Microsoft Trusted Signing). Windows verifies that signature before it runs the file.</p>
         <ul>
           <li>Publisher as Windows shows it: <strong>Central PC Service Bt.</strong></li>
-          <li>Certificate issued by: Microsoft (Microsoft ID Verified CS EOC CA 03)</li>
-          <li>The signature covers the whole file — a modified or repacked download shows as unsigned or invalid.</li>
+          <li>Certificate issued by: Microsoft (Microsoft Trusted Signing)</li>
+          <li>Any modification to the executable invalidates the signature - a modified or repacked download shows as unsigned or invalid.</li>
         </ul>
       </article>
       <article class="card prose-card"><h2>Check it yourself</h2>
         <ul>
           <li><strong>Windows:</strong> right-click the .exe → Properties → Digital Signatures — the signer should be Central PC Service Bt.</li>
-          <li><strong>PowerShell:</strong> <code>Get-AuthenticodeSignature .\<i>file</i>.exe</code> — <code>Status</code> should be <code>Valid</code>.</li>
-          <li><strong>SHA-256:</strong> compare the hash shown on this page with <code>Get-FileHash <i>file</i> -Algorithm SHA256</code>.</li>
+          <li><strong>PowerShell:</strong> <code>Get-AuthenticodeSignature .\\<i>file</i>.exe</code> — <code>Status</code> should be <code>Valid</code>.</li>
+          <li><strong>SHA-256:</strong> compare the hash shown on this page with <code>Get-FileHash .\\<i>file</i>.exe -Algorithm SHA256</code>.</li>
         </ul>
       </article>
     </div>

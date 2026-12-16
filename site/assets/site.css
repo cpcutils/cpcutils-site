@@ -172,6 +172,7 @@ a:hover{color:var(--accent-text)}
 .dl-meta div{background:var(--input);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px}
 .dl-meta dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-dim);margin-bottom:5px}
 .dl-meta dd{margin:0;color:var(--text)}
+.dl-sha{word-break:break-all;font-size:.8rem;line-height:1.45}
 .hint{font-size:.86rem;color:var(--text-dim)}
 .download-card .hint{margin-top:14px}
 

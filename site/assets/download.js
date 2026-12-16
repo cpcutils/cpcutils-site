@@ -23,8 +23,9 @@
         var m = decodeJwt(j.token);
         setText(card, '.dl-version', m.version || '—');
         setText(card, '.dl-date', m.released || '—');
-        setText(card, '.dl-size', fmtSize(m.size || m.exe_size));
-        setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || 'shown in the package');
+        var useExe = !!(m.exe_url && m.exe_size);
+        setText(card, '.dl-size', fmtSize(useExe ? m.exe_size : (m.size || m.exe_size)));
+        setText(card, '.dl-sha', useExe ? (m.exe_sha256 || '') : (m.sha256 || m.exe_sha256 || 'shown in the package'));
         var btn = card.querySelector('.dl-btn');
         var url = m.exe_url || m.download_url;
         if (btn && url) { btn.href = url; btn.textContent = 'Download ' + m.version; }
