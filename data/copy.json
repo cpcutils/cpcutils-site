@@ -657,19 +657,37 @@
       },
       "quicksearch": {
         "h": "Ctrl+Q — the Beacon",
-        "sub": "One box for tools, the Start menu, math and the command line.",
-        "p": "Press Ctrl+Q anywhere and the Beacon opens over the bench. It looks in your tool list, your virtual folders and the Windows Start menu at once — type a sum and the answer is the first row.",
+        "sub": "One box for tools, the Start menu, math, settings and the command line — the feature we reach for most.",
+        "p": "Press Ctrl+Q anywhere and the Beacon opens over the bench, whatever the launcher is doing. It looks in your tool list, your virtual folders and the Windows Start menu at once. Type a few letters, read the result, press Enter.",
         "items": [
-          "Your tools, virtual folders and Start menu apps in one list — up to six results, plus the web row.",
-          "Type a calculation: the result is the first row, Enter copies the number to the clipboard.",
-          "Start the line with > — 251 built-in command templates in your language, your own commands in commands.txt.",
-          "Paths like X:\\ or \\\\server\\share, and Settings pages like windows update or display, open directly.",
+          "Your tools, virtual folders and Start menu apps in one ranked list — up to six results, plus the web row.",
+          "The Windows language decides by name, and the English file name stays as an alias: szamitogep and computer both find Számítógép-kezelés.",
+          "Monogram search: tc finds Total Commander, hds finds Hard Disk Sentinel.",
+          "Type a sum and the answer is the first row — Enter copies the number.",
+          "Type > for command mode: 251 built-in templates in your language, plus your own commands.txt.",
+          "Paths, Settings pages and built-in tools: X:\\ or \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
           "Enter runs, Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
         ],
+        "cards": [
+          { "h": "One list, three sources", "p": "Profile items, virtual folders, and the programs Windows knows about — Start menu shortcuts of the current and all users, Store apps and App Paths entries. The index is built in the background at startup: a fraction of a second, no admin rights, nothing written to disk." },
+          { "h": "Localized names, English aliases", "p": "A program shows under its Windows language name and keeps the English file name as an alias. calc and szamologep both find the Calculator; szamitogep and computer both find Számítógép-kezelés." },
+          { "h": "Monogram search", "p": "The initials of the words (and CamelCase parts) work as a short alias: tc finds Total Commander, hds finds Hard Disk Sentinel — two characters, no spaces." },
+          { "h": "Ranked by the match", "p": "Exact name, then starts with, then a word inside the name, then the alias — a better name match beats a path match, and on equal fit your own profile entry stays ahead of a Start menu entry." },
+          { "h": "A calculator in the box", "p": "Any arithmetic expression answers on the first row: + - * / ^, parentheses, %, sqrt(), round(), abs(). Enter copies the plain number to the clipboard." },
+          { "h": "Command mode: >", "p": "Start the line with > and the window lists command lines instead of programs — 251 built-in templates in the interface language, plus your own commands.txt next to the launcher. Enter runs in cmd /k, Shift+Enter as administrator, Ctrl+Enter opens PowerShell." },
+          { "h": "Paths, Settings, built-in tools", "p": "Type X:\\ or \\\\server\\share or %windir% and it becomes the first row. windows update, display, bluetooth open the right Settings page. Short names like cmd, powershell, regedit, services, diskmgmt, devmgmt, msconfig start the tool." },
+          { "h": "Network addresses", "p": "The machine's adapters are listed with their IP and MAC address; virtual ones are marked. Enter copies the IP, Shift+Enter the MAC, Ctrl+Enter both." },
+          { "h": "Learns from use", "p": "The launcher remembers what you launch and which query led to it (usage.dat next to the exe). Used often? The result moves ahead; the matched part is highlighted in the row." },
+          { "h": "Private search, same in WinPE", "p": "On the web row, Shift+Enter opens the search in a private browser window. In WinPE there is no Start menu: the Beacon searches the profile and its folders, and the web row stays." }
+        ],
         "img": "launcher-search-startmenu.webp",
-        "alt": "The Beacon quick search window over the desktop: Start menu results, Settings pages, the web row and the keycap hints under the list",
+        "alt": "The Beacon over the desktop: Start menu results, Settings pages, the web row and the keycaps under the list",
         "img2": "launcher-search-calc.webp",
-        "alt2": "A calculation in the quick search: 150+80*3/2 = 270 as the first row"
+        "alt2": "A calculation in the Beacon: 150+80*3/2 = 270 as the first row",
+        "img3": "launcher-search-profile.webp",
+        "alt3": "The Beacon with matches from the profile and from the Start menu; each row shows where it comes from",
+        "cap3": "Each row shows where it comes from: the target path for a profile item, Start menu: … for a Windows program.",
+        "docs": { "label": "Beacon in the docs", "href": "/docs/launcher/en/04-search.html" }
       },
       "features": {
         "h": "The parts you use every day",

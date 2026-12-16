@@ -366,12 +366,15 @@ function productPage(id) {
       <div class="reveal"><h2>${esc(c.spotlight2.h)}</h2><p>${esc(c.spotlight2.p)}</p>${link(c.spotlight2.link)}</div>
     </div></section>` : '';
 
-  const quicksearch = c.quicksearch ? `<section class="section"><div class="wrap">
+  const quicksearch = c.quicksearch ? `<section class="section" id="beacon"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(c.quicksearch.h)}</h2>${c.quicksearch.sub ? `<p class="section-sub reveal">${esc(c.quicksearch.sub)}</p>` : ''}</div>
       <div class="split">
         <div class="qs-shots">${zoom(c.quicksearch, true)}${c.quicksearch.img2 ? zoom({ img: c.quicksearch.img2, alt: c.quicksearch.alt2 }, true) : ''}</div>
         <div class="reveal"><p class="qs-lead">${esc(c.quicksearch.p)}</p><ul class="ticks">${c.quicksearch.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>
       </div>
+      ${c.quicksearch.cards ? `<div class="qs-cards">${c.quicksearch.cards.map(x => `<article class="card prose-card reveal"><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p></article>`).join('')}</div>` : ''}
+      ${c.quicksearch.img3 ? `<figure class="qs-fig reveal">${zoom({ img: c.quicksearch.img3, alt: c.quicksearch.alt3 }, true)}${c.quicksearch.cap3 ? `<figcaption>${esc(c.quicksearch.cap3)}</figcaption>` : ''}</figure>` : ''}
+      ${c.quicksearch.docs ? `<p class="qs-docs">${link(c.quicksearch.docs)}</p>` : ''}
     </div></section>` : '';
 
   const galleryImgs = c.gallery ? (c.gallery.items || (c.gallery.img ? [c.gallery] : [])) : [];

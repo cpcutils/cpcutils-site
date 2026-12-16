@@ -143,6 +143,12 @@ a:hover{color:var(--accent-text)}
 .split img{width:100%;border-radius:12px;border:1px solid var(--border);box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .qs-shots{display:grid;gap:16px}
 .qs-lead{margin:0 0 14px;color:var(--text-soft)}
+.qs-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:32px}
+.qs-cards h3{margin:0 0 6px;font-size:1.02rem}
+.qs-cards p{margin:0;color:var(--text-soft);font-size:.93rem;line-height:1.5}
+.qs-fig{margin:32px auto 0;max-width:760px}
+.qs-fig figcaption{font-size:.86rem;color:var(--text-dim);padding:8px 4px 0;text-align:center}
+.qs-docs{margin-top:20px}
 
 /* tabs gallery */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
