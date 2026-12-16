@@ -126,7 +126,7 @@ function footer() {
   <div class="wrap footer-inner">
     <div class="foot-brand">
       <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">CPC Utils</span></a>
-      <p class="foot-note">Portable Windows tools that just run.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · Registered office: 7632 Pécs, Anikó u. 12. · Workshop: 7632 Pécs, Nagy Imre út 32. · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
+      <p class="foot-note">Portable Windows tools that just run. Built in Pécs, Hungary.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · Registered office: 7632 Pécs, Anikó u. 12. · Workshop: 7632 Pécs, Nagy Imre út 32. · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
     </div>
     ${cols}
   </div>
@@ -378,7 +378,8 @@ function productPage(id) {
     </div></section>` : '';
 
   const closing = c.closing ? `<section class="section section-alt"><div class="wrap split">
-      <div class="reveal"><h2>${esc(c.closing.h)}</h2><p>${esc(c.closing.p)}</p>${link(c.closing.link)}</div>
+      <div class="reveal"><h2>${esc(c.closing.h)}</h2><p>${esc(c.closing.p)}</p>${link(c.closing.link)}
+        <p class="hint" style="margin-top:14px">Built and supported in Pécs, Hungary — support in English and Hungarian.</p></div>
     </div></section>` : '';
 
   const faqBlock = c.faq ? `<section class="section"><div class="wrap">
@@ -538,12 +539,12 @@ write('changelog.html', page({
 
 write('about.html', page({
   title: 'About — CPC Utils',
-  description: 'CPC Utils is the software brand of Central PC Service Bt., a computer and laptop repair shop in Pécs, Hungary, working on real machines since 2013.',
+  description: 'CPC Utils is the software brand of Central PC Service Bt., a Hungarian computer and laptop repair shop in Pécs, working on real machines since 2013.',
   canonical: SITE + '/about',
   content: `<section class="page-head"><div class="wrap"><h1>Built on a service bench, not in a marketing department</h1>
-  <p class="lead">CPC Utils is the software brand of Central PC Service Bt., a computer and laptop repair shop in Pécs, Hungary — repairing, building and deploying real machines since 2013.</p></div></section>
+  <p class="lead">CPC Utils is the software brand of Central PC Service Bt., a Hungarian computer and laptop repair shop in Pécs — repairing, building and deploying real machines since 2013.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>Who we are</h2><p><strong>Central PC</strong> has been repairing and building computers in Pécs since 2013, at the same shop: 7632 Pécs, Nagy Imre út 32. (entrance from Melinda utca). The company behind it, <strong>Central PC Service Bt.</strong>, was registered in 2016; its registered seat is in Pécs. The shop was founded by senior IT specialists, and the workshop is still the centre of everything we do.</p>
+    <article class="card prose-card"><h2>Who we are</h2><p><strong>Central PC</strong> has been repairing and building computers in Pécs since 2013, at the same shop: 7632 Pécs, Nagy Imre út 32. (entrance from Melinda utca). The company behind it, <strong>Central PC Service Bt.</strong>, is a Hungarian limited partnership registered in 2016; its registered seat is in Pécs. The shop was founded by senior IT specialists, and the workshop is still the centre of everything we do.</p>
     <p>Our background reaches beyond the shop: broadcast media and radio (Pécs TV &amp; Radio), server operations (InfoComplex ServerPark) and decades of practical IT infrastructure work. That mix — hardware repair, servers, imaging, networks — is where these tools come from.</p>
     <p>More about the shop and its services: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a>.</p></article>
     <article class="card prose-card"><h2>Why these tools exist</h2><p>Every program here started as an internal utility. We needed a reliable way to turn a folder into a self-extracting package, and a launcher that carries the same tool list from Windows into WinPE. The first versions lived on our service sticks; when partners and customers kept asking for them, we polished, packaged and released them.</p>
@@ -573,6 +574,7 @@ write('about.html', page({
     </article>
     <article class="card prose-card"><h2>Questions or feedback</h2>
       <p>Write to us in English or Hungarian — see <a href="/contact">contact</a>. Bug reports with the program version, your Windows version and the build log are usually enough to reproduce a problem.</p>
+      <p>Built and supported in Hungary — a small Hungarian team, in Pécs.</p>
       <p><a class="btn btn-ghost" href="/contact">Contact ${icon('arrow-right', 15)}</a></p>
     </article>
   </div></section>`
