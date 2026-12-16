@@ -28,8 +28,11 @@ const appOf = (name) => products.products.find(x => x.name === name) || null;
 // 2026-12-16: a help-oldalakon nincs navigáció a webre (a help fejlécben üres a hely)
 const docNav = (html) => {
   const links = '<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs">Docs</a>';
-  if (/<a class="lang"[^>]*>[^<]*<\/a>/.test(html)) return html.replace(/<a class="lang"[^>]*>[^<]*<\/a>/, links);
-  return html.replace('</header>', '  ' + links + '\n</header>');
+  const style = '<style>/* docnav */header.top a.lang{color:#8B7BFF;border-color:#5B4BC4}header.top a.lang:hover{color:#fff;background:#232323}</style>\n';
+  if (/<a class="lang"[^>]*>[^<]*<\/a>/.test(html)) html = html.replace(/<a class="lang"[^>]*>[^<]*<\/a>/, links);
+  else html = html.replace('</header>', '  ' + links + '\n</header>');
+  if (!html.includes('/* docnav */')) html = html.replace('</head>', style + '</head>');
+  return html;
 };
 
 const ICONS = {
