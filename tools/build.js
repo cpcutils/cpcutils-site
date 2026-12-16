@@ -25,6 +25,12 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replac
 const SITE = 'https://cpcutils.com';
 const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="" loading="lazy">` : '';
 const appOf = (name) => products.products.find(x => x.name === name) || null;
+// 2026-12-16: a help-oldalakon nincs navigáció a webre (a help fejlécben üres a hely)
+const docNav = (html) => {
+  const links = '<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs">Docs</a>';
+  if (/<a class="lang"[^>]*>[^<]*<\/a>/.test(html)) return html.replace(/<a class="lang"[^>]*>[^<]*<\/a>/, links);
+  return html.replace('</header>', '  ' + links + '\n</header>');
+};
 
 const ICONS = {
   'package-plus': 'M12 3l9 5v8l-9 5-9-5V8l9-5zm0 2.3L5 9.1v6.8l7 3.9 7-3.9V9.1l-7-3.8zM11 9h2v3h3v2h-3v3h-2v-3H8v-2h3V9z',
@@ -578,7 +584,7 @@ function buildDocs() {
   while ((m = re.exec(idx))) chapters.push({ href: m[1], n: m[2], title: m[3] });
   for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html'))) {
     let html = fs.readFileSync(path.join(en, f), 'utf8');
-    html = html.replace(/<a class="lang" href="\.\.\/hu\/[^"]*">[^<]*<\/a>/, '<a class="lang" href="/docs">&larr; CPC Utils Docs</a>');
+    html = docNav(html);
     if (!/rel="canonical"/.test(html)) html = html.replace('</head>', `<link rel="canonical" href="${SITE}/docs/en/${f.replace(/\.html$/, '')}">\n</head>`);
     write('docs/en/' + f, html);
   }
@@ -608,7 +614,7 @@ function buildLauncherDocs() {
   while ((mm = re.exec(idx))) list.push({ href: mm[1], n: mm[2], title: mm[3] });
   for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html'))) {
     let html = fs.readFileSync(path.join(en, f), 'utf8');
-    html = html.replace(/<a class="lang" href="\.\.\/(hu|en)\/[^"]*">[^<]*<\/a>/, '<a class="lang" href="/docs">&larr; CPC Utils Docs</a>');
+    html = docNav(html);
     if (!/rel="canonical"/.test(html)) html = html.replace('</head>', '<link rel="canonical" href="' + SITE + '/docs/launcher/en/' + f.replace(/\.html$/, '') + '">\n</head>');
     write('docs/launcher/en/' + f, html);
   }
