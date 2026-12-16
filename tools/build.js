@@ -131,7 +131,7 @@ ${nav(active)}
 ${content}
 </main>
 ${footer()}
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><button class="lb-close" id="lb-close" aria-label="Close">${icon('x', 20)}</button><img id="lb-img" alt=""></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged screenshot"><button class="lb-close" id="lb-close" aria-label="Close">${icon('x', 20)}</button><button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">&#8592;</button><button class="lb-nav lb-next" id="lb-next" aria-label="Next image">&#8594;</button><figure class="lb-fig"><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure><div class="lb-count" id="lb-count"></div></div>
 <script src="/assets/app.js?v=${BUILDV}" defer></script>
 ${scripts}
 </body>
@@ -236,12 +236,20 @@ const home = page({
 <section class="section" id="gallery">
   <div class="wrap">
     <div class="section-head"><h2 class="reveal">${esc(copy.home.gallery.h)}</h2><p class="section-sub reveal">${esc(copy.home.gallery.sub)}</p></div>
-    ${[['builder', 'CPC 7z SFX Builder'], ['launcher', 'CPC MInst Launcher']].map(([k, nm]) => `<div class="gallery-block">
-      <h3 class="with-ico">${appImg(appOf(nm))}<span>${esc(nm)}</span></h3>
-      <div class="gal-grid">${copy.home.gallery[k].map(g => `<figure class="gal-item reveal"><div class="zoomwrap" data-zoom="${esc(g.src)}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="${esc(g.src)}?v=${BUILDV}" alt="${esc(g.alt)}" loading="lazy"></div><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
-    </div>`).join('')}
+    <div class="gallery-cards">
+    ${[['builder', 'CPC 7z SFX Builder'], ['launcher', 'CPC MInst Launcher']].map(([k, nm]) => {
+      const items = copy.home.gallery[k];
+      const first = items[0];
+      const cover = copy.home.gallery[k + 'Cover'] || first.src;
+      return `<figure class="gallery-item reveal">
+        <button type="button" class="gallery-box" data-gallery="${k}" aria-label="Open the ${esc(nm)} screenshot gallery"><img src="${esc(cover)}?v=${BUILDV}" alt="${esc(nm)} screenshot" loading="lazy"><span class="gallery-pill">${items.length} screenshots</span></button>
+        <figcaption class="gallery-cap"><span class="gallery-title with-ico">${appImg(appOf(nm))}<span>${esc(nm)}</span></span><span class="gallery-desc">${esc(copy.home.gallery[k + 'Desc'])}</span><span class="gallery-sub">${esc(copy.home.gallery.click)}</span></figcaption>
+      </figure>`;
+    }).join('')}
+    </div>
   </div>
 </section>
+<script type="application/json" id="gallery-data">${JSON.stringify(Object.fromEntries(['builder', 'launcher'].map(k => [k, copy.home.gallery[k].map(g => ({ src: g.src + '?v=' + BUILDV, alt: g.alt, caption: g.caption }))])))}</script>
 
 <section class="section section-alt" id="faq">
   <div class="wrap">

@@ -796,7 +796,12 @@
     },
     "gallery": {
       "h": "Screenshots",
-      "sub": "A few screens from both programs. Click any image to open it full size.",
+      "sub": "Two galleries, one per program. Click a box to browse all screens at full size.",
+      "click": "Click to open the gallery",
+      "builderCover": "/assets/img/hero-progress.png",
+      "launcherCover": "/assets/img/launcher-main.png",
+      "builderDesc": "From source to finished package: the source tab, installer mode, the live build log and the check that proves the package is intact.",
+      "launcherDesc": "Grouped tools, quick search, profiles and the item editor - the launcher's everyday screens, from Windows to WinPE.",
       "builder": [
         { "src": "/docs/assets/img/en/04-source.png", "alt": "The Source tab with a selected archive and the validation list", "caption": "Source: archive or folder, validated before the build" },
         { "src": "/docs/assets/img/en/08-installer.png", "alt": "The Installer tab", "caption": "Installer mode: shortcuts, uninstall entry, UAC" },
