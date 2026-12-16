@@ -308,4 +308,4 @@ a:hover{color:var(--accent-text)}
 .prose-card p:last-child{margin-top:auto;margin-bottom:0}
 
 .with-ico{display:flex;align-items:center;gap:.45em}
-.name-ico{height:1em;width:1em;border-radius:.22em;flex:0 0 auto;box-shadow:0 0 0 1px var(--border)}
+.name-ico{height:1.3em;width:1.3em;border-radius:.28em;flex:0 0 auto;box-shadow:0 0 0 1px var(--border)}
