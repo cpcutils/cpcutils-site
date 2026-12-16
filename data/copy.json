@@ -107,8 +107,8 @@
   "pricing": {
     "h1": "Pricing",
     "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a lifetime PRO licence in three tiers - the same PRO access in each.",
-    "howto": "Checkout is not live yet. To buy a licence today, write to support@cpcutils.com with the product name and your company details. You will get the key and the invoice by email, usually the same day.",
-    "note": "All prices in USD. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
+    "howto": "Paid editions are not on sale yet. The checkout will run through Paddle (our Merchant of Record) once the account review is complete; the Buy buttons switch on at that point. Until then the free editions can be downloaded and used without limits.",
+    "note": "All prices in USD. Applicable local VAT or sales tax is calculated at checkout by Paddle. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -126,7 +126,7 @@
                 "on": true
               },
               {
-                "t": "7z, zip, rar, tar, cab and iso sources",
+                "t": "7z, zip, rar, tar, gz, bz2, xz, cab and iso sources",
                 "on": true
               },
               {
@@ -201,14 +201,14 @@
                 "on": true
               }
             ],
-            "cta": "Buy Pro",
-            "ctaHref": "/contact"
+            "cta": "Coming soon",
+            "ctaHref": ""
           }
         ]
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "Every function is in the free edition. A PRO licence is a lifetime licence: automatic updates, the Continuous channel and technical support. Three tiers, the same PRO access in each - only the amount differs.",
+        "sub": "Same PRO features across all three tiers - choose the amount you want to pay. A PRO licence is a lifetime licence: automatic updates, the Continuous channel and technical support.",
         "note": "There is no feature gating on the launcher: groups, search, profiles, WinPE behaviour and autorun are all in the free edition, in Windows and in PE alike. A PRO licence is linked to your Licence ID (shown in the About window); support requests that quote it are handled first.",
         "plans": [
           {
@@ -284,8 +284,8 @@
                 "on": true
               }
             ],
-            "cta": "Buy Tier 1",
-            "ctaHref": "/contact"
+            "cta": "Coming soon",
+            "ctaHref": ""
           },
           {
             "name": "PRO Tier 2",
@@ -320,8 +320,8 @@
                 "on": true
               }
             ],
-            "cta": "Buy Tier 2",
-            "ctaHref": "/contact"
+            "cta": "Coming soon",
+            "ctaHref": ""
           },
           {
             "name": "PRO Tier 3",
@@ -354,8 +354,8 @@
                 "on": true
               }
             ],
-            "cta": "Buy Tier 3",
-            "ctaHref": "/contact"
+            "cta": "Coming soon",
+            "ctaHref": ""
           }
         ]
       }

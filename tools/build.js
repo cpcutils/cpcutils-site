@@ -126,7 +126,7 @@ function footer() {
   <div class="wrap footer-inner">
     <div class="foot-brand">
       <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">CPC Utils</span></a>
-      <p class="foot-note">Portable Windows tools that just run.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · 7632 Pécs, Nagy Imre út 32., Hungary · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
+      <p class="foot-note">Portable Windows tools that just run.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · Registered office: 7632 Pécs, Anikó u. 12. · Workshop: 7632 Pécs, Nagy Imre út 32. · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
     </div>
     ${cols}
   </div>
@@ -459,7 +459,7 @@ const planCard = p => `<article class="card plan${p.highlight ? ' plan-hl' : ''}
       <div class="plan-price">${esc(p.price)}${p.per ? `<span>${esc(p.per)}</span>` : ''}</div>
       <p class="plan-sub">${esc(p.sub)}</p>
       <ul class="plan-list">${p.items.map(i => `<li class="${i.on ? 'on' : 'off'}"><span class="tick">${i.on ? '&#10003;' : '&mdash;'}</span>${esc(i.t)}</li>`).join('')}</ul>
-      <a class="btn ${p.highlight ? 'btn-primary' : 'btn-ghost'}" href="${esc(p.ctaHref)}">${esc(p.cta)}</a>
+      ${p.ctaHref ? `<a class="btn ${p.highlight ? 'btn-primary' : 'btn-ghost'}" href="${esc(p.ctaHref)}">${esc(p.cta)}</a>` : `<span class="btn ${p.highlight ? 'btn-primary' : 'btn-ghost'} is-disabled" aria-disabled="true">${esc(p.cta)}</span>`}
     </article>`;
 
 const buy = page({
