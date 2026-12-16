@@ -245,19 +245,19 @@ a:hover{color:var(--accent-text)}
 .zoomwrap img{display:block;width:100%;height:auto}
 
 /* lightbox */
-.lb{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;background:rgba(8,8,10,.94);backdrop-filter:blur(4px);padding:32px}
+.lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(8,8,10,.94);backdrop-filter:blur(4px);padding:24px;overflow:auto}
 .lb.is-open{display:flex}
-.lb img{max-width:96vw;max-height:90vh;border-radius:10px;border:1px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.7)}
-.lb-close{position:absolute;top:20px;right:24px;width:44px;height:44px;border-radius:10px;border:1px solid #2E2E2E;background:#1C1C1C;color:#F0F0F0;font-size:22px;line-height:1;cursor:pointer}
+.lb img{display:block;width:auto;height:auto;max-width:none;max-height:none;border-radius:10px;border:1px solid #2E2E2E;box-shadow:0 40px 120px rgba(0,0,0,.7)}
+.lb-close{position:fixed;top:16px;right:20px;z-index:2;width:44px;height:44px;border-radius:10px;border:1px solid #2E2E2E;background:#1C1C1C;color:#F0F0F0;font-size:22px;line-height:1;cursor:pointer}
 .lb-close:hover{background:#232323}
-.lb-fig{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.lb-fig{margin:auto;display:flex;flex-direction:column;align-items:center;gap:10px}
 .lb-fig figcaption{color:#C8C8C8;font-size:.92rem;max-width:90vw;text-align:center}
-.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:72px;border-radius:12px;border:1px solid #2E2E2E;background:#1C1C1C;color:#F0F0F0;font-size:26px;line-height:1;cursor:pointer}
+.lb-nav{position:fixed;top:50%;transform:translateY(-50%);z-index:2;width:52px;height:72px;border-radius:12px;border:1px solid #2E2E2E;background:#1C1C1C;color:#F0F0F0;font-size:26px;line-height:1;cursor:pointer}
 .lb-nav:hover{background:#232323}
 .lb-prev{left:18px}
 .lb-next{right:18px}
 .lb-nav[disabled]{opacity:.3;cursor:default}
-.lb-count{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#9A9A9A;font-size:.84rem;letter-spacing:.08em}
+.lb-count{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:2;color:#9A9A9A;font-size:.84rem;letter-spacing:.08em}
 @media (prefers-reduced-motion:reduce){.shot-main,.shot-back{animation:none}}.mono{word-break:break-all;overflow-wrap:anywhere}
 
 /* pricing plans (2026-11-16) */
