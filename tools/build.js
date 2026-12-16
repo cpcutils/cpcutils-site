@@ -608,9 +608,9 @@ write('docs/index.html', page({
     <p class="lead">The complete user guide for both tools. English only on the web; the programs ship with their own interface languages.</p>
   </div></section>
   <section class="section"><div class="wrap">
-    <h2>CPC 7z SFX Builder</h2>
+    <h2 class="with-ico">${appImg(appOf('CPC 7z SFX Builder'))}<span>CPC 7z SFX Builder</span></h2>
     <div class="doc-grid">${chapters.map(c => `<a class="card doc-card reveal" href="/docs/en/${c.href.replace(/\.html$/, '')}"><span class="step-no">${c.n}</span><h3>${esc(c.title)}</h3></a>`).join('')}</div>
-    <h2 style="margin-top:38px">CPC MInst Launcher</h2>
+    <h2 class="with-ico" style="margin-top:38px">${appImg(appOf('CPC MInst Launcher'))}<span>CPC MInst Launcher</span></h2>
     <div class="doc-grid">${launcherChapters.map(c => `<a class="card doc-card reveal" href="/docs/launcher/en/${c.href.replace(/\.html$/, '')}"><span class="step-no">${c.n}</span><h3>${esc(c.title)}</h3></a>`).join('')}</div>
     <p class="hint" style="margin-top:26px">The guide is English only on the web; the program itself ships with English and Hungarian help.</p>
   </div></section>`
