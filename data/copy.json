@@ -91,7 +91,7 @@
       },
       {
         "q": "How much do the licences cost?",
-        "a": "CPC 7z SFX Builder is free; Pro is $30 perpetual, with 12 months of updates and an optional $10/year renewal. CPC MInst Launcher is free with every function; Supporter is $20 and Brand $60. Full matrix on the Pricing page."
+        "a": "CPC 7z SFX Builder is free; Pro is $30 perpetual, with 12 months of updates and an optional $10/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
       },
       {
         "q": "How do I buy a licence?",
@@ -101,14 +101,14 @@
   },
   "buy": {
     "h2": "Pricing",
-    "p": "Two tools, two simple models. The free editions are complete tools, not demos. The paid editions remove the splash screen, add your own branding, and unlock the features that matter when the package carries your name.",
+    "p": "Two tools, two simple models. The free editions are complete tools, not demos. The builder Pro removes the splash screen and unlocks installer mode; the launcher PRO licence adds automatic updates, the Continuous channel and support.",
     "cta": "Free Download"
   },
   "pricing": {
     "h1": "Pricing",
-    "lead": "Two tools, two straightforward models. Every free edition is a complete tool: the paid editions change the branding and add the last few percent that matters when you ship packages to someone else.",
+    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $30 with 12 months of updates, and the Launcher is free, with a lifetime PRO licence in three tiers - the same PRO access in each.",
     "howto": "Checkout is not live yet. To buy a licence today, write to support@cpcutils.com with the product name and your company details. You will get the key and the invoice by email, usually the same day.",
-    "note": "All prices in USD. Licences are perpetual. The optional renewal adds 12 months of updates and support; when it lapses the program keeps working and keeps building, it simply stops receiving updates.",
+    "note": "All prices in USD. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -208,14 +208,14 @@
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "Every function is in the free edition. The paid editions only change what the header looks like, and remove the splash screen.",
-        "note": "There is no feature gating on the launcher: groups, search, profiles, WinPE behaviour and autorun are all in the free edition, in Windows and in PE alike.",
+        "sub": "Every function is in the free edition. A PRO licence is a lifetime licence: automatic updates, the Continuous channel and technical support. Three tiers, the same PRO access in each - only the amount differs.",
+        "note": "There is no feature gating on the launcher: groups, search, profiles, WinPE behaviour and autorun are all in the free edition, in Windows and in PE alike. A PRO licence is linked to your Licence ID (shown in the About window); support requests that quote it are handled first.",
         "plans": [
           {
             "name": "Free",
             "price": "$0",
             "per": "forever",
-            "sub": "Every function, for as long as you want it.",
+            "sub": "Every function of the launcher, for as long as you want it.",
             "items": [
               {
                 "t": "Every function: groups, search, profiles",
@@ -234,95 +234,127 @@
                 "on": true
               },
               {
-                "t": "Short splash screen at start",
+                "t": "Stable builds from this website",
                 "on": true
               },
               {
-                "t": "CPC header and support line",
-                "on": true
-              },
-              {
-                "t": "Your own name in the header",
+                "t": "Automatic updates (download and install)",
                 "on": false
               },
               {
-                "t": "Your own logo, in PE too",
+                "t": "Continuous update channel",
+                "on": false
+              },
+              {
+                "t": "Technical support",
                 "on": false
               }
             ],
-            "cta": "Ask for the beta build",
-            "ctaHref": "/contact"
+            "cta": "Download free",
+            "ctaHref": "/download"
           },
           {
-            "name": "Supporter",
-            "price": "$20",
-            "per": "one-time, perpetual",
-            "sub": "For the technician who does not want someone else's splash screen.",
+            "name": "PRO Tier 1",
+            "price": "$9.90",
+            "per": "one-time, lifetime",
+            "sub": "The entry tier. Same PRO licence as the other two.",
             "items": [
               {
                 "t": "Everything in Free",
                 "on": true
               },
               {
-                "t": "No splash screen",
+                "t": "Automatic updates: download and install",
                 "on": true
               },
               {
-                "t": "\"Licensed to: your name\" in the header",
+                "t": "Continuous update channel",
                 "on": true
               },
               {
-                "t": "Support line removed",
+                "t": "Technical support by email",
                 "on": true
               },
               {
-                "t": "Beta channel access",
+                "t": "Priority on GitHub issues by Licence ID",
                 "on": true
               },
               {
-                "t": "12 months of updates",
-                "on": true
-              },
-              {
-                "t": "Optional renewal: $10 per year",
+                "t": "Lifetime licence: current and future versions",
                 "on": true
               }
             ],
-            "cta": "Get Supporter",
+            "cta": "Buy Tier 1",
             "ctaHref": "/contact"
           },
           {
-            "name": "Brand",
-            "price": "$60",
-            "per": "one-time, perpetual",
-            "sub": "For a shop that hands the stick to a customer.",
+            "name": "PRO Tier 2",
+            "price": "$14.90",
+            "per": "one-time, lifetime",
+            "tag": "Recommended",
+            "highlight": true,
+            "sub": "The middle tier, for the everyday user.",
             "items": [
               {
-                "t": "Everything in Supporter",
+                "t": "Everything in Free",
                 "on": true
               },
               {
-                "t": "Your own company name in the header",
+                "t": "Automatic updates: download and install",
                 "on": true
               },
               {
-                "t": "Your own logo, in PE as well",
+                "t": "Continuous update channel",
                 "on": true
               },
               {
-                "t": "Signed branding token, checked offline",
+                "t": "Technical support by email",
                 "on": true
               },
               {
-                "t": "12 months of updates",
+                "t": "Priority on GitHub issues by Licence ID",
                 "on": true
               },
               {
-                "t": "Optional renewal: $10 per year",
+                "t": "Lifetime licence: current and future versions",
                 "on": true
               }
             ],
-            "cta": "Get Brand",
+            "cta": "Buy Tier 2",
+            "ctaHref": "/contact"
+          },
+          {
+            "name": "PRO Tier 3",
+            "price": "$19.90",
+            "per": "one-time, lifetime",
+            "sub": "The top tier, for a shop that uses it every day.",
+            "items": [
+              {
+                "t": "Everything in Free",
+                "on": true
+              },
+              {
+                "t": "Automatic updates: download and install",
+                "on": true
+              },
+              {
+                "t": "Continuous update channel",
+                "on": true
+              },
+              {
+                "t": "Technical support by email",
+                "on": true
+              },
+              {
+                "t": "Priority on GitHub issues by Licence ID",
+                "on": true
+              },
+              {
+                "t": "Lifetime licence: current and future versions",
+                "on": true
+              }
+            ],
+            "cta": "Buy Tier 3",
             "ctaHref": "/contact"
           }
         ]
@@ -617,8 +649,8 @@
         "h": "Two keystrokes instead of a scroll",
         "p": "Filtering happens on the list you already have, not in a new window. Type a few letters, watch the groups collapse to matching tools, and read the size, path and OS from the info bar.",
         "link": {
-          "label": "Ask about the beta",
-          "href": "/contact"
+          "label": "See the pricing",
+          "href": "/buy"
         },
         "reverse": true
       },
@@ -640,7 +672,7 @@
           },
           {
             "h": "One portable exe",
-            "p": "About 734 KB, settings live next to it, no .NET and no runtime to install."
+            "p": "About 1.3 MB, settings live next to it, no .NET and no runtime to install."
           }
         ]
       },
@@ -649,7 +681,7 @@
         "items": [
           {
             "q": "Is it free?",
-            "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. Supporter ($20) removes the splash screen and shows your name; Brand ($60) puts your own company name and logo in the header, in PE as well. Both are perpetual with 12 months of updates."
+            "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. The PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90): all three add automatic updates, the Continuous update channel and technical support - the PRO access is the same in each, only the amount differs."
           },
           {
             "q": "Does it replace MInstAll?",
@@ -668,23 +700,23 @@
             "a": "The item stays in the list marked as not found, with its path in the info bar. A broken stick is visible before a client sits down."
           },
           {
-            "q": "Can I try it now?",
-            "a": "The build is not on the download page yet. Write to support@cpcutils.com and we will send the current build with a test profile."
+            "q": "How do I get it?",
+            "a": "Download it from the download page - the free edition has every function. The PRO licence adds automatic updates, the Continuous channel and technical support."
           }
         ]
       },
       "cta": {
-        "h": "The launcher is in beta",
-        "p": "Ask for the current build and a test profile; we will send both.",
+        "h": "One tool list, Windows and WinPE",
+        "p": "Download the free edition, or buy a lifetime PRO licence in one of three tiers.",
         "actions": [
           {
-            "label": "Ask about the beta",
-            "href": "/contact",
+            "label": "Download free",
+            "href": "/download",
             "kind": "primary"
           },
           {
-            "label": "See the builder",
-            "href": "/sfx-builder"
+            "label": "See the pricing",
+            "href": "/buy"
           }
         ]
       },
@@ -767,7 +799,7 @@
       "items": [
         {
           "q": "Is anything free?",
-          "a": "Yes. Both programs have a free edition that works without a limit on what you produce with it; the free edition adds a short splash screen. The paid editions remove it and add the extras listed on the Pricing page."
+          "a": "Yes. Both programs have a free edition that works without a limit on what you produce with it. The paid editions add the extras listed on the Pricing page: the builder Pro removes the splash screen and unlocks installer mode; the launcher PRO licence adds automatic updates, the Continuous channel and support."
         },
         {
           "q": "Do I need an account or an email address?",

@@ -251,9 +251,11 @@ a:hover{color:var(--accent-text)}
 
 /* pricing plans (2026-11-16) */
 .plan-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:26px;align-items:stretch}
+.plan-grid-4{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
 .plan{padding:24px;display:flex;flex-direction:column;gap:8px;height:100%}
 .plan-hl{border-color:#5B4BC4;box-shadow:0 0 0 1px #5B4BC4}
 .plan h3{margin:0;font-size:1.05rem}
+.plan-tag{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;background:#4133A0;color:#E8E8EC;font-size:.66rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle}
 .plan-price{font-family:Oxanium,"Segoe UI",sans-serif;font-size:2rem;line-height:1.1;font-weight:700}
 .plan-price span{display:block;font-size:.7rem;font-weight:400;letter-spacing:.05em;text-transform:uppercase;color:#9A9AA4;margin-top:4px}
 .plan-sub{color:#9A9AA4;font-size:.9rem;margin:0}
@@ -276,6 +278,15 @@ a:hover{color:var(--accent-text)}
   .rel-table thead th:nth-child(3),.rel-table tbody td:nth-child(3){display:none}
   .rel-table thead th:nth-child(4),.rel-table tbody td:nth-child(4){display:none}
 }
+
+/* kiadasi osszefoglalo blokkok (2026-11-28) */
+.hl-card{margin:0 0 16px;padding:20px 22px}
+.hl-head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.hl-head h3{margin:0;font-size:1.05rem;color:var(--text)}
+.hl-range{font-size:.78rem;color:var(--text-dim);white-space:nowrap}
+.hl-card ul{margin:0;padding-left:20px;color:var(--text-soft)}
+.hl-card li{margin:6px 0;line-height:1.5}
+@media (max-width:560px){ .hl-card{padding:16px} }
 
 /* nyelvlista (2026-11-16) */
 .lang-list{list-style:none;padding:0;margin:6px 0 0;display:flex;flex-wrap:wrap;gap:10px}

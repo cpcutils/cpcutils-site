@@ -87,7 +87,7 @@ function footer() {
   </div>
   <div class="wrap foot-bottom">
     <span>${esc(copy.footer.copyright)}</span>
-    <span class="foot-legal"><a href="/legal/privacy">Privacy</a> · <a href="/legal/eula">EULA</a> · <a href="/legal/third-party">Licenses</a></span>
+    <span class="foot-legal"><a href="/legal/terms">Terms</a> · <a href="/legal/privacy">Privacy</a> · <a href="/legal/refunds">Refund policy</a> · <a href="/legal/eula">EULA</a> · <a href="/legal/third-party">Licenses</a></span>
   </div>
 </footer>`;
 }
@@ -326,37 +326,37 @@ function productPage(id) {
 /* ---------- other pages ---------- */
 const download = page({
   title: 'Download — CPC Utils',
-  description: 'Download CPC 7z SFX Builder, or ask for the CPC MInst Launcher beta build. Version, size and SHA-256 come straight from the release server.',
+  description: 'Download CPC 7z SFX Builder and CPC MInst Launcher. Version, size and SHA-256 come straight from the release server.',
   active: 'download',
   canonical: SITE + '/download',
   content: `<section class="page-head"><div class="wrap">
     <h1>Download</h1>
-    <p class="lead">The builder is available now. The launcher is in beta: the current build is sent on request, because it is still changing.</p>
+    <p class="lead">Both programs are available now. The version, size and SHA-256 below come from the release server, so what you see is the current build.</p>
   </div></section>
   <section class="section"><div class="wrap">
     ${products.products.filter(p => p.status !== 'placeholder').map(p => p.api ? `
-    <article class="card download-card">
+    <article class="card download-card" data-api="${esc(p.api)}" data-product="${esc(p.id)}">
       <div class="dl-head"><h2>${esc(p.name)}</h2><span class="badge badge-ok">${esc(p.statusLabel)}</span></div>
       <dl class="dl-meta">
-        <div><dt>Version</dt><dd id="dl-version">${esc(versionOf(p.id) || '—')}</dd></div>
-        <div><dt>Released</dt><dd id="dl-date">${esc((latestRelease(p.id) || {}).date || '—')}</dd></div>
-        <div><dt>Size</dt><dd id="dl-size">${fmtSize((latestRelease(p.id) || {}).size)}</dd></div>
-        <div><dt>SHA-256</dt><dd id="dl-sha" class="mono">${esc(((latestRelease(p.id) || {}).sha || '—').slice(0, 20))}…</dd></div>
+        <div><dt>Version</dt><dd class="dl-version">${esc(versionOf(p.id) || '—')}</dd></div>
+        <div><dt>Released</dt><dd class="dl-date">${esc((latestRelease(p.id) || {}).date || '—')}</dd></div>
+        <div><dt>Size</dt><dd class="dl-size">${fmtSize((latestRelease(p.id) || {}).size)}</dd></div>
+        <div><dt>SHA-256</dt><dd class="dl-sha mono">${esc(((latestRelease(p.id) || {}).sha || '—').slice(0, 20))}…</dd></div>
       </dl>
-      <a class="btn btn-primary btn-lg" id="dl-btn" href="#" rel="noopener">${icon('download', 18)} ${esc(copy.productCard.download)}</a>
-      <p class="hint">No account, no email. The program is not code-signed yet, so Windows may show the SmartScreen prompt. A package you build can carry your own signature.</p>
+      <a class="btn btn-primary btn-lg dl-btn" href="#" rel="noopener">${icon('download', 18)} ${esc(copy.productCard.download)}</a>
+      <p class="hint">No account, no email. The program is not code-signed yet, so Windows may show the SmartScreen prompt.</p>
     </article>` : `
     <article class="card download-card" style="margin-top:18px">
       <div class="dl-head"><h2>${esc(p.name)}</h2><span class="badge">${esc(p.statusLabel)}</span></div>
-      <p class="hint" style="margin:10px 0 16px">${esc(p.blurb || p.tagline)} Not on this page yet: the beta build is sent by email with a test profile.</p>
-      <a class="btn btn-primary btn-lg" href="/contact">Ask for the beta build</a>
+      <p class="hint" style="margin:10px 0 16px">${esc(p.blurb || p.tagline)}</p>
+      <a class="btn btn-primary btn-lg" href="/contact">Ask about it</a>
     </article>`).join('')}
   </div></section>`,
   scripts: `<script src="/assets/download.js?v=${BUILDV}" defer></script>`
 });
 
 const planCard = p => `<article class="card plan${p.highlight ? ' plan-hl' : ''}">
-      <h3>${esc(p.name)}</h3>
+      <h3>${esc(p.name)}${p.tag ? ` <span class="plan-tag">${esc(p.tag)}</span>` : ''}</h3>
       <div class="plan-price">${esc(p.price)}${p.per ? `<span>${esc(p.per)}</span>` : ''}</div>
       <p class="plan-sub">${esc(p.sub)}</p>
       <ul class="plan-list">${p.items.map(i => `<li class="${i.on ? 'on' : 'off'}"><span class="tick">${i.on ? '&#10003;' : '&mdash;'}</span>${esc(i.t)}</li>`).join('')}</ul>
@@ -365,14 +365,14 @@ const planCard = p => `<article class="card plan${p.highlight ? ' plan-hl' : ''}
 
 const buy = page({
   title: 'Pricing — CPC Utils',
-  description: 'CPC 7z SFX Builder: free, or Pro at $30. CPC MInst Launcher: every function free; Supporter $20, Brand $60. Perpetual licences.',
+  description: 'CPC Utils pricing: CPC 7z SFX Builder free or Pro $30; CPC MInst Launcher free, with a lifetime PRO licence in three tiers ($9.90, $14.90, $19.90).',
   active: 'buy',
   canonical: SITE + '/buy',
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.pricing.h1)}</h1><p class="lead">${esc(copy.pricing.lead)}</p>
     <div class="hero-actions"><a class="btn btn-primary btn-lg" href="/download">${icon('download', 18)} ${esc(copy.buy.cta)}</a></div></div></section>
     ${copy.pricing.products.map(pr => `<section class="section"><div class="wrap">
       <div class="section-head"><h2>${esc(pr.name)}</h2><p class="section-sub">${esc(pr.sub)}</p></div>
-      <div class="plan-grid">${pr.plans.map(planCard).join('')}</div>
+      <div class="plan-grid${pr.plans.length === 4 ? ' plan-grid-4' : ''}">${pr.plans.map(planCard).join('')}</div>
       ${pr.note ? `<p class="hint" style="margin-top:18px">${esc(pr.note)}</p>` : ''}
     </div></section>`).join('')}
     <section class="section section-alt"><div class="wrap">
@@ -412,6 +412,12 @@ write('buy.html', buy);
 write('faq.html', faq);
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
+// 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
+// A tablazat buildenkenti pontos, ez a resz temak szerint osszegez.
+const highlights = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(DATA, 'highlights.json'), 'utf8')); } catch { return null; }
+})();
+const highlightsOf = (id) => (highlights && Array.isArray(highlights[id])) ? highlights[id] : [];
 const relTable = p => p.releases.length
   ? `<div class="rel-wrap"><table class="rel-table"><thead><tr><th>Version</th><th>Date</th><th>Size</th><th>SHA-256</th></tr></thead><tbody>
 ${p.releases.map(r => `<tr><td class="mono">${esc(r.version)}</td><td>${esc(r.date)}</td><td>${fmtSize(r.size)}</td><td class="mono">${esc(r.sha.slice(0, 16))}…</td></tr>`).join('\n')}
@@ -425,9 +431,10 @@ write('changelog.html', page({
   content: `<section class="page-head"><div class="wrap"><h1>Changelog</h1><p class="lead">Every build is recorded with its version, date, size and SHA-256. The download page always shows the current one.</p></div></section>
   ${chlog ? chlog.products.map(p => `<section class="section"><div class="wrap">
     <div class="section-head"><h2 class="reveal">${esc(p.name)}</h2></div>
+    ${highlightsOf(p.id).map(h => `<article class="card hl-card"><div class="hl-head"><h3>${esc(h.title)}</h3><span class="hl-range mono">${esc(h.range)} · ${esc(h.date)}</span></div><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></article>`).join('\n    ')}
     ${relTable(p)}
   </div></section>`).join('\n  ') : `<section class="section"><div class="wrap"><p class="hint">Release history is being assembled. <a href="/download">Current version and checksum</a></p></div></section>`}
-  <section class="section section-alt"><div class="wrap"><p class="hint">SHA-256 values are shortened for the table; the full checksum is on the <a href="/download">download page</a> and in the release manifest the program reads.</p></div></section>`
+  <section class="section section-alt"><div class="wrap"><p class="hint">The table lists every recorded build with its exact size and SHA-256. The summaries above group the changes by theme, not by build number.</p></div></section>`
 }));
 
 write('about.html', page({
@@ -445,11 +452,11 @@ write('about.html', page({
 
 write('contact.html', page({
   title: 'Contact — CPC Utils',
-  description: 'Licences, purchasing, beta builds and bug reports: support@cpcutils.com. General questions: info@cpcutils.com.',
+  description: 'Licences, purchasing, licence activation and bug reports: support@cpcutils.com. General questions: info@cpcutils.com.',
   canonical: SITE + '/contact',
   content: `<section class="page-head"><div class="wrap"><h1>Contact</h1><p class="lead">Two addresses, so nothing gets lost.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>Licences and product support</h2><p><strong>support@cpcutils.com</strong></p><ul><li>Buying a licence, renewal, lost key</li><li>Beta builds of CPC MInst Launcher</li><li>Bug reports and package problems</li></ul></article>
+    <article class="card prose-card"><h2>Licences and product support</h2><p><strong>support@cpcutils.com</strong></p><ul><li>Buying a licence, renewal, lost key</li><li>Licence activation help</li><li>Bug reports and package problems</li></ul></article>
     <article class="card prose-card"><h2>Everything else</h2><p><strong>info@cpcutils.com</strong></p><ul><li>General questions about the company</li><li>Partnerships and volume licences</li><li>Anything that does not fit the first column</li></ul></article>
   </div>
   <section class="section"><div class="wrap"><h2>What to include in a bug report</h2><p>The program version, your Windows version, what you did and what happened. If a package misbehaves: the build log from the Build page saved to a text file, and the package size. That is usually enough to reproduce it. Write in English or Hungarian.</p></div></section></section>`
@@ -481,6 +488,42 @@ write('legal/privacy.html', page({
     <article class="card prose-card"><h2>The programs</h2><ul><li>No telemetry, no usage statistics, no crash uploading.</li><li>Settings are stored next to the executable, not in the cloud.</li><li>Activation contacts our licence server once and sends the key plus a machine-bound identifier; nothing else.</li></ul></article>
   </div>
   <p class="hint" style="margin-top:26px">Data requests, deletion, anything unclear: <a href="/contact">info@cpcutils.com</a>.</p></section>`
+}));
+
+write('legal/terms.html', page({
+  title: 'Terms of service — CPC Utils',
+  description: 'Terms of service for CPC Utils software licences: who sells them, how payment works through Paddle, what the licence allows and how refunds work.',
+  canonical: SITE + '/legal/terms',
+  content: `<section class="page-head"><div class="wrap"><h1>Terms of service</h1><p class="lead">Who sells what, under which terms, and where to ask if something is unclear.</p></div></section>
+  <section class="section"><div class="wrap prose-grid">
+    <article class="card prose-card"><h2>Who we are</h2><p>CPC Utils is the software brand of <strong>Central PC Service Bt.</strong>, 7632 Pécs, Nagy Imre u. 32., Hungary (company registration no. 02-06-074448, tax no. 25504934-1-02).</p><p>Contact: <strong>support@cpcutils.com</strong> (licences and product support) and <strong>info@cpcutils.com</strong> (everything else).</p></article>
+    <article class="card prose-card"><h2>What we sell</h2><p>We sell licences to use our Windows desktop programs: <strong>CPC 7z SFX Builder</strong> (a self-extracting archive builder) and <strong>CPC MInst Launcher</strong> (an application launcher for Windows and WinPE). The free editions are free to use. The paid editions are software licences: not a physical product, and not a service.</p></article>
+  </div>
+  <div class="prose-grid" style="margin-top:18px">
+    <article class="card prose-card"><h2>Orders and payment</h2><p>Our order process is conducted by our online reseller <strong>Paddle.com Market Ltd</strong> (Paddle.com). Paddle.com is the <strong>Merchant of Record</strong> for all our orders. Paddle provides all customer service inquiries and handles returns.</p><p>Prices are shown in US dollars. The currency and the applicable taxes are shown on the Paddle checkout before you confirm the order.</p></article>
+    <article class="card prose-card"><h2>The licence</h2><ul><li>Every paid licence is a <strong>perpetual, non-exclusive</strong> licence for one workstation, delivered as a licence key.</li><li><strong>CPC 7z SFX Builder Pro</strong> includes 12 months of updates and support. The optional renewal adds another 12 months; without it the program keeps working.</li><li><strong>CPC MInst Launcher PRO</strong> is a lifetime licence for the current and future versions of the launcher, and includes automatic updates, the Continuous channel and technical support. The three tiers (9.90, 14.90 and 19.90 USD) grant the same PRO access; only the amount differs.</li><li>You may not resell, redistribute or share the licence key, or remove licence notices from the program.</li></ul></article>
+  </div>
+  <div class="prose-grid" style="margin-top:18px">
+    <article class="card prose-card"><h2>Changes, availability, liability</h2><p>We keep improving the programs and this website; features may change, and a release may be replaced by a newer one. The programs are provided as they are. Nothing in these terms limits the rights you have as a consumer under the law applicable in your country.</p><p>These terms are governed by Hungarian law.</p></article>
+    <article class="card prose-card"><h2>Refunds</h2><p>Every purchase is covered by our 14-day refund policy — see the <a href="/legal/refunds">refund policy</a>. A refund request can be sent to <strong>support@cpcutils.com</strong> or through Paddle.</p></article>
+  </div>
+  <p class="hint" style="margin-top:26px">Last updated: 16 December 2026.</p></section>`
+}));
+
+write('legal/refunds.html', page({
+  title: 'Refund policy — CPC Utils',
+  description: 'CPC Utils refund policy: 14 days from purchase, no argument needed. Refunds are paid back by Paddle, our Merchant of Record.',
+  canonical: SITE + '/legal/refunds',
+  content: `<section class="page-head"><div class="wrap"><h1>Refund policy</h1><p class="lead">14 days, no argument needed: if the licence does not work for you, or you bought it by mistake, we refund it.</p></div></section>
+  <section class="section"><div class="wrap prose-grid">
+    <article class="card prose-card"><h2>The short version</h2><ul><li>You have <strong>14 days</strong> from the purchase to ask for a refund.</li><li>Write to <strong>support@cpcutils.com</strong> with the order number or the licence key, or open the request with Paddle.</li><li>Once approved, the refund goes back to the original payment method.</li></ul></article>
+    <article class="card prose-card"><h2>Digital content and the 14-day right of withdrawal</h2><p>A licence key is delivered immediately after payment. By completing the purchase you ask us to start delivery at once and acknowledge that you lose the statutory 14-day right of withdrawal for digital content. Independently of that, we still offer the 14-day refund policy described here as our own commitment.</p></article>
+  </div>
+  <div class="prose-grid" style="margin-top:18px">
+    <article class="card prose-card"><h2>What happens to the licence</h2><p>When a purchase is refunded, the licence key is deactivated. If you bought a new licence instead of an upgrade, remove the key from the program before requesting the refund.</p></article>
+    <article class="card prose-card"><h2>Who processes the refund</h2><p>Every order is handled by our payment partner Paddle.com (the Merchant of Record), so the refund is paid back by Paddle. Paddle also handles returns and customer service inquiries for the transaction.</p></article>
+  </div>
+  <p class="hint" style="margin-top:26px">If something looks wrong with a purchase, write to us first: <a href="/contact">support@cpcutils.com</a>. Last updated: 16 December 2026.</p></section>`
 }));
 
 write('legal/third-party.html', page({
@@ -525,7 +568,12 @@ const chapters = buildDocs();
 
 /* ---------- launcher docs ---------- */
 const HELP_LOCAL_LAUNCHER = path.join(__dirname, '..', 'docs-src', 'launcher');
-const HELP_SRC_LAUNCHER = process.env.CPC_HELP_SRC_LAUNCHER || (fs.existsSync(path.join(HELP_LOCAL_LAUNCHER, 'en')) ? HELP_LOCAL_LAUNCHER : 'G:\\CPC_Soft\\launcher\\help');
+// 2026-11-28 (PAI): EGY forras. A telepiteshez csomagolt help (G:\CPC_Soft\launcher\help)
+// az igazsag - a docs-src masolat elavult (8 fejezet, hianyzott a 09). A docs-src csak
+// akkor hasznaljuk, ha a telepitesi help nem erheto el (pl. mas gepen buildelunk).
+const HELP_SHIPPED_LAUNCHER = 'G:\\CPC_Soft\\launcher\\help';
+const HELP_SRC_LAUNCHER = process.env.CPC_HELP_SRC_LAUNCHER ||
+  (fs.existsSync(path.join(HELP_SHIPPED_LAUNCHER, 'en', 'index.html')) ? HELP_SHIPPED_LAUNCHER : HELP_LOCAL_LAUNCHER);
 function buildLauncherDocs() {
   const en = path.join(HELP_SRC_LAUNCHER, 'en');
   if (!fs.existsSync(en)) { console.warn('Docs: launcher help nem talalhato ->', en); return []; }
@@ -566,10 +614,10 @@ write('docs/index.html', page({
 }));
 
 const urls = ['', 'sfx-builder', 'launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
-    'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/third-party']
+    'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('_headers', `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  X-Robots-Tag: noindex, nofollow\n/assets/*\n  Cache-Control: public, max-age=86400\n`);
+write('_headers', `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n`);
 
 console.log('Kesz:', fs.readdirSync(OUT).join(', '));

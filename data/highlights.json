@@ -1,0 +1,48 @@
+{
+  "_comment": "Kiadasi osszefoglalo blokkok a changelog oldalhoz. Kezzel karbantartott: uj blokk akkor kell, ha egy tema TOBB buildet erintett. A pontos buildlista a build-history.tsv-bol generalt tablazatban van.",
+  "sfx-builder": [
+    {
+      "range": "1.0.8.34 - 1.0.8.38",
+      "date": "2026-11-28",
+      "title": "Crisp interface at 125% and 150% display scaling",
+      "items": [
+        "The program declared itself display-scaling unaware, so Windows drew the whole window as a stretched bitmap. A proper application manifest now ships with every build, and the interface is rendered at the real pixel density.",
+        "Every drawn metric (icon size, field height, dialog spacing, popup row height) now follows the system DPI, so nothing stays half-size or drifts out of place.",
+        "The text fields were 20 px tall inside a scaled box; that mismatch is what made typed text look clipped with a stray blinking caret underneath.",
+        "Tab strip, left navigation, check boxes, the profile/JSON selector panel and the update window were all aligned to the same scaled grid."
+      ]
+    },
+    {
+      "range": "1.0.8.31 - 1.0.8.33",
+      "date": "2026-11-28",
+      "title": "One tooltip behaviour for the whole product family",
+      "items": [
+        "Tooltips are shared with CPC MInst Launcher: 500 ms before the first one, instant while moving between controls, 5 s before auto-hide, fade in and out, anchored under the control instead of the mouse pointer.",
+        "The tooltip is a separate layered window, so it never clips at the window edge and the text stays ClearType-sharp."
+      ]
+    }
+  ],
+  "launcher": [
+    {
+      "range": "1.0.5.3 - 1.0.5.6",
+      "date": "2026-11-28",
+      "title": "Crisp interface at 125% and 150% display scaling",
+      "items": [
+        "Application manifest with real DPI awareness: the window is no longer a stretched bitmap, text and glyphs are sharp.",
+        "All dialogs (item editor, profiles, settings, groups, about, licence) and the icon rail follow the system DPI.",
+        "Button height and width now come from one source, so Save / Close / Cancel are the same size in every window.",
+        "The profile dropdown, the move-to-group popup and the search results scale their rows, and the group picker fits on screen instead of running off the bottom."
+      ]
+    },
+    {
+      "range": "1.0.4.90 - 1.0.4.97",
+      "date": "2026-11-28",
+      "title": "Profiles, tooltips and wording",
+      "items": [
+        "Profiles dialog: switch by clicking a row, load by double-click, import any .ini, export a copy, rename, delete and open in Notepad.",
+        "Tooltips rewritten in the shared style, with the keyboard shortcut shown next to the action.",
+        "Profile screen texts and help line rewritten so they describe import and export as well."
+      ]
+    }
+  ]
+}

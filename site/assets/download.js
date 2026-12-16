@@ -1,9 +1,7 @@
-// download.js - a Worker manifestbol elo verzió/méret/SHA + letoltes link
+// download.js - a Worker manifestből élő verzió/méret/SHA + letöltés link, kártyánként (data-api)
 (function () {
   'use strict';
-  var API = 'https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder';
 
-  function setText(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
   function fmtSize(b) {
     if (!b) return '—';
     var mb = b / 1048576;
@@ -14,24 +12,32 @@
     while (p.length % 4) p += '=';
     return JSON.parse(decodeURIComponent(escape(atob(p))));
   }
+  function setText(card, sel, v) { var el = card.querySelector(sel); if (el) el.textContent = v; }
 
-  fetch(API, { cache: 'no-store' })
-    .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-    .then(function (j) {
-      var m = decodeJwt(j.token);
-      setText('dl-version', m.version || '—');
-      setText('dl-date', m.released || '—');
-      setText('dl-size', fmtSize(m.size || m.exe_size));
-      setText('dl-sha', m.sha256 || m.exe_sha256 || 'shown in the package');
-      var btn = document.getElementById('dl-btn');
-      if (btn && m.exe_url) { btn.href = m.exe_url; btn.textContent = 'Download ' + m.version; }
-      var badge = document.getElementById('version-badge');
-      var badgeText = document.getElementById('version-text');
-      if (badge && badgeText) { badgeText.textContent = 'Latest release: ' + m.version; badge.hidden = false; }
-    })
-    .catch(function () {
-      setText('dl-version', 'unavailable');
-      var btn = document.getElementById('dl-btn');
-      if (btn) { btn.removeAttribute('href'); btn.textContent = 'Update server unreachable'; }
-    });
+  Array.prototype.forEach.call(document.querySelectorAll('.download-card[data-api]'), function (card) {
+    var api = card.getAttribute('data-api');
+    if (!api) return;
+    fetch(api, { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (j) {
+        var m = decodeJwt(j.token);
+        setText(card, '.dl-version', m.version || '—');
+        setText(card, '.dl-date', m.released || '—');
+        setText(card, '.dl-size', fmtSize(m.size || m.exe_size));
+        setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || 'shown in the package');
+        var btn = card.querySelector('.dl-btn');
+        var url = m.exe_url || m.download_url;
+        if (btn && url) { btn.href = url; btn.textContent = 'Download ' + m.version; }
+        if (card.getAttribute('data-product') === 'sfx-builder') {
+          var badge = document.getElementById('version-badge');
+          var badgeText = document.getElementById('version-text');
+          if (badge && badgeText) { badgeText.textContent = 'Latest release: ' + m.version; badge.hidden = false; }
+        }
+      })
+      .catch(function () {
+        setText(card, '.dl-version', 'unavailable');
+        var btn = card.querySelector('.dl-btn');
+        if (btn) { btn.removeAttribute('href'); btn.textContent = 'Update server unreachable'; }
+      });
+  });
 })();

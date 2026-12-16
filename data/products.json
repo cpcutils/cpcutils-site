@@ -42,9 +42,9 @@
         "Profiles are plain .ini files in the MInstAll format, so the menu you already built keeps working: edit it in Notepad, keep it on the stick, carry it between machines.",
         "The launcher creates desktop and Start menu shortcuts, including inside WinPE, and its tray icon waits for the shell to come up instead of giving up on first boot. One native 64-bit exe, no runtime, 12 interface languages."
       ],
-      "spec": "734 KB · 64-bit Windows and WinPE · 12 languages · Free, $20, $60",
-      "status": "soon",
-      "statusLabel": "Beta",
+      "spec": "1.3 MB · 64-bit Windows and WinPE · 12 languages · Free, PRO $9.90 / $14.90 / $19.90",
+      "status": "available",
+      "statusLabel": "Available",
       "accent": false,
       "platform": "64-bit Windows and WinPE",
       "icon": "grid-2x2",
@@ -53,9 +53,9 @@
         "One profile, Windows and WinPE",
         "Opens your existing MInstAll .ini",
         "Shortcuts on the desktop and in the Start menu",
-        "734 KB, single portable exe"
+        "1.3 MB, single portable exe"
       ],
-      "api": null
+      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
     },
     {
       "id": "next-slot",
