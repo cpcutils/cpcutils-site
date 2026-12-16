@@ -136,7 +136,7 @@
     var z = ev.target.closest('[data-zoom]');
     if (z) { ev.preventDefault(); openLb(z.getAttribute('data-zoom'), (z.querySelector('img') || {}).alt); return; }
     if (!lb || !lb.classList.contains('is-open')) return;
-    if (ev.target === lb || ev.target === lbClose) { closeLb(); return; }
+    if (ev.target === lb || ev.target.closest('#lb-close')) { closeLb(); return; }
     if (ev.target.closest('#lb-prev')) { stepLb(-1); return; }
     if (ev.target.closest('#lb-next')) { stepLb(1); return; }
   });
