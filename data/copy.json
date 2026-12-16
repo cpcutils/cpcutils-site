@@ -27,11 +27,11 @@
     "shots": [
       {
         "img": "launcher-main.png",
-        "alt": "CPC MInst Launcher with grouped tools, search field and the info bar of the selected program"
+        "alt": "CPC MInst Launcher with grouped tools, the search field and a group preview popup"
       },
       {
         "img": "hero-progress.png",
-        "alt": "CPC 7z SFX Builder extracting a 289 MB package at 55% with the live log"
+        "alt": "CPC 7z SFX Builder building a package: source list, build log and the progress bar at 59%"
       }
     ]
   },

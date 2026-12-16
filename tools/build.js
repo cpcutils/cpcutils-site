@@ -194,8 +194,8 @@ const home = page({
       <a class="version-pill reveal" href="/download"><b id="version-text">${esc(versionOf('sfx-builder') || copy.hero.pillTop || '')}</b></a>
     </div>
     <div class="shots reveal">
-      <div class="shot shot-back"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[0].img}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[0].img}" alt="${esc(copy.hero.shots[0].alt)}"></div></div>
-      <div class="shot shot-main"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[1].img}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[1].img}" alt="${esc(copy.hero.shots[1].alt)}"></div></div>
+      <div class="shot shot-back"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[0].alt)}"></div></div>
+      <div class="shot shot-main"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[1].alt)}"></div></div>
       <div class="shot-card"><div class="k">${esc(copy.hero.shotCard.k)}</div><p>${esc(copy.hero.shotCard.p)}</p></div>
     </div>
   </div>
@@ -259,7 +259,7 @@ const home = page({
 function productPage(id) {
   const p = products.products.find(x => x.id === id);
   const c = copy.productPages[id];
-  const zoom = (s, lazy) => `<div class="zoomwrap reveal" data-zoom="/assets/img/${s.img}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${s.img}" alt="${esc(s.alt)}"${lazy ? ' loading="lazy"' : ''}></div>`;
+  const zoom = (s, lazy) => `<div class="zoomwrap reveal" data-zoom="/assets/img/${s.img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${s.img}?v=${BUILDV}" alt="${esc(s.alt)}"${lazy ? ' loading="lazy"' : ''}></div>`;
   const link = (l) => l ? `<a class="btn btn-ghost" href="${l.href}">${esc(l.label)} ${icon('arrow-right', 15)}</a>` : '';
 
   const actions = p.api
