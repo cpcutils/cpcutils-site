@@ -803,6 +803,8 @@
       "builderDesc": "From source to finished package: the source tab, installer mode, the live build log and the check that proves the package is intact.",
       "launcherDesc": "Grouped tools, quick search, profiles and the item editor - the launcher's everyday screens, from Windows to WinPE.",
       "builder": [
+        { "src": "/assets/img/shot-builder-59.png", "alt": "CPC 7z SFX Builder building a package: source list, build log and the progress bar at 59%", "caption": "Build in progress: source list, log and the progress bar at 59%" },
+        { "src": "/assets/img/shot-builder-94.png", "alt": "CPC 7z SFX Builder repacking a package at 94%", "caption": "Repacking at 94%: the last step before the exe is written" },
         { "src": "/docs/assets/img/en/04-source.png", "alt": "The Source tab with a selected archive and the validation list", "caption": "Source: archive or folder, validated before the build" },
         { "src": "/docs/assets/img/en/08-installer.png", "alt": "The Installer tab", "caption": "Installer mode: shortcuts, uninstall entry, UAC" },
         { "src": "/docs/assets/img/en/09-build.png", "alt": "Build in progress: log and progress bar", "caption": "Build log and progress in real time" },
@@ -811,6 +813,7 @@
         { "src": "/docs/assets/img/en/12-license.png", "alt": "The License tab", "caption": "License: enter the key once" }
       ],
       "launcher": [
+        { "src": "/assets/img/shot-launcher.png", "alt": "CPC MInst Launcher on the desktop with a group preview popup", "caption": "Grouped tool list with a group preview on the desktop" },
         { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "The launcher window with a grouped tool list and the info bar.", "caption": "Grouped tool list with the info bar" },
         { "src": "/docs/launcher/assets/img/en/02-interface-editor.webp", "alt": "The item editor: icon, display name, target path, arguments, group, start folder, desktop name and the per-item switches.", "caption": "Edit an item: icon, name, path, arguments" },
         { "src": "/docs/launcher/assets/img/en/03-groups.webp", "alt": "The group manager with reorder buttons and the hidden flag.", "caption": "Group manager: order, rename, hide" },
