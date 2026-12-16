@@ -537,7 +537,7 @@ write('legal/third-party.html', page({
   </div>
   <p class="hint" style="margin-top:26px">The complete licence texts ship with each release and are linked from the program's License page.</p></section>`
 }));
-write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#191919"/><path d="M10 22V10h4l3 6 3-6h4v12h-3v-7l-3 6h-2l-3-6v7z" fill="#8B7BFF"/></svg>');
+write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B4BC4"/><stop offset="1" stop-color="#4133A0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g)"/><path d="M20.6 12.1a6 6 0 1 0 0 7.8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>');
 write('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cpcutils.com/sitemap.xml\n');
 /* ---------- docs: a meglevo sugo bebontezese ---------- */
 /* 2026-11-16: a repoba tett masolat elsobbseget kap (docs-src), hogy a build
