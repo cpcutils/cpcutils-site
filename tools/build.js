@@ -574,7 +574,7 @@ write('about.html', page({
     </article>
     <article class="card prose-card"><h2>Questions or feedback</h2>
       <p>Write to us in English or Hungarian — see <a href="/contact">contact</a>. Bug reports with the program version, your Windows version and the build log are usually enough to reproduce a problem.</p>
-      <p>Built and supported in Hungary — a small Hungarian team, in Pécs.</p>
+      <p>Built and supported in Hungary — an independent Hungarian repair shop in Pécs.</p>
       <p><a class="btn btn-ghost" href="/contact">Contact ${icon('arrow-right', 15)}</a></p>
     </article>
   </div></section>`
