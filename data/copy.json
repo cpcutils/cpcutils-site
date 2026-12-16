@@ -794,6 +794,27 @@
       "h": "What is CPC Utils?",
       "sub": "One brand, one rule: every program does a single job on a stick."
     },
+    "gallery": {
+      "h": "Screenshots",
+      "sub": "A few screens from both programs. Click any image to open it full size.",
+      "builder": [
+        { "src": "/docs/assets/img/en/04-source.png", "alt": "The Source tab with a selected archive and the validation list", "caption": "Source: archive or folder, validated before the build" },
+        { "src": "/docs/assets/img/en/08-installer.png", "alt": "The Installer tab", "caption": "Installer mode: shortcuts, uninstall entry, UAC" },
+        { "src": "/docs/assets/img/en/09-build.png", "alt": "Build in progress: log and progress bar", "caption": "Build log and progress in real time" },
+        { "src": "/docs/assets/img/en/11-verify.png", "alt": "The Check tab after a successful verification (green Passed state)", "caption": "Check: every line green before you ship" },
+        { "src": "/docs/assets/img/en/10-unpacker.png", "alt": "The Unpacker tab", "caption": "Unpacker: open a package without installing" },
+        { "src": "/docs/assets/img/en/12-license.png", "alt": "The License tab", "caption": "License: enter the key once" }
+      ],
+      "launcher": [
+        { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "The launcher window with a grouped tool list and the info bar.", "caption": "Grouped tool list with the info bar" },
+        { "src": "/docs/launcher/assets/img/en/02-interface-editor.webp", "alt": "The item editor: icon, display name, target path, arguments, group, start folder, desktop name and the per-item switches.", "caption": "Edit an item: icon, name, path, arguments" },
+        { "src": "/docs/launcher/assets/img/en/03-groups.webp", "alt": "The group manager with reorder buttons and the hidden flag.", "caption": "Group manager: order, rename, hide" },
+        { "src": "/docs/launcher/assets/img/en/04-search.webp", "alt": "The quick search window with matches from the profile and from the Start menu.", "caption": "Quick search: profile and Start menu" },
+        { "src": "/docs/launcher/assets/img/en/05-profiles.webp", "alt": "The profile switch in the top bar with the profile actions.", "caption": "Profiles: switch in the top bar" },
+        { "src": "/docs/launcher/assets/img/en/06-icons.webp", "alt": "The icon picker: file icons and library icons in one grid.", "caption": "Icon picker: file icons and library icons" },
+        { "src": "/docs/launcher/assets/img/en/07-winpe.webp", "alt": "The launcher running in WinPE with the PE profile and desktop shortcuts.", "caption": "The same list in WinPE" }
+      ]
+    },
     "faq": {
       "h": "Questions about CPC Utils",
       "items": [

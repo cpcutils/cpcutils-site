@@ -233,6 +233,16 @@ const home = page({
   </div>
 </section>
 
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="section-head"><h2 class="reveal">${esc(copy.home.gallery.h)}</h2><p class="section-sub reveal">${esc(copy.home.gallery.sub)}</p></div>
+    ${[['builder', 'CPC 7z SFX Builder'], ['launcher', 'CPC MInst Launcher']].map(([k, nm]) => `<div class="gallery-block">
+      <h3 class="with-ico">${appImg(appOf(nm))}<span>${esc(nm)}</span></h3>
+      <div class="gal-grid">${copy.home.gallery[k].map(g => `<figure class="gal-item reveal"><div class="zoomwrap" data-zoom="${esc(g.src)}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="${esc(g.src)}?v=${BUILDV}" alt="${esc(g.alt)}" loading="lazy"></div><figcaption>${esc(g.caption)}</figcaption></figure>`).join('')}</div>
+    </div>`).join('')}
+  </div>
+</section>
+
 <section class="section section-alt" id="faq">
   <div class="wrap">
     <div class="section-head"><h2 class="reveal">${esc(copy.home.faq.h)}</h2></div>
