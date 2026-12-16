@@ -655,6 +655,22 @@
         },
         "reverse": true
       },
+      "quicksearch": {
+        "h": "Ctrl+Q — the Beacon",
+        "sub": "One box for tools, the Start menu, math and the command line.",
+        "p": "Press Ctrl+Q anywhere and the Beacon opens over the bench. It looks in your tool list, your virtual folders and the Windows Start menu at once — type a sum and the answer is the first row.",
+        "items": [
+          "Your tools, virtual folders and Start menu apps in one list — up to six results, plus the web row.",
+          "Type a calculation: the result is the first row, Enter copies the number to the clipboard.",
+          "Start the line with > — 251 built-in command templates in your language, your own commands in commands.txt.",
+          "Paths like X:\\ or \\\\server\\share, and Settings pages like windows update or display, open directly.",
+          "Enter runs, Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
+        ],
+        "img": "launcher-search-startmenu.webp",
+        "alt": "The Beacon quick search window over the desktop: Start menu results, Settings pages, the web row and the keycap hints under the list",
+        "img2": "launcher-search-calc.webp",
+        "alt2": "A calculation in the quick search: 150+80*3/2 = 270 as the first row"
+      },
       "features": {
         "h": "The parts you use every day",
         "sub": "Small things that decide whether a launcher survives a working day.",
@@ -683,6 +699,10 @@
           {
             "q": "Is it free?",
             "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. The PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90): all three add automatic updates, the Continuous update channel and technical support - the PRO access is the same in each, only the amount differs."
+          },
+          {
+            "q": "What is the Beacon?",
+            "a": "The Ctrl+Q quick search window. Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading > it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
           },
           {
             "q": "Does it replace MInstAll?",

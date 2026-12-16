@@ -366,6 +366,14 @@ function productPage(id) {
       <div class="reveal"><h2>${esc(c.spotlight2.h)}</h2><p>${esc(c.spotlight2.p)}</p>${link(c.spotlight2.link)}</div>
     </div></section>` : '';
 
+  const quicksearch = c.quicksearch ? `<section class="section"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(c.quicksearch.h)}</h2>${c.quicksearch.sub ? `<p class="section-sub reveal">${esc(c.quicksearch.sub)}</p>` : ''}</div>
+      <div class="split">
+        <div class="qs-shots">${zoom(c.quicksearch, true)}${c.quicksearch.img2 ? zoom({ img: c.quicksearch.img2, alt: c.quicksearch.alt2 }, true) : ''}</div>
+        <div class="reveal"><p class="qs-lead">${esc(c.quicksearch.p)}</p><ul class="ticks">${c.quicksearch.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>
+      </div>
+    </div></section>` : '';
+
   const galleryImgs = c.gallery ? (c.gallery.items || (c.gallery.img ? [c.gallery] : [])) : [];
   const gallery = c.gallery ? `<section class="section"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(c.gallery.h)}</h2>${c.gallery.sub ? `<p class="section-sub reveal">${esc(c.gallery.sub)}</p>` : ''}</div>
@@ -398,7 +406,7 @@ function productPage(id) {
     active: 'products',
     ld: ldProduct(p, c),
     canonical: SITE + '/' + p.id,
-    content: hero + sections + steps + features + spotlight + spotlight2 + gallery + langs + closing + faqBlock + ctaBlock
+    content: hero + sections + steps + features + spotlight + quicksearch + spotlight2 + gallery + langs + closing + faqBlock + ctaBlock
   });
 }
 

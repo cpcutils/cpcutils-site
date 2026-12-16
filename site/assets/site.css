@@ -141,6 +141,8 @@ a:hover{color:var(--accent-text)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
 .split.reverse{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .split img{width:100%;border-radius:12px;border:1px solid var(--border);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.qs-shots{display:grid;gap:16px}
+.qs-lead{margin:0 0 14px;color:var(--text-soft)}
 
 /* tabs gallery */
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
