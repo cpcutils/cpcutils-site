@@ -170,6 +170,7 @@ a:hover{color:var(--accent-text)}
 .dl-meta dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-dim);margin-bottom:5px}
 .dl-meta dd{margin:0;color:var(--text)}
 .hint{font-size:.86rem;color:var(--text-dim)}
+.download-card .hint{margin-top:14px}
 
 /* prose */
 .prose-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px;align-items:stretch}
