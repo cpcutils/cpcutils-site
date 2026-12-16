@@ -23,6 +23,39 @@ const fmtSize = b => (b === undefined || b === null) ? '\u2014' : (b >= 1048576 
 const BUILDV = Date.now().toString(36);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const SITE = 'https://cpcutils.com';
+const ORG_ID = SITE + '/#organization';
+const WEBSITE_ID = SITE + '/#website';
+const orgNode = {
+  '@type': 'Organization',
+  '@id': ORG_ID,
+  name: 'Central PC Service Bt.',
+  alternateName: ['Central PC', 'CPC Utils'],
+  legalName: 'Central PC Service Bt.',
+  url: SITE + '/',
+  logo: SITE + '/assets/apple-touch-icon.png',
+  image: SITE + '/assets/img/hero-progress.png',
+  foundingDate: '2013',
+  address: { '@type': 'PostalAddress', streetAddress: 'Nagy Imre út 32.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' },
+  email: 'info@cpcutils.com',
+  taxID: '25504934-1-02',
+  sameAs: [
+    'https://www.centralpc.hu/',
+    'https://www.centralpc.hu/english/',
+    'https://g.page/CentralPCService',
+    'https://www.facebook.com/CentralPCService/',
+    'https://www.instagram.com/centralpc_hu',
+    'https://twitter.com/CPC_Service',
+    'https://www.youtube.com/channel/UCJ_FVlTBEnnQcWSA_qRXQMg'
+  ]
+};
+const websiteNode = {
+  '@type': 'WebSite',
+  '@id': WEBSITE_ID,
+  url: SITE + '/',
+  name: 'CPC Utils',
+  inLanguage: 'en',
+  publisher: { '@id': ORG_ID }
+};
 const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="" loading="lazy">` : '';
 const appOf = (name) => products.products.find(x => x.name === name) || null;
 // 2026-12-16: a help-oldalakon nincs navigáció a webre (a help fejlécben üres a hely)
@@ -93,7 +126,7 @@ function footer() {
   <div class="wrap footer-inner">
     <div class="foot-brand">
       <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">CPC Utils</span></a>
-      <p class="foot-note">Portable Windows tools that just run.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · 7632 Pécs, Nagy Imre út 32., Hungary · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">centralpc.hu</a></p>
+      <p class="foot-note">Portable Windows tools that just run.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · 7632 Pécs, Nagy Imre út 32., Hungary · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
     </div>
     ${cols}
   </div>
@@ -124,6 +157,7 @@ function page({ title, description, content, active = '', scripts = '', ld = '',
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png?v=${BUILDV}">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=${BUILDV}">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILDV}">
+<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': [orgNode, websiteNode] })}</script>
 ${ld}
 </head>
 <body>
@@ -139,20 +173,31 @@ ${scripts}
 </html>`;
 }
 
-function ldProduct(p, c) {
+function productNode(p, c) {
   const data = {
-    '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
+    '@id': SITE + '/' + p.id + '#software',
     name: p.name,
     applicationCategory: 'DeveloperApplication',
     operatingSystem: p.platform,
     description: c.lead,
     url: SITE + '/' + p.id,
-    publisher: { '@type': 'Organization', name: 'Central PC Service Bt.' }
+    inLanguage: 'en',
+    publisher: { '@id': ORG_ID },
+    brand: { '@type': 'Brand', name: 'CPC Utils' }
   };
+  const shot = (c.gallery && c.gallery.items && c.gallery.items[0] && c.gallery.items[0].img) || (c.heroShot && c.heroShot.img);
+  if (shot) data.screenshot = SITE + '/assets/img/' + shot;
   const rel = latestRelease(p.id);
   if (rel) { data.softwareVersion = rel.version; data.fileSize = rel.size + ' bytes'; data.datePublished = rel.date; }
-  return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
+  return data;
+}
+function ldProduct(p, c) {
+  return `<script type="application/ld+json">${JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, productNode(p, c)))}</script>`;
+}
+function homeLd() {
+  const apps = products.products.filter(p => p.api).map(p => productNode(p, copy.productPages[p.id]));
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': apps })}</script>`;
 }
 
 /* ---------- home ---------- */
@@ -179,6 +224,7 @@ const heroLines = copy.hero.h1Lines.map((l, i) =>
 const home = page({
   title: copy.meta.title,
   description: copy.meta.description,
+  ld: homeLd(),
   content: `
 <section class="hero">
   <div class="hero-glow" aria-hidden="true"></div>
