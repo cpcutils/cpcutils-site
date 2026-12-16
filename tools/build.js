@@ -104,7 +104,6 @@ function nav(active = '') {
         <a class="nav-link" href="/contact">Contact ${icon('chevron-down', 14)}</a>
         <div class="menu">
           <a href="/contact">Contact</a>
-          <a href="/about">About CPC Utils</a>
           <a href="/faq">FAQ</a>
         </div>
       </div>
