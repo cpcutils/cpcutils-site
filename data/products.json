@@ -26,7 +26,7 @@
       "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
         "Folder or archive in, one exe out",
-        "Search a 6,500-file list by typing",
+        "Search an 8,000-file list by typing",
         "Installer mode, signing, silent builds",
         "Check page tests the result before you ship",
         "2 MB, no .NET, no runtime"

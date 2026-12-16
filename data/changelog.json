@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 12:04:56",
+  "generated": "2026-12-16 21:26:05",
   "products": [
     {
       "id": "sfx-builder",
@@ -96,88 +96,88 @@
       "name": "CPC MInst Launcher",
       "releases": [
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.11",
-          "build": 511,
-          "size": 1007104,
-          "sha": "716f0eda0fe21850621e41de86bf645d798ee17703f6d457c876cc10a127a678"
+          "date": "2026-12-16",
+          "version": "1.0.8.41",
+          "build": 841,
+          "size": 1350656,
+          "sha": "e2dbc161be43a61aee96b9520779b25d1a784cf1e1b2f5716ae1a7cea602be8a"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.10",
-          "build": 510,
-          "size": 1007104,
-          "sha": "f50116bddb27cc2950b1772ea1f258646a7e38a3d5c6771f54b99fc3843612b6"
+          "date": "2026-12-16",
+          "version": "1.0.8.40",
+          "build": 840,
+          "size": 1350656,
+          "sha": "7a246d3e6d8e29e5f2382d2057b2d7c25c49f191c9f5d001f58726026fc1d845"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.9",
-          "build": 509,
-          "size": 1007104,
-          "sha": "bc05712da33899e7c50adeeaf4f00afaac7c841702c8d71f92903f1690820144"
+          "date": "2026-12-16",
+          "version": "1.0.8.39",
+          "build": 839,
+          "size": 1351168,
+          "sha": "9e2b379e4f45c3d5517c9118ccda550d34ca05578e1c6f8f700b42c6077d55ee"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.8",
-          "build": 508,
-          "size": 1007104,
-          "sha": "4327f2f0114363872017cee68c9b09451d0553f4d93735aafd4164825c99e8eb"
+          "date": "2026-12-16",
+          "version": "1.0.8.38",
+          "build": 838,
+          "size": 1350656,
+          "sha": "db71f426efc2fa5d1e2462ac53f2095d27ef0e4155a4bf7191130f6e005f54b4"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.7",
-          "build": 507,
-          "size": 1007104,
-          "sha": "f446cc3c15a6110aad8b274161e0530f825cd963d564f4b3b4fd59d62702dd95"
+          "date": "2026-12-16",
+          "version": "1.0.8.37",
+          "build": 837,
+          "size": 1350656,
+          "sha": "c827388498af7d92a8f31bd78332e185489d15889c437f3bc9ad9af7df438d55"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.6",
-          "build": 506,
-          "size": 1007104,
-          "sha": "5ff448a8189a88bcd380961e3a11ebac0217765527d0691ff703c30b450f49d0"
+          "date": "2026-12-16",
+          "version": "1.0.8.36",
+          "build": 836,
+          "size": 1350144,
+          "sha": "7b73c80858e5cd1e5e4f42d5c3eae2a25c0ad444191d4c931d613eace00982c4"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.5",
-          "build": 505,
-          "size": 1007104,
-          "sha": "0ed7faa537b60c1a1a4492713932e9826ad103ca3abc9dcf3d417abb0a59c979"
+          "date": "2026-12-16",
+          "version": "1.0.8.35",
+          "build": 835,
+          "size": 1350144,
+          "sha": "577ea0373f4b0aed151f79cbcab8c3ac09ce18bd650615205a559d743b7b31ce"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.4",
-          "build": 504,
-          "size": 1006080,
-          "sha": "845c9a1ed2eacfedecc65d8603b78a68ff1afb0a293ea0bdfe1964b61739aa38"
+          "date": "2026-12-16",
+          "version": "1.0.8.34",
+          "build": 834,
+          "size": 1349632,
+          "sha": "1b032d9455791e0e367843b446355475200f0e09b388e376a22d50c93a928162"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.3",
-          "build": 503,
-          "size": 1006080,
-          "sha": "ebc658bc3dfd982613f7552dc151ac7275675d92c9dd390f834c3a740e674efc"
+          "date": "2026-12-16",
+          "version": "1.0.8.33",
+          "build": 833,
+          "size": 1349632,
+          "sha": "8ebcee1c008c265219d626377331a2da9a4ba8b73a50652aeedb08929ced20ac"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.2",
-          "build": 502,
-          "size": 1006080,
-          "sha": "ba1aa6f8009b4297b161bc4d02853ff34ca996e21055874b89443056100f03d7"
+          "date": "2026-12-16",
+          "version": "1.0.8.32",
+          "build": 832,
+          "size": 1349632,
+          "sha": "5f290566edc9a3f4fb219e6e05af76cc1c006677c7ea3a34e24f2a94b7838dc5"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.1",
-          "build": 501,
-          "size": 1005568,
-          "sha": "b8f4f90dcbecb8caa082ced68558a9b17ba439c5c6c95ecf3cf74be2ec3c3dd2"
+          "date": "2026-12-16",
+          "version": "1.0.8.31",
+          "build": 831,
+          "size": 1349632,
+          "sha": "8e2833778acbc010c0fe0a94e65842f4cb5a9a73deaa007251ff80f00f7f1b9b"
         },
         {
-          "date": "2026-11-28",
-          "version": "1.0.5.0",
-          "build": 500,
-          "size": 1005056,
-          "sha": "bf3f47d311682ac57fc1f9821344adeec851833d21cfc0cf6b996b7bc7c6d7d4"
+          "date": "2026-12-16",
+          "version": "1.0.8.30",
+          "build": 830,
+          "size": 1349632,
+          "sha": "c4b1f3d99a6e0dcec05dd2dfc7738f62cb9e28cc5a821ccff7682d9a2e0911b2"
         }
       ]
     }

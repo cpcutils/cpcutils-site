@@ -206,7 +206,7 @@ function productCards() {
     <article class="card product-card${p.accent ? ' is-accent' : ''} reveal">
       <div class="product-head">
         <span class="product-icon${p.appIcon ? ' has-app' : ''}">${p.appIcon ? `<img src="${esc(p.appIcon)}?v=${BUILDV}" alt="" width="42" height="42">` : icon(p.icon, 20)}</span>
-        <span class="badge${p.status === 'available' ? ' badge-ok' : ''}">${esc(p.statusLabel)}</span>
+        <span class="product-badges"><span class="badge${p.status === 'available' ? ' badge-ok' : ''}">${esc(p.statusLabel)}</span>${p.api && versionOf(p.id) ? `<span class="badge badge-ver">${esc(versionOf(p.id))}</span>` : ''}</span>
       </div>
       <h3>${esc(p.name)}</h3>
       <p class="product-tag">${esc(p.tagline)}</p>
