@@ -30,12 +30,13 @@ const orgNode = {
   '@id': ORG_ID,
   name: 'Central PC Service Bt.',
   alternateName: ['Central PC', 'CPC Utils'],
-  legalName: 'Central PC Service Bt.',
+  legalName: 'Central PC Service Szolgáltató Betéti Társaság',
   url: SITE + '/',
   logo: SITE + '/assets/apple-touch-icon.png',
   image: SITE + '/assets/img/hero-progress.png',
-  foundingDate: '2013',
-  address: { '@type': 'PostalAddress', streetAddress: 'Nagy Imre út 32.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' },
+  foundingDate: '2016',
+  address: { '@type': 'PostalAddress', streetAddress: 'Anikó utca 12. 9. em. 28.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' },
+  location: { '@type': 'Place', name: 'Central PC shop', address: { '@type': 'PostalAddress', streetAddress: 'Nagy Imre út 32.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' } },
   email: 'info@cpcutils.com',
   taxID: '25504934-1-02',
   sameAs: [
@@ -542,7 +543,7 @@ write('about.html', page({
   content: `<section class="page-head"><div class="wrap"><h1>Built on a service bench, not in a marketing department</h1>
   <p class="lead">CPC Utils is the software brand of Central PC Service Bt., a computer and laptop repair shop in Pécs, Hungary — repairing, building and deploying real machines since 2013.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>Who we are</h2><p><strong>Central PC Service Bt.</strong> has been repairing and building computers in Pécs since 2013, from the same address: 7632 Pécs, Nagy Imre út 32. (entrance from Melinda utca). The company was founded by senior IT specialists, and the workshop is still the centre of everything we do.</p>
+    <article class="card prose-card"><h2>Who we are</h2><p><strong>Central PC</strong> has been repairing and building computers in Pécs since 2013, at the same shop: 7632 Pécs, Nagy Imre út 32. (entrance from Melinda utca). The company behind it, <strong>Central PC Service Bt.</strong>, was registered in 2016; its registered seat is in Pécs. The shop was founded by senior IT specialists, and the workshop is still the centre of everything we do.</p>
     <p>Our background reaches beyond the shop: broadcast media and radio (Pécs TV &amp; Radio), server operations (InfoComplex ServerPark) and decades of practical IT infrastructure work. That mix — hardware repair, servers, imaging, networks — is where these tools come from.</p>
     <p>More about the shop and its services: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a>.</p></article>
     <article class="card prose-card"><h2>Why these tools exist</h2><p>Every program here started as an internal utility. We needed a reliable way to turn a folder into a self-extracting package, and a launcher that carries the same tool list from Windows into WinPE. The first versions lived on our service sticks; when partners and customers kept asking for them, we polished, packaged and released them.</p>
@@ -562,8 +563,9 @@ write('about.html', page({
   <section class="section"><div class="wrap prose-grid">
     <article class="card prose-card"><h2>Company details</h2>
       <ul>
-        <li><strong>Central PC Service Bt.</strong></li>
-        <li>7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
+        <li><strong>Central PC Service Bt.</strong> (Central PC Service Szolgáltató Betéti Társaság)</li>
+        <li>Registered seat: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary</li>
+        <li>Shop and service site: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
         <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02</li>
         <li>Shop website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
         <li>Product support: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>
@@ -622,7 +624,7 @@ write('legal/terms.html', page({
   canonical: SITE + '/legal/terms',
   content: `<section class="page-head"><div class="wrap"><h1>Terms of service</h1><p class="lead">Who sells what, under which terms, and where to ask if something is unclear.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>Who we are</h2><p>CPC Utils is the software brand of <strong>Central PC Service Bt.</strong>, 7632 Pécs, Nagy Imre u. 32., Hungary (company registration no. 02-06-074448, tax no. 25504934-1-02).</p><p>Contact: <strong>support@cpcutils.com</strong> (licences and product support) and <strong>info@cpcutils.com</strong> (everything else).</p></article>
+    <article class="card prose-card"><h2>Who we are</h2><p>CPC Utils is the software brand of <strong>Central PC Service Bt.</strong>, registered seat: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary; shop and service site: 7632 Pécs, Nagy Imre út 32., Hungary (company registration no. 02-06-074448, tax no. 25504934-1-02).</p><p>Contact: <strong>support@cpcutils.com</strong> (licences and product support) and <strong>info@cpcutils.com</strong> (everything else).</p></article>
     <article class="card prose-card"><h2>What we sell</h2><p>We sell licences to use our Windows desktop programs: <strong>CPC 7z SFX Builder</strong> (a self-extracting archive builder) and <strong>CPC MInst Launcher</strong> (an application launcher for Windows and WinPE). The free editions are free to use. The paid editions are software licences: not a physical product, and not a service.</p></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">
