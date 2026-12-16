@@ -365,7 +365,7 @@ const planCard = p => `<article class="card plan${p.highlight ? ' plan-hl' : ''}
 
 const buy = page({
   title: 'Pricing — CPC Utils',
-  description: 'CPC Utils pricing: CPC 7z SFX Builder free or Pro $30; CPC MInst Launcher free, with a lifetime PRO licence in three tiers ($9.90, $14.90, $19.90).',
+  description: 'CPC Utils pricing: CPC 7z SFX Builder free or Pro $29.90; CPC MInst Launcher free, with a lifetime PRO licence in three tiers ($9.90, $14.90, $19.90).',
   active: 'buy',
   canonical: SITE + '/buy',
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.pricing.h1)}</h1><p class="lead">${esc(copy.pricing.lead)}</p>

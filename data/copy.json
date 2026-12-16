@@ -59,7 +59,7 @@
     "items": [
       {
         "q": "Is it really free?",
-        "a": "Yes, and the packages are yours: anything you build with the free edition can be used without limits. Free adds a short branding splash to the package it builds. Pro ($30, perpetual) removes it, adds installer mode and silent packages, and includes 12 months of updates and support."
+        "a": "Yes, and the packages are yours: anything you build with the free edition can be used without limits. Free adds a short branding splash to the package it builds. Pro ($29.90, perpetual) removes it, adds installer mode and silent packages, and includes 12 months of updates and support."
       },
       {
         "q": "Do I need .NET or an installation?",
@@ -91,7 +91,7 @@
       },
       {
         "q": "How much do the licences cost?",
-        "a": "CPC 7z SFX Builder is free; Pro is $30 perpetual, with 12 months of updates and an optional $10/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
+        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $10/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
       },
       {
         "q": "How do I buy a licence?",
@@ -106,7 +106,7 @@
   },
   "pricing": {
     "h1": "Pricing",
-    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $30 with 12 months of updates, and the Launcher is free, with a lifetime PRO licence in three tiers - the same PRO access in each.",
+    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a lifetime PRO licence in three tiers - the same PRO access in each.",
     "howto": "Checkout is not live yet. To buy a licence today, write to support@cpcutils.com with the product name and your company details. You will get the key and the invoice by email, usually the same day.",
     "note": "All prices in USD. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
@@ -167,7 +167,7 @@
           },
           {
             "name": "Pro",
-            "price": "$30",
+            "price": "$29.90",
             "per": "one-time, perpetual",
             "sub": "For packages that carry your name and your installer.",
             "highlight": true,

@@ -17,7 +17,7 @@
         "Installer mode adds wizard pages, shortcuts and an uninstall entry, and the same package can be built without a window for unattended deployment. The result can be signed with your own certificate from the Windows certificate store, with a timestamp.",
         "Before you ship, the Check page unpacks the built exe and tests it, and says Passed only when every line is green. Sources: 7z, zip, rar, tar, gz, bz2, xz, cab and iso. Any number of build profiles, 12 interface languages."
       ],
-      "spec": "2 MB · 64-bit Windows · 12 languages · Free, Pro $30",
+      "spec": "2 MB · 64-bit Windows · 12 languages · Free, Pro $29.90",
       "status": "available",
       "statusLabel": "Available",
       "accent": true,
