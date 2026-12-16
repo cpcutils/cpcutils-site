@@ -645,8 +645,8 @@
         }
       ],
       "spotlight": {
-        "img": "launcher-search.png",
-        "alt": "Three partition tools left after typing partition: the search filters the grouped list while the info bar shows size, path and platform",
+        "img": "launcher-dock.webp",
+        "alt": "The launcher docked at the right edge of the desktop: groups and tools, with the selected item's size and path in the info bar",
         "h": "Two keystrokes instead of a scroll",
         "p": "Filtering happens on the list you already have, not in a new window. Type a few letters, watch the groups collapse to matching tools, and read the size, path and OS from the info bar.",
         "link": {
@@ -780,8 +780,8 @@
       "spotlight2": {
         "h": "One item, every field",
         "p": "Name, target path, arguments, group and start folder in a single window. The icon can be changed by clicking it, and the checkbox row decides whether the item is hidden, 64-bit only, on the desktop, or runs at boot.",
-        "img": "launcher-edit.png",
-        "alt": "Edit window of CPC MInst Launcher with the fields of a backup tool selected",
+        "img": "launcher-editor-purple.webp",
+        "alt": "The item editor over the desktop: icon, display name, target path, arguments and the per-item switches, with the launcher list behind it",
         "reverse": true,
         "link": {
           "label": "Free Download",
@@ -789,18 +789,18 @@
         }
       },
       "gallery": {
-        "h": "Settings that fit in one screen",
-        "sub": "Language, startup behaviour, text size, tray behaviour and the log — no tabs, no registry, nothing to install.",
+        "h": "Two windows you will open often",
+        "sub": "Profiles and groups: the whole list structure, editable in a couple of clicks — no registry, nothing to install.",
         "items": [
           {
-            "img": "launcher-settings.png",
-            "alt": "Settings window of CPC MInst Launcher: language, startup, text size, tray behaviour",
-            "caption": "Settings — one screen, no registry"
+            "img": "launcher-profiles-window.webp",
+            "alt": "Profiles window of CPC MInst Launcher: the profile list and the actions below it",
+            "caption": "Profiles — load, duplicate, rename, delete"
           },
           {
-            "img": "launcher-backup.png",
-            "alt": "Timestamped profile backups in the _backup folder",
-            "caption": "Every save leaves a timestamped backup"
+            "img": "launcher-groups.webp",
+            "alt": "The group manager with reorder buttons and the hidden flag",
+            "caption": "Group manager — reorder, rename, hide"
           }
         ]
       }
