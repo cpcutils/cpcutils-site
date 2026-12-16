@@ -172,16 +172,6 @@ a:hover{color:var(--accent-text)}
 .hint{font-size:.86rem;color:var(--text-dim)}
 .download-card .hint{margin-top:14px}
 
-/* hero: egyoszlopos elrendezés nagy képernyőn, hogy a képernyőkép olvasható legyen */
-@media (min-width:1021px){
-  .hero-grid{grid-template-columns:1fr;gap:30px}
-  .hero-grid>div:first-child{max-width:880px}
-  .shots{min-height:0;margin-top:6px;display:flex;flex-direction:column;gap:20px}
-  .shot-main{width:100%;order:1}
-  .shot-back{position:relative;order:2;left:auto;bottom:auto;width:56%;margin-left:auto;transform:none;opacity:1}
-  .shot-card{right:auto;left:0;bottom:6%}
-}
-
 /* prose */
 .prose-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px;align-items:stretch}
 .doc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
