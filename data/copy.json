@@ -832,7 +832,7 @@
         },
         {
           "q": "Do I need an account or an email address?",
-          "a": "No. There is no account, no newsletter and no telemetry. You download the exe, run it, and the program keeps its settings next to itself."
+          "a": "No account or email is required to download or run the free editions. There is no account, no newsletter and no telemetry. An email address is only needed when purchasing a paid licence, so the key and the receipt can be delivered."
         },
         {
           "q": "Does it run on 32-bit Windows?",
@@ -844,7 +844,7 @@
         },
         {
           "q": "Where is the documentation?",
-          "a": "Under Docs: the full user guide for the builder and for the launcher, including profiles, WinPE behaviour and the command line."
+          "a": "The full user guide for both programs is on this site under Docs (/docs). The same help (English and Hungarian) ships in the program package: the builder's help folder and the launcher's help folder."
         }
       ]
     },
