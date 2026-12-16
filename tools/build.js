@@ -558,6 +558,7 @@ write('about.html', page({
       <article class="card prose-card"><h2>Deployment that repeats</h2><p>Images, driver packs, backup jobs and service media are produced from the same definitions, so setting up a machine is a repeatable process instead of a folder full of notes. That is the workflow these tools grew out of.</p></article>
       <article class="card prose-card"><h2>What that means for you</h2><ul><li>A single portable executable: nothing to install, no .NET, no runtime.</li><li>Settings next to the program, not in the registry.</li><li>No account, no telemetry, no email required to download.</li><li>Output you can check before it leaves your hands.</li><li>Code-signed releases with a Microsoft-trusted certificate.</li></ul></article>
     </div>
+    <article class="card prose-card" style="margin-top:18px"><h2>What comes next</h2><p>More tools are in the works — small, single-purpose utilities for technicians and power users, built the same way as the two programs here: portable, no installer, no runtime. Some will be free, some will carry a small licence fee.</p><p>They are shared with the community as they become ready: each one gets a page here and an entry in the <a href="/changelog">changelog</a>.</p></article>
   </div></section>
   <section class="section"><div class="wrap prose-grid">
     <article class="card prose-card"><h2>Company details</h2>
