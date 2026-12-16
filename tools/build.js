@@ -108,9 +108,9 @@ function page({ title, description, content, active = '', scripts = '', ld = '',
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${SITE}/assets/img/hero-progress.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=${BUILDV}">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png?v=${BUILDV}">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=${BUILDV}">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILDV}">
 ${ld}
 </head>
