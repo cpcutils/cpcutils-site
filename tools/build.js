@@ -108,7 +108,9 @@ function page({ title, description, content, active = '', scripts = '', ld = '',
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:image" content="${SITE}/assets/img/hero-progress.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=${BUILDV}">
 ${ld}
 </head>
@@ -537,7 +539,6 @@ write('legal/third-party.html', page({
   </div>
   <p class="hint" style="margin-top:26px">The complete licence texts ship with each release and are linked from the program's License page.</p></section>`
 }));
-write('assets/favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B4BC4"/><stop offset="1" stop-color="#4133A0"/></linearGradient></defs><rect width="32" height="32" rx="8" fill="url(#g)"/><path d="M20.6 12.1a6 6 0 1 0 0 7.8" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>');
 write('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cpcutils.com/sitemap.xml\n');
 /* ---------- docs: a meglevo sugo bebontezese ---------- */
 /* 2026-11-16: a repoba tett masolat elsobbseget kap (docs-src), hogy a build
