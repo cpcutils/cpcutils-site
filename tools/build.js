@@ -23,6 +23,8 @@ const fmtSize = b => (b === undefined || b === null) ? '\u2014' : (b >= 1048576 
 const BUILDV = Date.now().toString(36);
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const SITE = 'https://cpcutils.com';
+const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="" loading="lazy">` : '';
+const appOf = (name) => products.products.find(x => x.name === name) || null;
 
 const ICONS = {
   'package-plus': 'M12 3l9 5v8l-9 5-9-5V8l9-5zm0 2.3L5 9.1v6.8l7 3.9 7-3.9V9.1l-7-3.8zM11 9h2v3h3v2h-3v3h-2v-3H8v-2h3V9z',
@@ -151,7 +153,7 @@ function productCards() {
         <span class="product-icon">${icon(p.icon, 20)}</span>
         <span class="badge${p.status === 'available' ? ' badge-ok' : ''}">${esc(p.statusLabel)}</span>
       </div>
-      <h3>${esc(p.name)}</h3>
+      <h3 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h3>
       <p class="product-tag">${esc(p.tagline)}</p>
       <ul class="ticks">${p.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
       <div class="product-foot">
@@ -211,7 +213,7 @@ const home = page({
     <div class="section-head"><h2 class="reveal">${esc(copy.home.whatIs.h)}</h2><p class="section-sub reveal">${esc(copy.home.whatIs.sub)}</p></div>
     <div class="prose-grid">
       ${products.products.filter(p => p.status !== 'placeholder').map(p => `<article class="card prose-card reveal">
-        <h2>${esc(p.name)}</h2>
+        <h2 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h2>
         <p class="prose-lead">${esc(p.tagline)}</p>
         ${(Array.isArray(p.long) ? p.long : [p.long || p.blurb || p.tagline]).map(t => `<p class="prose-body">${esc(t)}</p>`).join('')}
         <ul class="ticks">${p.bullets.map(b => `<li>${esc(b)}</li>`).join('')}</ul>
@@ -258,7 +260,7 @@ function productPage(id) {
     ? `<a class="btn btn-ghost btn-lg" href="${c.secondary.href}">${esc(c.secondary.label)} ${icon('arrow-right', 15)}</a>` : '';
   const head = `
       <p class="pill"><span class="tag">${esc(p.statusLabel)}</span> ${esc(p.platform)}</p>
-      <h1>${esc(c.h1)}</h1>
+      <h1 class="with-ico">${appImg(p)}<span>${esc(c.h1)}</span></h1>
       <p class="hero-sub">${esc(c.lead)}</p>
       <div class="hero-actions">${actions}${secondary}</div>`;
 
@@ -338,7 +340,7 @@ const download = page({
   <section class="section"><div class="wrap">
     ${products.products.filter(p => p.status !== 'placeholder').map(p => p.api ? `
     <article class="card download-card" data-api="${esc(p.api)}" data-product="${esc(p.id)}">
-      <div class="dl-head"><h2>${esc(p.name)}</h2><span class="badge badge-ok">${esc(p.statusLabel)}</span></div>
+      <div class="dl-head"><h2 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h2><span class="badge badge-ok">${esc(p.statusLabel)}</span></div>
       <dl class="dl-meta">
         <div><dt>Version</dt><dd class="dl-version">${esc(versionOf(p.id) || '—')}</dd></div>
         <div><dt>Released</dt><dd class="dl-date">${esc((latestRelease(p.id) || {}).date || '—')}</dd></div>
@@ -349,7 +351,7 @@ const download = page({
       <p class="hint">No account, no email. The program is not code-signed yet, so Windows may show the SmartScreen prompt.</p>
     </article>` : `
     <article class="card download-card" style="margin-top:18px">
-      <div class="dl-head"><h2>${esc(p.name)}</h2><span class="badge">${esc(p.statusLabel)}</span></div>
+      <div class="dl-head"><h2 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h2><span class="badge">${esc(p.statusLabel)}</span></div>
       <p class="hint" style="margin:10px 0 16px">${esc(p.blurb || p.tagline)}</p>
       <a class="btn btn-primary btn-lg" href="/contact">Ask about it</a>
     </article>`).join('')}
@@ -373,7 +375,7 @@ const buy = page({
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.pricing.h1)}</h1><p class="lead">${esc(copy.pricing.lead)}</p>
     <div class="hero-actions"><a class="btn btn-primary btn-lg" href="/download">${icon('download', 18)} ${esc(copy.buy.cta)}</a></div></div></section>
     ${copy.pricing.products.map(pr => `<section class="section"><div class="wrap">
-      <div class="section-head"><h2>${esc(pr.name)}</h2><p class="section-sub">${esc(pr.sub)}</p></div>
+      <div class="section-head"><h2 class="with-ico">${appImg(appOf(pr.name))}<span>${esc(pr.name)}</span></h2><p class="section-sub">${esc(pr.sub)}</p></div>
       <div class="plan-grid${pr.plans.length === 4 ? ' plan-grid-4' : ''}">${pr.plans.map(planCard).join('')}</div>
       ${pr.note ? `<p class="hint" style="margin-top:18px">${esc(pr.note)}</p>` : ''}
     </div></section>`).join('')}
@@ -432,7 +434,7 @@ write('changelog.html', page({
   canonical: SITE + '/changelog',
   content: `<section class="page-head"><div class="wrap"><h1>Changelog</h1><p class="lead">Every build is recorded with its version, date, size and SHA-256. The download page always shows the current one.</p></div></section>
   ${chlog ? chlog.products.map(p => `<section class="section"><div class="wrap">
-    <div class="section-head"><h2 class="reveal">${esc(p.name)}</h2></div>
+    <div class="section-head"><h2 class="reveal with-ico">${appImg(appOf(p.name))}<span>${esc(p.name)}</span></h2></div>
     ${highlightsOf(p.id).map(h => `<article class="card hl-card"><div class="hl-head"><h3>${esc(h.title)}</h3><span class="hl-range mono">${esc(h.range)} · ${esc(h.date)}</span></div><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></article>`).join('\n    ')}
     ${relTable(p)}
   </div></section>`).join('\n  ') : `<section class="section"><div class="wrap"><p class="hint">Release history is being assembled. <a href="/download">Current version and checksum</a></p></div></section>`}

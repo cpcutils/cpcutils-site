@@ -23,6 +23,7 @@
       "accent": true,
       "platform": "64-bit Windows",
       "icon": "package-plus",
+      "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
         "Folder or archive in, one exe out",
         "Search a 6,500-file list by typing",
@@ -48,6 +49,7 @@
       "accent": false,
       "platform": "64-bit Windows and WinPE",
       "icon": "grid-2x2",
+      "appIcon": "/assets/img/launcher-icon.png",
       "bullets": [
         "Grouped tool list with type-to-search",
         "One profile, Windows and WinPE",
