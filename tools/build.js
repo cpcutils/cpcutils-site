@@ -348,13 +348,34 @@ const download = page({
         <div><dt>SHA-256</dt><dd class="dl-sha mono">${esc(((latestRelease(p.id) || {}).sha || '—').slice(0, 20))}…</dd></div>
       </dl>
       <a class="btn btn-primary btn-lg dl-btn" href="#" rel="noopener">${icon('download', 18)} ${esc(copy.productCard.download)}</a>
-      <p class="hint">No account, no email. The program is not code-signed yet, so Windows may show the SmartScreen prompt.</p>
+      <p class="hint">No account, no email. Code-signed by Central PC Service Bt. with a Microsoft-trusted certificate — details below.</p>
     </article>` : `
     <article class="card download-card" style="margin-top:18px">
       <div class="dl-head"><h2 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h2><span class="badge">${esc(p.statusLabel)}</span></div>
       <p class="hint" style="margin:10px 0 16px">${esc(p.blurb || p.tagline)}</p>
       <a class="btn btn-primary btn-lg" href="/contact">Ask about it</a>
     </article>`).join('')}
+  </div></section>
+  <section class="section section-alt"><div class="wrap">
+    <div class="section-head"><h2>Signed releases</h2><p class="section-sub">What the signature on the exe proves, and how to check the file yourself.</p></div>
+    <div class="prose-grid">
+      <article class="card prose-card"><h2>Who signed it</h2>
+        <p>Both programs are code-signed by <strong>Central PC Service Bt.</strong> with a Microsoft-trusted code-signing certificate (Microsoft Trusted Signing). Windows verifies that signature before it runs the file.</p>
+        <ul>
+          <li>Publisher as Windows shows it: <strong>Central PC Service Bt.</strong></li>
+          <li>Certificate issued by: Microsoft (Microsoft ID Verified CS EOC CA 03)</li>
+          <li>The signature covers the whole file — a modified or repacked download shows as unsigned or invalid.</li>
+        </ul>
+      </article>
+      <article class="card prose-card"><h2>Check it yourself</h2>
+        <ul>
+          <li><strong>Windows:</strong> right-click the .exe → Properties → Digital Signatures — the signer should be Central PC Service Bt.</li>
+          <li><strong>PowerShell:</strong> <code>Get-AuthenticodeSignature .\<i>file</i>.exe</code> — <code>Status</code> should be <code>Valid</code>.</li>
+          <li><strong>SHA-256:</strong> compare the hash shown on this page with <code>Get-FileHash <i>file</i> -Algorithm SHA256</code>.</li>
+        </ul>
+      </article>
+    </div>
+    <p class="hint" style="margin-top:18px">Windows SmartScreen may still warn on a brand-new release: that is download reputation, not a missing signature. If it does, choose "More info" and check that the publisher says Central PC Service Bt.</p>
   </div></section>`,
   scripts: `<script src="/assets/download.js?v=${BUILDV}" defer></script>`
 });

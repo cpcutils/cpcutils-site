@@ -69,6 +69,7 @@
       "accent": false,
       "platform": "Windows",
       "icon": "wrench",
+      "appIcon": "/assets/img/more-tools-icon.png",
       "bullets": [
         "Small, single-exe utilities",
         "Portable first, nothing to install",
