@@ -1,0 +1,88 @@
+{
+  "shared": {
+    "h": "Ami minden CPC Utils eszközben közös",
+    "sub": "A szabályok, amelyeket nem szegünk meg, bármelyik programot is választja.",
+    "items": [
+      {
+        "h": "Egy exe, semmi telepítenivaló",
+        "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítés, nincs .NET, nincs futtatókörnyezet, amit a géphez kellene adni."
+      },
+      {
+        "h": "A beállítások együtt utaznak vele",
+        "p": "A profilok és beállítások egyszerű fájlok a program mappájában, így a teljes eszköz érintetlenül mozgatható, és semmit nem hagy maga után."
+      },
+      {
+        "h": "Windows és WinPE",
+        "p": "Olyan gépekhez készült, amelyek már elromlottak, nem csak az egészséges asztali gépekhez. Ugyanaz a mappa fut egy szervizasztalon vagy egy WinPE-lemezképben."
+      },
+      {
+        "h": "Ellenőrizhető eredmény",
+        "p": "Aláírások, hash-értékek és ellenőrzés, hogy egy módosított fájl látványosan hibát jelezzen, ne pedig csendben jusson el az ügyfélhez."
+      }
+    ]
+  },
+  "whatIs": {
+    "h": "Mi az a CPC Utils?",
+    "sub": "Egy márka, egy szabály: minden program egyetlen feladatot végez el egy pendrive-on."
+  },
+  "gallery": {
+    "h": "Képernyőképek",
+    "sub": "Két galéria, programonként egy. Kattintson az egyik képre, hogy minden képet teljes méretben böngésszen.",
+    "click": "Kattintson a galéria megnyitásához",
+    "builderCover": "/assets/img/hero-progress.png",
+    "launcherCover": "/assets/img/launcher-main.png",
+    "builderDesc": "A forrástól a kész csomagig: a Forrás fül, a telepítő mód, az élő készítési napló és az ellenőrzés, amely igazolja, hogy a csomag sértetlen.",
+    "launcherDesc": "Csoportosított eszközök, gyorskeresés, profilok és az elemszerkesztő – a launcher mindennapi képernyői, Windowstól WinPE-ig.",
+    "builder": [
+      { "src": "/assets/img/shot-builder-59.png", "alt": "CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál", "caption": "Készítés folyamatban: forráslista, napló és a folyamatjelző 59%-nál" },
+      { "src": "/assets/img/shot-builder-94.png", "alt": "CPC 7z SFX Builder csomagot csomagol újra 94%-nál", "caption": "Újracsomagolás 94%-nál: az utolsó lépés, mielőtt az exe elkészül" },
+      { "src": "/docs/assets/img/en/04-source.png", "alt": "A Forrás fül egy kiválasztott archívummal és az ellenőrzési listával", "caption": "Forrás: archívum vagy mappa, a készítés előtt ellenőrizve" },
+      { "src": "/docs/assets/img/en/08-installer.png", "alt": "A Telepítő fül", "caption": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC" },
+      { "src": "/docs/assets/img/en/09-build.png", "alt": "Készítés folyamatban: napló és folyamatjelző", "caption": "Készítési napló és haladás valós időben" },
+      { "src": "/docs/assets/img/en/11-verify.png", "alt": "Az Ellenőrzés fül sikeres ellenőrzés után (zöld Megfelelt állapot)", "caption": "Ellenőrzés: minden sor zöld, mielőtt kiadja" },
+      { "src": "/docs/assets/img/en/10-unpacker.png", "alt": "A Kicsomagoló fül", "caption": "Kicsomagoló: csomag megnyitása telepítés nélkül" },
+      { "src": "/docs/assets/img/en/12-license.png", "alt": "A Licenc fül", "caption": "Licenc: adja meg a kulcsot egyszer" }
+    ],
+    "launcher": [
+      { "src": "/assets/img/shot-launcher.png", "alt": "CPC MInst Launcher az asztalon, csoport-előnézettel", "caption": "Csoportosított eszközlista csoport-előnézettel az asztalon" },
+      { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "A launcher ablak csoportosított eszközlistával és az infósávval.", "caption": "Csoportosított eszközlista az infósávval" },
+      { "src": "/docs/launcher/assets/img/en/02-interface-editor.webp", "alt": "Az elemszerkesztő: ikon, megjelenített név, célútvonal, argumentumok, csoport, indítási mappa, asztali név és az elemenkénti kapcsolók.", "caption": "Elem szerkesztése: ikon, név, útvonal, argumentumok" },
+      { "src": "/docs/launcher/assets/img/en/03-groups.webp", "alt": "A csoportkezelő átrendező gombokkal és a rejtett jelzővel.", "caption": "Csoportkezelő: sorrend, átnevezés, elrejtés" },
+      { "src": "/docs/launcher/assets/img/en/04-search.webp", "alt": "A gyorskeresés ablak találatokkal a profilból és a Start menüből.", "caption": "Gyorskeresés: profil és Start menü" },
+      { "src": "/docs/launcher/assets/img/en/05-profiles.webp", "alt": "A profilváltó a felső sávban a profilműveletekkel.", "caption": "Profilok: váltás a felső sávban" },
+      { "src": "/docs/launcher/assets/img/en/06-icons.webp", "alt": "Az ikonválasztó: fájlikonok és könyvtárikonok egy rácsban.", "caption": "Ikonválasztó: fájlikonok és könyvtárikonok" },
+      { "src": "/docs/launcher/assets/img/en/07-winpe.webp", "alt": "A launcher WinPE-ben fut, a PE-profillal és asztali parancsikonokkal.", "caption": "Ugyanaz a lista WinPE-ben" }
+    ]
+  },
+  "faq": {
+    "h": "Gyakori kérdések a CPC Utils-ról",
+    "items": [
+      {
+        "q": "Van ingyenes változat?",
+        "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül működik, bármit is készít vele. A fizetős kiadások az Árak oldalon felsorolt extrákat adják hozzá: a builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást."
+      },
+      {
+        "q": "Szükségem van fiókra vagy e-mail-címre?",
+        "a": "Az ingyenes kiadások letöltéséhez vagy futtatásához nincs szükség fiókra vagy e-mail-címre. Nincs fiók, nincs hírlevél és nincs telemetria. E-mail-címre csak fizetős licenc vásárlásakor van szükség, hogy a kulcs és a nyugta kézbesíthető legyen."
+      },
+      {
+        "q": "Fut 32 bites Windowson?",
+        "a": "Nem. Mindkét program 64 bites változat, ami lefedi a Windows 10-et és 11-et, valamint a szervizmédiákon használt 64 bites WinPE-lemezképeket."
+      },
+      {
+        "q": "Mely nyelvek támogatottak?",
+        "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen fájl, így az újak frissítéssel érkeznek."
+      },
+      {
+        "q": "Hol található a dokumentáció?",
+        "a": "Mindkét program teljes felhasználói útmutatója ezen az oldalon található a Dokumentáció (/docs) alatt. Ugyanez a súgó (angolul és magyarul) a program csomagjában is megtalálható: a builder súgómappájában és a launcher súgómappájában."
+      }
+    ]
+  },
+  "cta": {
+    "h2": "Kezdje egyetlen eszközzel, tartsa meg az egész készletet",
+    "p": "Mindkét program ugyanazt a szabályt követi, és minden, amit legközelebb hozzáadunk, szintén: egy hordozható exe, semmi telepítenivaló, a beállítások mellette.",
+    "primary": "Ingyenes letöltés",
+    "secondary": "Árak megtekintése"
+  }
+}

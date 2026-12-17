@@ -1,0 +1,994 @@
+{
+  "meta": {
+    "title": "CPC Utils — hordozható Windows-eszközök szerviztechnikusoknak",
+    "description": "A CPC Utils kis, hordozható Windows-eszközöket készít: egy vizuális 7-Zip önkicsomagoló buildert és egy launchert Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
+  },
+  "hero": {
+    "tag": "Két eszköz",
+    "pillTop": "CPC 7z SFX Builder {version} — ingyenes letöltés",
+    "h1Lines": [
+      "Hordozható Windows-",
+      "eszközök, amelyek",
+      "egyszerűen futnak"
+    ],
+    "sub": "Két program azoknak, akik gépeket javítanak: egy vizuális builder, amely egy mappából egyetlen önkicsomagoló exe-t készít, és egy launcher, amely ugyanazt az eszközlistát viszi át Windowsról WinPE-be. Mindkettő egyetlen hordozható futtatható fájl — nincs telepítő, nincs .NET, nincs futtatókörnyezet.",
+    "ctaPrimary": "Ingyenes letöltés",
+    "ctaSecondary": "Tekintse meg mindkét eszközt",
+    "trust": [
+      "64 bites Windows",
+      "nincs futtatókörnyezet",
+      "Windows és WinPE",
+      "nincs fiók, nincs e-mail",
+      "Magyarországon készült"
+    ],
+    "shotCard": {
+      "k": "Két program, egy szabály",
+      "p": "Nincs mit telepíteni, nincs mit regisztrálni: egyetlen exe és a mellette lévő beállítások mappája, pendrive-on vagy WinPE-lemezképben."
+    },
+    "shots": [
+      {
+        "img": "launcher-main.png",
+        "alt": "A CPC MInst Launcher csoportosított eszközökkel, a keresőmezővel és egy csoport-előnézeti felugró ablakkal"
+      },
+      {
+        "img": "hero-progress.png",
+        "alt": "A CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál"
+      }
+    ]
+  },
+  "umbrella": {
+    "h2": "Ma két eszköz, egyetlen közös szabály",
+    "p": "Minden program egyetlen feladatot végez, és egyetlen hordozható exe-ként érkezik: nincs mit telepíteni, a beállítások mellette vannak, nincs fiók. Már készülnek a további eszközök."
+  },
+  "productCard": {
+    "learnMore": "További információ",
+    "download": "Ingyenes letöltés",
+    "soon": "Hamarosan",
+    "talk": "Kapcsolatfelvétel"
+  },
+  "portable": {
+    "h2": "Miért számít még mindig a hordozhatóság",
+    "items": [
+      "Nincs telepítő, nincs .NET, nincs futtatókörnyezet, amit a lemezképhez kellene adni",
+      "USB-pendrive-ról, szervizasztali gépről vagy WinPE-lemezképről fut",
+      "A beállítások egyszerű fájlok az exe mellett; nincs mit regisztrálni",
+      "Törölje a mappát, és az eszköz eltűnik"
+    ]
+  },
+  "faq": {
+    "h2": "Gyakori kérdések",
+    "items": [
+      {
+        "q": "Valóban ingyenes?",
+        "a": "Igen, és a csomagok az Öné: bármi, amit az ingyenes kiadással készít, korlátozás nélkül felhasználható. A Free egy rövid márkajelző indítóképernyőt ad (splash) az általa készített csomaghoz. A Pro ($29.90, örökös licenc) eltávolítja azt, hozzáadja a telepítő módot és a csendes csomagokat, valamint 12 hónap frissítést és támogatást tartalmaz."
+      },
+      {
+        "q": "Szükségem van .NET-re vagy telepítésre?",
+        "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
+      },
+      {
+        "q": "Milyen forrásokat használhatok?",
+        "a": "Egy mappát vagy egy meglévő archívumot. A 7z, zip, rar, tar, cab és iso mind támogatott, és az archívum tartalmát úgy adja hozzá, hogy a már tömörített részeket nem tömöríti újra."
+      },
+      {
+        "q": "Ellenőrizhetem a csomagot a kiadás előtt?",
+        "a": "Igen. Az Ellenőrzés oldal külön-külön jelenti a konfigurációt, a tartalmat és az integritást, és csak akkor ír ki „Megfelelt” (Passed) állapotot, ha minden sor zöld."
+      },
+      {
+        "q": "Figyelmeztetni fogja a Windows a felhasználót?",
+        "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows a Central PC Service-t jeleníti meg kiadóként, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
+      },
+      {
+        "q": "Mit ad hozzá a Pro kiadás?",
+        "a": "Telepítő módot, ablak nélküli csendes csomagokat, és nincs indítóképernyő a kimenetben. Az ingyenes kiadás már így is teljes csomagokat készít, és korlátozás nélkül felhasználhatja őket. A teljes összehasonlító táblázat az Árak oldalon található."
+      },
+      {
+        "q": "Hány nyelven érhető el a felület?",
+        "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Minden nyelv egyetlen fájl, így az újabbak frissítéssel érkeznek, nem új kiadással."
+      },
+      {
+        "q": "A 7-Zip saját SFX modulját használja?",
+        "a": "Nem. A minden csomagban lévő kicsomagoló a mi saját, az LZMA SDK 24.08-ból készült változatunk, saját javításainkkal: márkázott indítóképernyő hosszú kicsomagolások alatt, közérthető hibaüzenetek a nyers Win32 hibakódok helyett, és a mi ikonunk, ha Ön nem választ másikat. Az SDK közkincs (public domain), így nem harmadik fél modulja dönti el, hogy a csomagjai mikor kapnak javítást."
+      },
+      {
+        "q": "Mennyibe kerülnek a licencek?",
+        "a": "A CPC 7z SFX Builder ingyenes; a Pro $29.90 örökös licenc, 12 hónap frissítéssel és opcionális, évi $10-es hosszabbítással. A CPC MInst Launcher minden funkciójával ingyenes; PRO licencje örökös licenc három szinten ($9.90, $14.90, $19.90), mindegyikben ugyanaz a PRO-hozzáférés. A teljes táblázat az Árak oldalon található."
+      },
+      {
+        "q": "Hogyan vásárolhatok licencet?",
+        "a": "A fizetés előkészítés alatt áll. Amíg el nem indul, írjon a support@cpcutils.com címre a termék nevével és cége adataival; a kulcs és a számla e-mailben érkezik, általában még aznap."
+      }
+    ]
+  },
+  "buy": {
+    "h2": "Árak",
+    "p": "Két eszköz, két egyszerű modell. Az ingyenes kiadások teljes értékű eszközök, nem demók. A builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást.",
+    "cta": "Ingyenes letöltés"
+  },
+  "pricing": {
+    "h1": "Árak",
+    "lead": "Két eszköz, két egyszerű modell. Minden ingyenes kiadás teljes értékű eszköz, nem demó: a 7z SFX Builder Pro ára $29.90 12 hónap frissítéssel, a Launcher pedig ingyenes, életre szóló PRO licenccel, három szintben – mindegyikben ugyanaz a PRO-hozzáférés.",
+    "howto": "A fizetős kiadások még nem kaphatók. A fizetés a Paddle-on keresztül (a Merchant of Record, azaz a hivatalos értékesítő és számlázó partner) fut majd, amint a fiókellenőrzés lezárul; a Vásárlás gombok ekkor kapcsolnak be. Addig az ingyenes kiadások korlátlanul letölthetők és használhatók.",
+    "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Paddle számítja ki. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Amikor ez az időszak lejár, a builder továbbra is működik, csak egyszerűen nem kap több frissítést.",
+    "products": [
+      {
+        "name": "CPC 7z SFX Builder",
+        "sub": "Az ingyenes kiadással korlátlanul használható csomagokat készíthet és adhat ki. A Pro eltávolítja az indítóképernyőt a builderből és a csomagból, és feloldja a telepítő módot.",
+        "note": "Az aktiválás a programon belüli Licenc oldalon történik: adja meg a kulcsot, erősítse meg, és a program Pro módba vált. Az aktiváláshoz egyszeri internetkapcsolatra van szükség, és a licenc az adott munkaállomáshoz kötődik.",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "örökre",
+            "sub": "Minden, amire egy önkicsomagoló csomag elkészítéséhez és kiadásához szüksége van.",
+            "items": [
+              {
+                "t": "Csomag készítése mappából vagy archívumból",
+                "on": true
+              },
+              {
+                "t": "7z, zip, rar, tar, gz, bz2, xz, cab és iso források",
+                "on": true
+              },
+              {
+                "t": "AES-256 jelszavas védelem",
+                "on": true
+              },
+              {
+                "t": "Kötelező integritásvédelem",
+                "on": true
+              },
+              {
+                "t": "Kicsomagoló és Ellenőrzés oldal",
+                "on": true
+              },
+              {
+                "t": "Frissítések és technikai támogatás",
+                "on": false
+              },
+              {
+                "t": "Az Ön által készített csomagok korlátlan használata",
+                "on": true
+              },
+              {
+                "t": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC",
+                "on": false
+              },
+              {
+                "t": "Csendes csomag ablak nélkül",
+                "on": false
+              },
+              {
+                "t": "Nincs indítóképernyő: sem a builderben, sem a csomagban",
+                "on": false
+              }
+            ],
+            "cta": "Ingyenes letöltés",
+            "ctaHref": "/download"
+          },
+          {
+            "name": "Pro",
+            "price": "$29.90",
+            "per": "egyszeri, örökös",
+            "sub": "Olyan csomagokhoz, amelyek az Ön nevét és telepítőjét viselik.",
+            "highlight": true,
+            "items": [
+              {
+                "t": "Minden, ami a Free csomagban van",
+                "on": true
+              },
+              {
+                "t": "Telepítő mód: varázsló, parancsikonok, eltávolítási bejegyzés, UAC",
+                "on": true
+              },
+              {
+                "t": "Csendes csomag ablak nélkül",
+                "on": true
+              },
+              {
+                "t": "Nincs indítóképernyő: sem a builderben, sem a csomagban",
+                "on": true
+              },
+              {
+                "t": "Kikapcsolható integritásvédelem",
+                "on": true
+              },
+              {
+                "t": "12 hónap frissítés és technikai támogatás",
+                "on": true
+              },
+              {
+                "t": "Opcionális hosszabbítás: évi $10",
+                "on": true
+              }
+            ],
+            "cta": "Hamarosan",
+            "ctaHref": ""
+          }
+        ]
+      },
+      {
+        "name": "CPC MInst Launcher",
+        "sub": "Ugyanazok a PRO funkciók mindhárom szinten – Ön dönti el, mennyit szeretne fizetni. A PRO licenc életre szóló licenc: automatikus frissítések, a Continuous csatorna és technikai támogatás.",
+        "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE-viselkedés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc technikusonként (felhasználónként) jár, és lefedi az elsődleges munkaállomást, valamint az adott technikus által ügyfélgépeken használt hordozható pendrive-okat és WinPE-médiákat. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket elsőként kezeljük.",
+        "plans": [
+          {
+            "name": "Free",
+            "price": "$0",
+            "per": "örökre",
+            "sub": "A launcher minden funkciója, ameddig csak szeretné.",
+            "items": [
+              {
+                "t": "Minden funkció: csoportok, keresés, profilok",
+                "on": true
+              },
+              {
+                "t": "Windows és WinPE egyetlen profilból",
+                "on": true
+              },
+              {
+                "t": "Meglévő MInstAll-gyűjtemény megnyitása",
+                "on": true
+              },
+              {
+                "t": "Parancsikonok létrehozása az asztalra és a Start menübe",
+                "on": true
+              },
+              {
+                "t": "Stabil kiadások erről a webhelyről",
+                "on": true
+              },
+              {
+                "t": "Automatikus frissítések (letöltés és telepítés)",
+                "on": false
+              },
+              {
+                "t": "Continuous frissítési csatorna",
+                "on": false
+              },
+              {
+                "t": "Technikai támogatás",
+                "on": false
+              }
+            ],
+            "cta": "Ingyenes letöltés",
+            "ctaHref": "/download"
+          },
+          {
+            "name": "PRO Tier 1",
+            "price": "$9.90",
+            "per": "egyszeri, életre szóló",
+            "sub": "A belépő szint. Ugyanaz a PRO licenc, mint a másik kettőnél.",
+            "items": [
+              {
+                "t": "Minden, ami a Free csomagban van",
+                "on": true
+              },
+              {
+                "t": "Automatikus frissítések: letöltés és telepítés",
+                "on": true
+              },
+              {
+                "t": "Continuous frissítési csatorna",
+                "on": true
+              },
+              {
+                "t": "Technikai támogatás e-mailben",
+                "on": true
+              },
+              {
+                "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
+                "on": true
+              },
+              {
+                "t": "Élethosszig tartó licenc: jelenlegi és jövőbeli verziók",
+                "on": true
+              }
+            ],
+            "cta": "Hamarosan",
+            "ctaHref": ""
+          },
+          {
+            "name": "PRO Tier 2",
+            "price": "$14.90",
+            "per": "egyszeri, életre szóló",
+            "tag": "Ajánlott",
+            "highlight": true,
+            "sub": "A középső szint, a mindennapi felhasználóknak.",
+            "items": [
+              {
+                "t": "Minden, ami a Free csomagban van",
+                "on": true
+              },
+              {
+                "t": "Automatikus frissítések: letöltés és telepítés",
+                "on": true
+              },
+              {
+                "t": "Continuous frissítési csatorna",
+                "on": true
+              },
+              {
+                "t": "Technikai támogatás e-mailben",
+                "on": true
+              },
+              {
+                "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
+                "on": true
+              },
+              {
+                "t": "Élethosszig tartó licenc: jelenlegi és jövőbeli verziók",
+                "on": true
+              }
+            ],
+            "cta": "Hamarosan",
+            "ctaHref": ""
+          },
+          {
+            "name": "PRO Tier 3",
+            "price": "$19.90",
+            "per": "egyszeri, életre szóló",
+            "sub": "A legmagasabb szint, azoknak a műhelyeknek, amelyek nap mint nap használják.",
+            "items": [
+              {
+                "t": "Minden, ami a Free csomagban van",
+                "on": true
+              },
+              {
+                "t": "Automatikus frissítések: letöltés és telepítés",
+                "on": true
+              },
+              {
+                "t": "Continuous frissítési csatorna",
+                "on": true
+              },
+              {
+                "t": "Technikai támogatás e-mailben",
+                "on": true
+              },
+              {
+                "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
+                "on": true
+              },
+              {
+                "t": "Élethosszig tartó licenc: jelenlegi és jövőbeli verziók",
+                "on": true
+              }
+            ],
+            "cta": "Hamarosan",
+            "ctaHref": ""
+          }
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "h2": "Két perc, és kész az első csomagja",
+    "p": "Nincs fiók, nincs e-mail. A letöltés mindig az aktuális kiadásra mutat."
+  },
+  "footer": {
+    "columns": [
+      {
+        "h": "Termékek",
+        "links": [
+          [
+            "CPC 7z SFX Builder",
+            "sfx-builder"
+          ],
+          [
+            "CPC MInst Launcher",
+            "launcher"
+          ],
+          [
+            "Letöltés",
+            "download"
+          ]
+        ]
+      },
+      {
+        "h": "Segédanyagok",
+        "links": [
+          [
+            "Dokumentáció",
+            "docs"
+          ],
+          [
+            "GYIK",
+            "faq"
+          ],
+          [
+            "Változások",
+            "changelog"
+          ]
+        ]
+      },
+      {
+        "h": "Cég",
+        "links": [
+          [
+            "Rólunk",
+            "about"
+          ],
+          [
+            "Kapcsolat",
+            "contact"
+          ],
+          [
+            "Árak",
+            "buy"
+          ]
+        ]
+      },
+      {
+        "h": "Jogi információk",
+        "links": [
+          [
+            "EULA",
+            "legal/eula"
+          ],
+          [
+            "Adatvédelem",
+            "legal/privacy"
+          ],
+          [
+            "Harmadik felek licencjei",
+            "legal/third-party"
+          ]
+        ]
+      }
+    ],
+    "copyright": "© 2026 Central PC Service Bt. Minden jog fenntartva."
+  },
+  "productPages": {
+    "sfx-builder": {
+      "title": "CPC 7z SFX Builder – önkicsomagoló 7-Zip csomagkészítő",
+      "h1": "CPC 7z SFX Builder",
+      "lead": "Vizuális builder önkicsomagoló 7-Zip csomagokhoz: mappából vagy archívumból egyetlen hordozható exe, telepítő móddal és ellenőrzéssel.",
+      "secondary": {
+        "label": "Dokumentáció",
+        "href": "/docs"
+      },
+      "sections": [
+        {
+          "h": "Minden fájl egyetlen pillantással",
+          "p": "A teljes forráslista előbb a gyökérmappában lévő fájlokat tölti be, utána a mappákat A-tól Z-ig. A lábléc folyamatosan mutatja a fájlok aktuális számát és a teljes méretet, így a feladat mérete már a készítés elindítása előtt látható."
+        },
+        {
+          "h": "Állítsa be, mi fusson a kicsomagolás után",
+          "p": "Válassza ki az indítandó programot, adja meg a paramétereket, egy befejező üzenetet, valamint azokat az előkészítő lépéseket, amelyek a kicsomagolás után az Ön által választott sorrendben futnak le."
+        },
+        {
+          "h": "Válassza ki, hová kerüljenek a fájlok",
+          "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A fájlok törlése a futás után külön kapcsoló, így véletlenül semmi sem tűnik el."
+        },
+        {
+          "h": "Telepítő mód",
+          "p": "Adjon hozzá varázslót, célmappát, asztali és Start menü-parancsikonokat, valamint eltávolítási bejegyzést, vagy hagyja egyszerű hordozható csomagként. Ugyanaz a projekt, egyetlen kapcsoló."
+        },
+        {
+          "h": "Ellenőrzés kiadás előtt",
+          "p": "Minden csomag hordozhat konfigurációs aláírást és tartalom-hasht, az Ellenőrzés oldal pedig külön mutatja a konfigurációt, a tartalmat és az integritást."
+        },
+        {
+          "h": "Nyelvek",
+          "p": "A jelenlegi kiadás tizenkét nyelvet tartalmaz: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen szövegfájl, így a következő nyelvek frissítéssel érkeznek, nem új kiadással. Előbb a felület, utána a súgó."
+        }
+      ],
+      "closing": {
+        "h": "Minden egyetlen ablakban",
+        "p": "A forrásfájlok, az indítási beállítások, a telepítő mód és az Ellenőrzés oldal ugyanabban a projektben kapnak helyet. Nincs exportálás, nincs második eszköz.",
+        "link": {
+          "label": "Ingyenes letöltés",
+          "href": "/download"
+        }
+      },
+      "cta": {
+        "h": "Készítse el első csomagját még ma",
+        "p": "Nincs fiók, nincs e-mail. A letöltés mindig a legfrissebb kiadásra mutat.",
+        "actions": [
+          {
+            "label": "Ingyenes letöltés",
+            "href": "/download",
+            "kind": "primary"
+          },
+          {
+            "label": "Pro vásárlás",
+            "href": "/buy"
+          }
+        ]
+      },
+      "steps": {
+        "h2": "A mappától a kész exe-ig",
+        "sub": "Nincs szkript, nincs konfigurációs fájl, nincs második eszköz.",
+        "items": [
+          {
+            "h": "Mutasson rá a forrásra",
+            "p": "Válasszon egy mappát vagy egy meglévő archívumot. Megjelenik a teljes fájllista, előbb a gyökérmappában lévő fájlok, élő találatszámmal."
+          },
+          {
+            "h": "Adja meg, mi történjen ezután",
+            "p": "Válassza ki az indítandó programot, hogy hová csomagoljon ki, és azokat a telepítési lépéseket, amelyek előtte futnak le, az Ön által megadott sorrendben."
+          },
+          {
+            "h": "Buildelés és ellenőrzés",
+            "p": "Egyetlen kattintás elkészíti az exe-t. Az Ellenőrzés oldal csak akkor zöldül be, ha a konfiguráció, a tartalom és az integritás-ellenőrzés egyaránt megfelelt."
+          }
+        ]
+      },
+      "features": {
+        "h2": "Olyan csomagokhoz készült, amelyeknek más gépén kell működniük",
+        "sub": "Azok a részletek, amelyek eldöntik, hogy egy csomag megállja-e a helyét az ügyfélnél.",
+        "items": [
+          {
+            "h": "Találjon meg egy fájlt több ezer közül",
+            "p": "Gépeljen be néhány betűt, és a kijelölés az első egyező névre ugrik – nem kell több ezer DLL-en át görgetni az indítóprogram megtalálásához."
+          },
+          {
+            "h": "A fő exe mindig elöl marad",
+            "p": "Előbb a gyökérmappában lévő fájlok jelennek meg, utána a mappák A-tól Z-ig. Nem kell tovább görgetni a DLL-eken át az indítóprogramért."
+          },
+          {
+            "h": "Ön dönti el, hová kerülnek a fájlok",
+            "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A takarítás külön kapcsoló, így véletlenül semmi sem tűnik el."
+          },
+          {
+            "h": "A telepítési lépések sorrendben futnak",
+            "p": "Az előtelepítési bejegyzések a kicsomagolás után és a főprogram előtt futnak le, balról jobbra, pontosan abban a sorrendben, ahogyan felsorolja őket."
+          },
+          {
+            "h": "Egyetlen kapcsoló teszi telepítővé",
+            "p": "Kapcsolja be a telepítő módot, és ugyanaz a projekt varázslót, parancsikonokat és eltávolítási bejegyzést kap. Kapcsolja ki, és ismét hordozható exe lesz."
+          },
+          {
+            "h": "Ellenőrzés kiadás előtt",
+            "p": "Minden csomag hordoz konfigurációs aláírást és tartalom-hasht. Ha utólag módosítja az exe-t, az Ellenőrzés oldal észreveszi."
+          }
+        ]
+      },
+      "spotlight": {
+        "h": "Csomagoljon újra egy meglévő önkicsomagoló exe-t",
+        "p": "Húzzon be egy kész exe-t, és a kicsomagoló futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd építsen újra. Nem kell a nulláról kezdenie.",
+        "img": "spot-unpack.png",
+        "alt": "Meglévő csomag kicsomagolása 55%-nál, élő naplóval és megszakítás gombbal",
+        "link": {
+          "label": "Ingyenes letöltés",
+          "href": "/download"
+        }
+      },
+      "spotlight2": {
+        "h": "Egy csomag, amely igazolni tudja magát",
+        "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor ír „Megfelelt” értéket, ha minden sor zöld. Ne az ügyfél gépén derüljön ki.",
+        "img": "spot-installer.png",
+        "alt": "Telepítő mód beállítva, miközben a készítés 54%-nál jár",
+        "reverse": true,
+        "link": {
+          "label": "Árak megtekintése",
+          "href": "/buy"
+        }
+      },
+      "gallery": {
+        "h": "Bizonyíték, nem ígéret",
+        "sub": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat, a stubot és az integritást. Csak akkor ír „Megfelelt” értéket, ha minden sor zöld.",
+        "items": [
+          {
+            "img": "gal-verify.png",
+            "alt": "Ellenőrzés eredménye: a konfiguráció hiteles, a tartalom sértetlen, az eredmény átment",
+            "caption": "Minden sor zöld, mielőtt kiadja"
+          },
+          {
+            "img": "builder-filelist.png",
+            "alt": "Forrásfájl-lista a fájlok aktuális számával és a teljes mérettel",
+            "caption": "Több ezer fájl – beolvasás közben számlálva"
+          },
+          {
+            "img": "builder-preinstall.png",
+            "alt": "Futtatás oldal a kitöltött előtelepítési bejegyzésekkel, balról jobbra",
+            "caption": "Az előtelepítési bejegyzések a megadott sorrendben futnak le"
+          }
+        ]
+      },
+      "langs": {
+        "h": "A felület nyelvei",
+        "sub": "Tizenkét nyelv, mindegyik egyetlen szövegfájl: az új nyelv frissítéssel érkezik, nem új kiadással.",
+        "items": [
+          "Deutsch",
+          "English",
+          "Magyar",
+          "Polski",
+          "Français",
+          "Español",
+          "Português (Brasil)",
+          "Italiano",
+          "Čeština",
+          "Română",
+          "Русский",
+          "Türkçe"
+        ]
+      }
+    },
+    "launcher": {
+      "title": "CPC MInst Launcher – egyetlen eszközlista Windowsra és WinPE-re",
+      "h1": "CPC MInst Launcher",
+      "lead": "Eszközlista egy szervizasztalra: csoportosított, kereshető, egy kattintással indítható, ugyanaz a profil Windowsban és WinPE-ben. Nincs telepítő, nincs futtatókörnyezet.",
+      "secondary": {
+        "label": "A builder megtekintése",
+        "href": "/sfx-builder"
+      },
+      "heroShot": {
+        "img": "launcher-main.png",
+        "alt": "A CPC MInst Launcher alapértelmezett ablakméretben: Windows PE profil, három eszközcsoport, keresőmező és a kiválasztott program infósávja"
+      },
+      "sections": [
+        {
+          "h": "Csoportok, nem mappák",
+          "p": "Biztonsági mentés, Diagnosztika, Lemez: Ön által létrehozott, átnevezhető, átrendezhető, rendezhető vagy elrejthető csoportok. Semmi sem függ attól, hogy egy fájl éppen hol található a lemezen."
+        },
+        {
+          "h": "Gépeljen a kereséshez",
+          "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló pendrive-hoz két billentyűleütés is elég."
+        },
+        {
+          "h": "Profilok",
+          "p": "A felül lévő kapcsoló az egész listát váltja: betöltés, duplikálás, átnevezés, törlés, importálás vagy exportálás. Egy meglévő MInstAll gyűjtemény úgy nyílik meg, ahogy van, újraépítés nélkül."
+        },
+        {
+          "h": "Ugyanaz a lista PE-ben",
+          "p": "Jelölje meg az elemeket csak WinPE-re vagy 64 bitesre, és hagyja, hogy az automatikusan induló elemek sorrendben induljanak, kihagyva mindazt, aminek az operációs rendszere nem egyezik. A PE-ben értelmetlen beállítások le vannak tiltva, nem pedig csendben hibát okoznak."
+        },
+        {
+          "h": "Biztonságos szerkesztés",
+          "p": "Minden mentés előbb időbélyeggel ellátott biztonsági mentést ír. Ha a biztonsági mentés nem írható, semmi sem kerül mentésre, és megtudja, miért. Az utolsó tíz biztonsági mentés megmarad."
+        },
+        {
+          "h": "Ikonok és parancsikonok",
+          "p": "Az ikonok származhatnak magából a programból, az ikonkönyvtárból vagy egy Ön által választott fájlból. Az asztali és Start menü-parancsikonok automatikusan létrejönnek, és az elem törlésekor eltűnnek."
+        }
+      ],
+      "spotlight": {
+        "img": "launcher-dock.webp",
+        "alt": "A launcher az asztal jobb szélére dokkolva: csoportok és eszközök, az infósávban a kiválasztott elem mérete és elérési útja",
+        "h": "Két billentyűleütés görgetés helyett",
+        "p": "A szűrés a már meglévő listán történik – nincs második ablak, nincs indexelés, nincs Enter. Gépeljen be néhány betűt: a lista gépelés közben szűkül, az infósáv pedig a kiválasztott eszköz méretét, elérési útját és operációs rendszerét mutatja.",
+        "link": {
+          "label": "Árak megtekintése",
+          "href": "/buy"
+        },
+        "reverse": true
+      },
+      "quicksearch": {
+        "h": "Ctrl+Q – a Beacon",
+        "sub": "Egyetlen mező eszközökhöz, a Start menühöz, számításokhoz, beállításokhoz és a parancssorhoz – az a funkció, amelyet a leggyakrabban használunk.",
+        "p": "Nyomja meg a Ctrl+Q billentyűt bárhol, és a Beacon megnyílik az asztal felett, bármit is csinál éppen a launcher. Egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében. Gépeljen be néhány betűt, olvassa el az eredményt, nyomjon Entert.",
+        "items": [
+          "Az eszközei, a virtuális mappák és a Start menü alkalmazásai egyetlen rangsorolt listában – legfeljebb hat találat, plusz a webes sor.",
+          "A megjelenített nevet a Windows nyelve határozza meg, az angol fájlnév pedig álnévként marad meg: a szamitogep és a computer egyaránt megtalálja a Számítógép-kezelést.",
+          "Monogramos keresés: a tc megtalálja a Total Commandert, a hds a Hard Disk Sentinelt.",
+          "Írjon be egy számtani kifejezést, és az eredmény az első sorban jelenik meg – az Enter kimásolja a számot.",
+          "Írjon > jelet a parancsmódhoz: 251 beépített sablon az Ön nyelvén, plusz a saját commands.txt fájlja.",
+          "Elérési utak, Beállítások oldalak és beépített eszközök: X:\\ vagy \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
+          "Az Enter futtat, a Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat."
+        ],
+        "cards": [
+          {
+            "h": "Egy lista, három forrás",
+            "p": "Profilelemek, virtuális mappák és a Windows által ismert programok – az aktuális és az összes felhasználó Start menü parancsikonjai, Store-alkalmazások és App Paths bejegyzések. Az index a háttérben épül fel indításkor: a másodperc töredéke, nincs rendszergazdai jog, semmi sem íródik a lemezre."
+          },
+          {
+            "h": "Lokalizált nevek, angol álnevek",
+            "p": "Egy program a Windows nyelvén szereplő nevén jelenik meg, az angol fájlnevet pedig álnévként tartja meg. A calc és a szamologep egyaránt megtalálja a Számológépet; a szamitogep és a computer a Számítógép-kezelést."
+          },
+          {
+            "h": "Monogramos keresés",
+            "p": "A szavak kezdőbetűi (és a CamelCase részek) rövid álnévként működnek: a tc megtalálja a Total Commandert, a hds a Hard Disk Sentinelt – két karakter, szóköz nélkül."
+          },
+          {
+            "h": "A találat alapján rangsorolva",
+            "p": "Pontos név, majd azzal kezdődő, majd a néven belüli szó, majd az álnév – a jobb névtalálat megelőzi az elérésiút-találatot, egyenlő egyezésnél pedig a saját profilelem a Start menü bejegyzés előtt marad."
+          },
+          {
+            "h": "Számológép a mezőben",
+            "p": "Bármely számtani kifejezés az első sorban ad választ: + - * / ^, zárójelek, %, sqrt(), round(), abs(). Az Enter a sima számot a vágólapra másolja."
+          },
+          {
+            "h": "Parancsmód: >",
+            "p": "Kezdje a sort > jellel, és az ablak programok helyett parancsokat listáz – 251 beépített sablon a felület nyelvén, plusz a saját commands.txt fájlja a launcher mellett. Az Enter a cmd /k-ban futtat, a Shift+Enter rendszergazdaként, a Ctrl+Enter a PowerShellt nyitja meg."
+          },
+          {
+            "h": "Elérési utak, Beállítások, beépített eszközök",
+            "p": "Írja be az X:\\ vagy \\\\server\\share vagy %windir% értéket, és az lesz az első sor. A windows update, display, bluetooth a megfelelő Beállítások oldalt nyitja meg. A rövid nevek, mint a cmd, powershell, regedit, services, diskmgmt, devmgmt, msconfig elindítják az eszközt."
+          },
+          {
+            "h": "Hálózati címek",
+            "p": "A gép hálózati adapterei az IP- és MAC-címükkel együtt szerepelnek; a virtuálisak jelölve vannak. Az Enter az IP-t másolja, a Shift+Enter a MAC-címet, a Ctrl+Enter mindkettőt."
+          },
+          {
+            "h": "Tanul a használatból",
+            "p": "A launcher megjegyzi, mit indít el és melyik keresés vezetett hozzá (usage.dat az exe mellett). Gyakran használta? A találat előrébb kerül; az egyező rész ki van emelve a sorban."
+          },
+          {
+            "h": "Privát keresés, ugyanaz WinPE-ben",
+            "p": "A webes sorban a Shift+Enter privát böngészőablakban nyitja meg a keresést. WinPE-ben nincs Start menü: a Beacon a profilban és annak mappáiban keres, a webes sor pedig megmarad."
+          }
+        ],
+        "img": "launcher-search-startmenu.webp",
+        "alt": "A Beacon az asztal felett: Start menü találatok, Beállítások oldalak, a webes sor és a billentyűk a lista alatt",
+        "img2": "launcher-search-calc.webp",
+        "alt2": "Számítás a Beaconban: 150+80*3/2 = 270 az első sorban",
+        "img3": "launcher-search-profile.webp",
+        "alt3": "A Beacon a profilból és a Start menüből származó találatokkal; minden sor mutatja, honnan származik",
+        "cap3": "Minden sor mutatja, honnan származik: a profilelemnél a célútvonal, Windows programnál Start menü: …",
+        "docs": {
+          "label": "A Beacon a dokumentációban",
+          "href": "/docs/launcher/en/04-search.html"
+        }
+      },
+      "features": {
+        "h": "Azok a részek, amelyeket naponta használ",
+        "sub": "Apró dolgok, amelyek eldöntik, hogy egy launcher megállja-e a helyét egy munkanapon.",
+        "items": [
+          {
+            "h": "Nem áll az útjában",
+            "p": "Indítás után a tálcán maradhat, vagy a jobb szélre illeszthető keskeny eszközsávként, amely követi a tálcát."
+          },
+          {
+            "h": "Előbb a billentyűzet",
+            "p": "Az F10 futtat, az F2 szerkeszt, az F3 megnyitja az oldalsávot, a Del töröl, a nyílbillentyűk pedig a csoporton belül mozgatják az elemet."
+          },
+          {
+            "h": "A nem talált elem is látható",
+            "p": "Egy elem, amelynek a fájlja hiányzik, jelölten a listában marad, a várt elérési úttal az infósávban."
+          },
+          {
+            "h": "Egy hordozható exe",
+            "p": "Körülbelül 1,3 MB, a beállítások mellette vannak, nincs telepítendő .NET vagy futtatókörnyezet."
+          }
+        ]
+      },
+      "faq": {
+        "h": "Kérdések a launcherről",
+        "items": [
+          {
+            "q": "Tényleg ingyenes?",
+            "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90): mindhárom automatikus frissítést, Continuous frissítési csatornát és technikai támogatást ad – a PRO hozzáférés mindegyikben ugyanaz, csak az összeg különbözik."
+          },
+          {
+            "q": "Mi a Beacon?",
+            "a": "A Ctrl+Q gyorskereső ablak. Nyomja meg a Ctrl+Q billentyűt bárhol: egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében, számológépként is működik, elérési utakat és Beállítások oldalakat nyit meg, és egy vezető > jellel 251 beépített parancssablont listáz. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat."
+          },
+          {
+            "q": "Kiváltja a MInstAllt?",
+            "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye úgy nyílik meg, ahogy van. Önálló program, launcher, nem telepítő."
+          },
+          {
+            "q": "Fut WinPE-ben?",
+            "a": "Igen, ugyanazzal a profillal. Az automatikusan induló elemek a shell-lel indulnak; a csak Windowsban értelmes beállítások, például a rendszerrel való indítás, PE-ben le vannak tiltva."
+          },
+          {
+            "q": "Újra kell építenem az eszközgyűjteményemet?",
+            "a": "Nem. Töltse be a meglévő profilt, és az a korábbiakhoz hasonlóan csoportosítva jelenik meg. A launcher által nem használt mezők mentéskor megmaradnak."
+          },
+          {
+            "q": "Mi történik, ha egy eszköz eltűnik?",
+            "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás pendrive már azelőtt látható, hogy az ügyfél leülne."
+          },
+          {
+            "q": "Hogyan szerezhetem be?",
+            "a": "Töltse le a letöltési oldalról – az ingyenes kiadás minden funkciót tartalmaz. A PRO licenc automatikus frissítést, Continuous csatornát és technikai támogatást ad."
+          }
+        ]
+      },
+      "cta": {
+        "h": "Egyetlen eszközlista, Windows és WinPE",
+        "p": "Töltse le az ingyenes kiadást, vagy vásároljon életre szóló PRO licencet a három szint egyikén.",
+        "actions": [
+          {
+            "label": "Ingyenes letöltés",
+            "href": "/download",
+            "kind": "primary"
+          },
+          {
+            "label": "Árak megtekintése",
+            "href": "/buy"
+          }
+        ]
+      },
+      "langs": {
+        "h": "A felület nyelvei",
+        "sub": "Tizenkét felületnyelv, mindegyik a saját nevén szerepel. A felület neve magából a nyelvi fájlból kerül beolvasásra.",
+        "items": [
+          "Deutsch",
+          "English",
+          "Magyar",
+          "Polski",
+          "Français",
+          "Español",
+          "Português (Brasil)",
+          "Italiano",
+          "Čeština",
+          "Română",
+          "Русский",
+          "Türkçe"
+        ]
+      },
+      "spotlight2": {
+        "h": "Egy elem, minden mező",
+        "p": "Név, célútvonal, argumentumok, csoport és indítási mappa egyetlen ablakban. Az ikon a rákattintással módosítható, a jelölőnégyzet-sor pedig eldönti, hogy az elem rejtett, csak 64 bites, az asztalon van vagy automatikusan induló elem.",
+        "img": "launcher-editor-purple.webp",
+        "alt": "Az elemszerkesztő az asztal felett: ikon, megjelenített név, célútvonal, argumentumok és az elemenkénti kapcsolók, mögötte a launcher listája",
+        "reverse": true,
+        "link": {
+          "label": "Ingyenes letöltés",
+          "href": "/download"
+        }
+      },
+      "gallery": {
+        "h": "Két ablak, amelyet gyakran megnyit majd",
+        "sub": "Profilok és csoportok: a teljes listastruktúra, néhány kattintással szerkeszthető – nincs rendszerleíró adatbázis, nincs telepítendő elem.",
+        "items": [
+          {
+            "img": "launcher-profiles-window.webp",
+            "alt": "A CPC MInst Launcher profilablaka: a profilok listája és alatta a műveletek",
+            "caption": "Profilok – betöltés, duplikálás, átnevezés, törlés"
+          },
+          {
+            "img": "launcher-groups.webp",
+            "alt": "A csoportkezelő átrendezés gombokkal és a rejtett jelzővel",
+            "caption": "Csoportkezelő – átrendezés, átnevezés, elrejtés"
+          }
+        ]
+      }
+    }
+  },
+  "home": {
+    "shared": {
+      "h": "Ami minden CPC Utils eszközben közös",
+      "sub": "A szabályok, amelyeket nem szegünk meg, bármelyik programot is választja.",
+      "items": [
+        {
+          "h": "Egy exe, semmi telepítenivaló",
+          "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítés, nincs .NET, nincs futtatókörnyezet, amit a géphez kellene adni."
+        },
+        {
+          "h": "A beállítások együtt utaznak vele",
+          "p": "A profilok és beállítások egyszerű fájlok a program mappájában, így a teljes eszköz érintetlenül mozgatható, és semmit nem hagy maga után."
+        },
+        {
+          "h": "Windows és WinPE",
+          "p": "Olyan gépekhez készült, amelyek már elromlottak, nem csak az egészséges asztali gépekhez. Ugyanaz a mappa fut egy szervizasztalon vagy egy WinPE-lemezképben."
+        },
+        {
+          "h": "Ellenőrizhető eredmény",
+          "p": "Aláírások, hash-értékek és ellenőrzés, hogy egy módosított fájl látványosan hibát jelezzen, ne pedig csendben jusson el az ügyfélhez."
+        }
+      ]
+    },
+    "whatIs": {
+      "h": "Mi az a CPC Utils?",
+      "sub": "Egy márka, egy szabály: minden program egyetlen feladatot végez el egy pendrive-on."
+    },
+    "gallery": {
+      "h": "Képernyőképek",
+      "sub": "Két galéria, programonként egy. Kattintson az egyik képre, hogy minden képet teljes méretben böngésszen.",
+      "click": "Kattintson a galéria megnyitásához",
+      "builderCover": "/assets/img/hero-progress.png",
+      "launcherCover": "/assets/img/launcher-main.png",
+      "builderDesc": "A forrástól a kész csomagig: a Forrás fül, a telepítő mód, az élő készítési napló és az ellenőrzés, amely igazolja, hogy a csomag sértetlen.",
+      "launcherDesc": "Csoportosított eszközök, gyorskeresés, profilok és az elemszerkesztő – a launcher mindennapi képernyői, Windowstól WinPE-ig.",
+      "builder": [
+        {
+          "src": "/assets/img/shot-builder-59.png",
+          "alt": "CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál",
+          "caption": "Készítés folyamatban: forráslista, napló és a folyamatjelző 59%-nál"
+        },
+        {
+          "src": "/assets/img/shot-builder-94.png",
+          "alt": "CPC 7z SFX Builder csomagot csomagol újra 94%-nál",
+          "caption": "Újracsomagolás 94%-nál: az utolsó lépés, mielőtt az exe elkészül"
+        },
+        {
+          "src": "/docs/assets/img/en/04-source.png",
+          "alt": "A Forrás fül egy kiválasztott archívummal és az ellenőrzési listával",
+          "caption": "Forrás: archívum vagy mappa, a készítés előtt ellenőrizve"
+        },
+        {
+          "src": "/docs/assets/img/en/08-installer.png",
+          "alt": "A Telepítő fül",
+          "caption": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC"
+        },
+        {
+          "src": "/docs/assets/img/en/09-build.png",
+          "alt": "Készítés folyamatban: napló és folyamatjelző",
+          "caption": "Készítési napló és haladás valós időben"
+        },
+        {
+          "src": "/docs/assets/img/en/11-verify.png",
+          "alt": "Az Ellenőrzés fül sikeres ellenőrzés után (zöld Megfelelt állapot)",
+          "caption": "Ellenőrzés: minden sor zöld, mielőtt kiadja"
+        },
+        {
+          "src": "/docs/assets/img/en/10-unpacker.png",
+          "alt": "A Kicsomagoló fül",
+          "caption": "Kicsomagoló: csomag megnyitása telepítés nélkül"
+        },
+        {
+          "src": "/docs/assets/img/en/12-license.png",
+          "alt": "A Licenc fül",
+          "caption": "Licenc: adja meg a kulcsot egyszer"
+        }
+      ],
+      "launcher": [
+        {
+          "src": "/assets/img/shot-launcher.png",
+          "alt": "CPC MInst Launcher az asztalon, csoport-előnézettel",
+          "caption": "Csoportosított eszközlista csoport-előnézettel az asztalon"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/01-what-is-it.webp",
+          "alt": "A launcher ablak csoportosított eszközlistával és az infósávval.",
+          "caption": "Csoportosított eszközlista az infósávval"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/02-interface-editor.webp",
+          "alt": "Az elemszerkesztő: ikon, megjelenített név, célútvonal, argumentumok, csoport, indítási mappa, asztali név és az elemenkénti kapcsolók.",
+          "caption": "Elem szerkesztése: ikon, név, útvonal, argumentumok"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/03-groups.webp",
+          "alt": "A csoportkezelő átrendező gombokkal és a rejtett jelzővel.",
+          "caption": "Csoportkezelő: sorrend, átnevezés, elrejtés"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/04-search.webp",
+          "alt": "A gyorskeresés ablak találatokkal a profilból és a Start menüből.",
+          "caption": "Gyorskeresés: profil és Start menü"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/05-profiles.webp",
+          "alt": "A profilváltó a felső sávban a profilműveletekkel.",
+          "caption": "Profilok: váltás a felső sávban"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/06-icons.webp",
+          "alt": "Az ikonválasztó: fájlikonok és könyvtárikonok egy rácsban.",
+          "caption": "Ikonválasztó: fájlikonok és könyvtárikonok"
+        },
+        {
+          "src": "/docs/launcher/assets/img/en/07-winpe.webp",
+          "alt": "A launcher WinPE-ben fut, a PE-profillal és asztali parancsikonokkal.",
+          "caption": "Ugyanaz a lista WinPE-ben"
+        }
+      ]
+    },
+    "faq": {
+      "h": "Gyakori kérdések a CPC Utils-ról",
+      "items": [
+        {
+          "q": "Van ingyenes változat?",
+          "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül működik, bármit is készít vele. A fizetős kiadások az Árak oldalon felsorolt extrákat adják hozzá: a builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást."
+        },
+        {
+          "q": "Szükségem van fiókra vagy e-mail-címre?",
+          "a": "Az ingyenes kiadások letöltéséhez vagy futtatásához nincs szükség fiókra vagy e-mail-címre. Nincs fiók, nincs hírlevél és nincs telemetria. E-mail-címre csak fizetős licenc vásárlásakor van szükség, hogy a kulcs és a nyugta kézbesíthető legyen."
+        },
+        {
+          "q": "Fut 32 bites Windowson?",
+          "a": "Nem. Mindkét program 64 bites változat, ami lefedi a Windows 10-et és 11-et, valamint a szervizmédiákon használt 64 bites WinPE-lemezképeket."
+        },
+        {
+          "q": "Mely nyelvek támogatottak?",
+          "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen fájl, így az újak frissítéssel érkeznek."
+        },
+        {
+          "q": "Hol található a dokumentáció?",
+          "a": "Mindkét program teljes felhasználói útmutatója ezen az oldalon található a Dokumentáció (/docs) alatt. Ugyanez a súgó (angolul és magyarul) a program csomagjában is megtalálható: a builder súgómappájában és a launcher súgómappájában."
+        }
+      ]
+    },
+    "cta": {
+      "h2": "Kezdje egyetlen eszközzel, tartsa meg az egész készletet",
+      "p": "Mindkét program ugyanazt a szabályt követi, és minden, amit legközelebb hozzáadunk, szintén: egy hordozható exe, semmi telepítenivaló, a beállítások mellette.",
+      "primary": "Ingyenes letöltés",
+      "secondary": "Árak megtekintése"
+    }
+  }
+}

@@ -51,6 +51,12 @@ a:hover{color:var(--accent-text)}
 /* theme toggle + CTA */
 .theme-btn{display:grid;place-items:center;width:38px;height:38px;margin:0 6px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--text-soft);cursor:pointer}
 .theme-btn:hover{background:var(--hover);color:var(--text)}
+/* language switch (2026-12-17) */
+.lang-switch{display:inline-flex;align-items:stretch;height:38px;margin:0 6px 0 0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:transparent}
+.lang-switch a{display:inline-flex;align-items:center;justify-content:center;padding:0 10px;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:var(--text-soft);text-decoration:none;line-height:1}
+.lang-switch a + a{border-left:1px solid var(--border)}
+.lang-switch a:hover{color:var(--text);background:var(--hover)}
+.lang-switch a.is-active{color:var(--text);background:var(--hover)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;line-height:1;border:1px solid transparent;border-radius:var(--btn-radius);padding:14px 26px;font-weight:700;font-size:1rem;cursor:pointer;transition:transform .15s var(--ease),box-shadow .2s var(--ease),background .2s var(--ease),color .2s var(--ease);color:var(--text);white-space:nowrap}
 .btn:active{transform:translateY(1px)}
 .btn-primary{background:linear-gradient(180deg,var(--accent-hi),var(--accent));color:#fff;box-shadow:0 8px 26px var(--glow)}
@@ -229,6 +235,8 @@ a:hover{color:var(--accent-text)}
   .nav.is-open .menu-note{display:none}
   .nav.is-open .nav-link{padding:12px 10px;font-size:1rem}
   .nav.is-open .theme-btn{display:flex;justify-content:center;width:100%;height:46px;margin:10px 0 0}
+  .nav.is-open .lang-switch{display:flex;width:100%;height:46px;margin:10px 0 0}
+  .nav.is-open .lang-switch a{flex:1;font-size:.85rem}
   .nav.is-open .nav-cta{justify-content:center;width:100%;height:48px;margin-top:10px}
   .nav-burger{display:inline-grid}
   .footer-inner{grid-template-columns:1fr 1fr}

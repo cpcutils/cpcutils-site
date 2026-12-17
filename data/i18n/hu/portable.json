@@ -1,0 +1,9 @@
+{
+  "h2": "Miért számít még mindig a hordozhatóság",
+  "items": [
+    "Nincs telepítő, nincs .NET, nincs futtatókörnyezet, amit a lemezképhez kellene adni",
+    "USB-pendrive-ról, szervizasztali gépről vagy WinPE-lemezképről fut",
+    "A beállítások egyszerű fájlok az exe mellett; nincs mit regisztrálni",
+    "Törölje a mappát, és az eszköz eltűnik"
+  ]
+}

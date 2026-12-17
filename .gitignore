@@ -10,3 +10,5 @@ site/assets/favicon.svg
 .wrangler/
 node_modules/
 *.log
+
+site/hu/

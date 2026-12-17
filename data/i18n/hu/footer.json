@@ -1,0 +1,73 @@
+{
+  "columns": [
+    {
+      "h": "Termékek",
+      "links": [
+        [
+          "CPC 7z SFX Builder",
+          "sfx-builder"
+        ],
+        [
+          "CPC MInst Launcher",
+          "launcher"
+        ],
+        [
+          "Letöltés",
+          "download"
+        ]
+      ]
+    },
+    {
+      "h": "Segédanyagok",
+      "links": [
+        [
+          "Dokumentáció",
+          "docs"
+        ],
+        [
+          "GYIK",
+          "faq"
+        ],
+        [
+          "Változások",
+          "changelog"
+        ]
+      ]
+    },
+    {
+      "h": "Cég",
+      "links": [
+        [
+          "Rólunk",
+          "about"
+        ],
+        [
+          "Kapcsolat",
+          "contact"
+        ],
+        [
+          "Árak",
+          "buy"
+        ]
+      ]
+    },
+    {
+      "h": "Jogi információk",
+      "links": [
+        [
+          "EULA",
+          "legal/eula"
+        ],
+        [
+          "Adatvédelem",
+          "legal/privacy"
+        ],
+        [
+          "Harmadik felek licencjei",
+          "legal/third-party"
+        ]
+      ]
+    }
+  ],
+  "copyright": "© 2026 Central PC Service Bt. Minden jog fenntartva."
+}

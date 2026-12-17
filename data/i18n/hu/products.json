@@ -1,0 +1,82 @@
+{
+  "brand": {
+    "name": "CPC Utils",
+    "company": "Central PC Service Bt.",
+    "domain": "https://cpcutils.com",
+    "email": "info@cpcutils.com",
+    "year": 2026
+  },
+  "products": [
+    {
+      "id": "sfx-builder",
+      "name": "CPC 7z SFX Builder",
+      "tagline": "Önkicsomagoló 7-Zip csomagok, vizuálisan összeállítva.",
+      "blurb": "Egy mappából vagy meglévő archívumból egyetlen önkicsomagoló exe-t készít, telepítő móddal, aláírással és egy ellenőrző oldallal, amely csak akkor írja ki a Passed feliratot, ha minden sor zöld.",
+      "long": [
+        "Mutasson rá egy programmappára vagy egy meglévő archívumra, és a builder egyetlen .exe-t készít, amely a célgépen magát bontja ki: nincs szükség archiválóra, rendszergazdai jogra, .NET-re vagy futókörnyezetre.",
+        "A telepítő mód varázslóoldalakat, parancsikonokat és egy eltávolítási bejegyzést ad hozzá, ugyanaz a csomag pedig ablak nélkül is elkészíthető a felügyelet nélküli telepítéshez. Az eredmény időbélyeggel, a Windows tanúsítványtárából származó saját tanúsítvánnyal aláírható.",
+        "Kiadás előtt az ellenőrző oldal kibontja az elkészült exe-t és leteszteli, és csak akkor írja ki a Passed feliratot, ha minden sor zöld. Források: 7z, zip, rar, tar, gz, bz2, xz, cab és iso. Tetszőleges számú build-profil, 12 felületi nyelv."
+      ],
+      "spec": "2 MB · 64 bites Windows · 12 nyelv · Free, Pro 29,90 $",
+      "status": "available",
+      "statusLabel": "Elérhető",
+      "accent": true,
+      "platform": "64 bites Windows",
+      "icon": "package-plus",
+      "appIcon": "/assets/img/builder-icon.png",
+      "bullets": [
+        "Mappa vagy archívum be, egy exe ki",
+        "Keresés 8 000 tételes listában gépeléssel",
+        "Telepítő mód, aláírás, néma build",
+        "Az ellenőrző oldal még kiadás előtt leteszteli az eredményt",
+        "2 MB, nincs .NET, nincs futókörnyezet"
+      ],
+      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder"
+    },
+    {
+      "id": "launcher",
+      "name": "CPC MInst Launcher",
+      "tagline": "Egy eszközlista a Windowshoz és a WinPE-hez.",
+      "blurb": "Csoportosított, kereshető eszközlista, amely egy profilt visz át a Windowsból a WinPE-be, és megnyitja a már meglévő MInstAll .ini fájlját.",
+      "long": [
+        "Minden hordozható eszköze, amit magával visz, egyetlen csoportosított, kereshető listában kap helyet: lemezeszközök, diagnosztika, biztonsági mentés és visszaállítás, jelszó-visszaállítás, fájlkezelők. Írjon be néhány betűt, és máris ott az elem; nyomjon Entert, és az a kiválasztott profillal indul el.",
+        "A profilok egyszerű .ini fájlok MInstAll formátumban, így a már felépített menü továbbra is működik: szerkesztheti a Jegyzettömbben, tarthatja a pendrive-on, viheti át gépről gépre.",
+        "A launcher asztali és Start menübeli parancsikonokat hoz létre, a WinPE-ben is, a tálcai ikonja pedig megvárja a shell indulását, ahelyett hogy már az első betöltéskor feladná. Egyetlen natív 64 bites exe, nincs futókörnyezet, 12 felületi nyelv."
+      ],
+      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Free, PRO 9,90 $-tól",
+      "status": "available",
+      "statusLabel": "Elérhető",
+      "accent": false,
+      "platform": "64 bites Windows és WinPE",
+      "icon": "grid-2x2",
+      "appIcon": "/assets/img/launcher-icon.png",
+      "bullets": [
+        "Csoportosított eszközlista gyorskereséssel",
+        "Beacon gyorskeresés (Ctrl+Q): eszközök, Start menü, számológép, parancsok",
+        "Egy profil, Windows és WinPE",
+        "Megnyitja a meglévő MInstAll .ini fájlját",
+        "Parancsikonok az asztalon és a Start menüben",
+        "1,3 MB, egyetlen hordozható exe"
+      ],
+      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
+    },
+    {
+      "id": "next-slot",
+      "name": "More tools",
+      "tagline": "Ugyanaz az elv, más feladatokra alkalmazva.",
+      "blurb": "A következő kis segédprogram: egy feladat, egy hordozható exe, a beállítások mellette.",
+      "status": "placeholder",
+      "statusLabel": "Tervezett",
+      "accent": false,
+      "platform": "Windows",
+      "icon": "wrench",
+      "appIcon": "/assets/img/more-tools-icon.png",
+      "bullets": [
+        "Kicsi, egyetlen exe-t tartalmazó segédprogramok",
+        "Elsősorban hordozható, semmit sem kell telepíteni",
+        "A beállítások az exe mellett laknak"
+      ],
+      "api": null
+    }
+  ]
+}

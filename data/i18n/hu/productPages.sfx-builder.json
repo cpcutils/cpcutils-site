@@ -1,0 +1,166 @@
+{
+  "title": "CPC 7z SFX Builder – önkicsomagoló 7-Zip csomagkészítő",
+  "h1": "CPC 7z SFX Builder",
+  "lead": "Vizuális builder önkicsomagoló 7-Zip csomagokhoz: mappából vagy archívumból egyetlen hordozható exe, telepítő móddal és ellenőrzéssel.",
+  "secondary": {
+    "label": "Dokumentáció",
+    "href": "/docs"
+  },
+  "sections": [
+    {
+      "h": "Minden fájl egyetlen pillantással",
+      "p": "A teljes forráslista előbb a gyökérmappában lévő fájlokat tölti be, utána a mappákat A-tól Z-ig. A lábléc folyamatosan mutatja a fájlok aktuális számát és a teljes méretet, így a feladat mérete már a készítés elindítása előtt látható."
+    },
+    {
+      "h": "Állítsa be, mi fusson a kicsomagolás után",
+      "p": "Válassza ki az indítandó programot, adja meg a paramétereket, egy befejező üzenetet, valamint azokat az előkészítő lépéseket, amelyek a kicsomagolás után az Ön által választott sorrendben futnak le."
+    },
+    {
+      "h": "Válassza ki, hová kerüljenek a fájlok",
+      "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A fájlok törlése a futás után külön kapcsoló, így véletlenül semmi sem tűnik el."
+    },
+    {
+      "h": "Telepítő mód",
+      "p": "Adjon hozzá varázslót, célmappát, asztali és Start menü-parancsikonokat, valamint eltávolítási bejegyzést, vagy hagyja egyszerű hordozható csomagként. Ugyanaz a projekt, egyetlen kapcsoló."
+    },
+    {
+      "h": "Ellenőrzés kiadás előtt",
+      "p": "Minden csomag hordozhat konfigurációs aláírást és tartalom-hasht, az Ellenőrzés oldal pedig külön mutatja a konfigurációt, a tartalmat és az integritást."
+    },
+    {
+      "h": "Nyelvek",
+      "p": "A jelenlegi kiadás tizenkét nyelvet tartalmaz: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen szövegfájl, így a következő nyelvek frissítéssel érkeznek, nem új kiadással. Előbb a felület, utána a súgó."
+    }
+  ],
+  "closing": {
+    "h": "Minden egyetlen ablakban",
+    "p": "A forrásfájlok, az indítási beállítások, a telepítő mód és az Ellenőrzés oldal ugyanabban a projektben kapnak helyet. Nincs exportálás, nincs második eszköz.",
+    "link": {
+      "label": "Ingyenes letöltés",
+      "href": "/download"
+    }
+  },
+  "cta": {
+    "h": "Készítse el első csomagját még ma",
+    "p": "Nincs fiók, nincs e-mail. A letöltés mindig a legfrissebb kiadásra mutat.",
+    "actions": [
+      {
+        "label": "Ingyenes letöltés",
+        "href": "/download",
+        "kind": "primary"
+      },
+      {
+        "label": "Pro vásárlás",
+        "href": "/buy"
+      }
+    ]
+  },
+  "steps": {
+    "h2": "A mappától a kész exe-ig",
+    "sub": "Nincs szkript, nincs konfigurációs fájl, nincs második eszköz.",
+    "items": [
+      {
+        "h": "Mutasson rá a forrásra",
+        "p": "Válasszon egy mappát vagy egy meglévő archívumot. Megjelenik a teljes fájllista, előbb a gyökérmappában lévő fájlok, élő találatszámmal."
+      },
+      {
+        "h": "Adja meg, mi történjen ezután",
+        "p": "Válassza ki az indítandó programot, hogy hová csomagoljon ki, és azokat a telepítési lépéseket, amelyek előtte futnak le, az Ön által megadott sorrendben."
+      },
+      {
+        "h": "Buildelés és ellenőrzés",
+        "p": "Egyetlen kattintás elkészíti az exe-t. Az Ellenőrzés oldal csak akkor zöldül be, ha a konfiguráció, a tartalom és az integritás-ellenőrzés egyaránt megfelelt."
+      }
+    ]
+  },
+  "features": {
+    "h2": "Olyan csomagokhoz készült, amelyeknek más gépén kell működniük",
+    "sub": "Azok a részletek, amelyek eldöntik, hogy egy csomag megállja-e a helyét az ügyfélnél.",
+    "items": [
+      {
+        "h": "Találjon meg egy fájlt több ezer közül",
+        "p": "Gépeljen be néhány betűt, és a kijelölés az első egyező névre ugrik – nem kell több ezer DLL-en át görgetni az indítóprogram megtalálásához."
+      },
+      {
+        "h": "A fő exe mindig elöl marad",
+        "p": "Előbb a gyökérmappában lévő fájlok jelennek meg, utána a mappák A-tól Z-ig. Nem kell tovább görgetni a DLL-eken át az indítóprogramért."
+      },
+      {
+        "h": "Ön dönti el, hová kerülnek a fájlok",
+        "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A takarítás külön kapcsoló, így véletlenül semmi sem tűnik el."
+      },
+      {
+        "h": "A telepítési lépések sorrendben futnak",
+        "p": "Az előtelepítési bejegyzések a kicsomagolás után és a főprogram előtt futnak le, balról jobbra, pontosan abban a sorrendben, ahogyan felsorolja őket."
+      },
+      {
+        "h": "Egyetlen kapcsoló teszi telepítővé",
+        "p": "Kapcsolja be a telepítő módot, és ugyanaz a projekt varázslót, parancsikonokat és eltávolítási bejegyzést kap. Kapcsolja ki, és ismét hordozható exe lesz."
+      },
+      {
+        "h": "Ellenőrzés kiadás előtt",
+        "p": "Minden csomag hordoz konfigurációs aláírást és tartalom-hasht. Ha utólag módosítja az exe-t, az Ellenőrzés oldal észreveszi."
+      }
+    ]
+  },
+  "spotlight": {
+    "h": "Csomagoljon újra egy meglévő önkicsomagoló exe-t",
+    "p": "Húzzon be egy kész exe-t, és a kicsomagoló futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd építsen újra. Nem kell a nulláról kezdenie.",
+    "img": "spot-unpack.png",
+    "alt": "Meglévő csomag kicsomagolása 55%-nál, élő naplóval és megszakítás gombbal",
+    "link": {
+      "label": "Ingyenes letöltés",
+      "href": "/download"
+    }
+  },
+  "spotlight2": {
+    "h": "Egy csomag, amely igazolni tudja magát",
+    "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor ír „Megfelelt” értéket, ha minden sor zöld. Ne az ügyfél gépén derüljön ki.",
+    "img": "spot-installer.png",
+    "alt": "Telepítő mód beállítva, miközben a készítés 54%-nál jár",
+    "reverse": true,
+    "link": {
+      "label": "Árak megtekintése",
+      "href": "/buy"
+    }
+  },
+  "gallery": {
+    "h": "Bizonyíték, nem ígéret",
+    "sub": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat, a stubot és az integritást. Csak akkor ír „Megfelelt” értéket, ha minden sor zöld.",
+    "items": [
+      {
+        "img": "gal-verify.png",
+        "alt": "Ellenőrzés eredménye: a konfiguráció hiteles, a tartalom sértetlen, az eredmény átment",
+        "caption": "Minden sor zöld, mielőtt kiadja"
+      },
+      {
+        "img": "builder-filelist.png",
+        "alt": "Forrásfájl-lista a fájlok aktuális számával és a teljes mérettel",
+        "caption": "Több ezer fájl – beolvasás közben számlálva"
+      },
+      {
+        "img": "builder-preinstall.png",
+        "alt": "Futtatás oldal a kitöltött előtelepítési bejegyzésekkel, balról jobbra",
+        "caption": "Az előtelepítési bejegyzések a megadott sorrendben futnak le"
+      }
+    ]
+  },
+  "langs": {
+    "h": "A felület nyelvei",
+    "sub": "Tizenkét nyelv, mindegyik egyetlen szövegfájl: az új nyelv frissítéssel érkezik, nem új kiadással.",
+    "items": [
+      "Deutsch",
+      "English",
+      "Magyar",
+      "Polski",
+      "Français",
+      "Español",
+      "Português (Brasil)",
+      "Italiano",
+      "Čeština",
+      "Română",
+      "Русский",
+      "Türkçe"
+    ]
+  }
+}

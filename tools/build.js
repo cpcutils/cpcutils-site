@@ -6,8 +6,12 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const OUT = path.join(ROOT, 'site');
-const copy = JSON.parse(fs.readFileSync(path.join(DATA, 'copy.json'), 'utf8'));
-const products = JSON.parse(fs.readFileSync(path.join(DATA, 'products.json'), 'utf8'));
+// --- kettos nyelv (2026-12-17): node tools/build.js  |  node tools/build.js --hu ---
+const LANG = process.argv.includes('--hu') ? 'hu' : 'en';
+const HU = LANG === 'hu';
+const copy = JSON.parse(fs.readFileSync(path.join(DATA, HU ? 'copy.hu.json' : 'copy.json'), 'utf8'));
+const products = JSON.parse(fs.readFileSync(HU ? path.join(DATA, 'i18n', 'hu', 'products.json') : path.join(DATA, 'products.json'), 'utf8'));
+const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
 const LUCIDE = JSON.parse(fs.readFileSync(path.join(DATA, 'icons.json'), 'utf8'));
 // --- egyetlen verzioforras: data/changelog.json (tools/changelog.js generalja) ---
 const changelog = (() => {
@@ -54,7 +58,7 @@ const websiteNode = {
   '@id': WEBSITE_ID,
   url: SITE + '/',
   name: 'CPC Utils',
-  inLanguage: 'en',
+  inLanguage: LANG,
   publisher: { '@id': ORG_ID }
 };
 const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="" loading="lazy">` : '';
@@ -108,6 +112,7 @@ function nav(active = '') {
           <a href="/faq">FAQ</a>
         </div>
       </div>
+      <div class="lang-switch" data-lang-switch></div>
       <button class="theme-btn" id="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Light / dark">${icon('sun', 18)}</button>
       <a class="btn btn-primary nav-cta" href="/download">${icon('download', 16)} Download</a>
     </nav>
@@ -181,8 +186,8 @@ function productNode(p, c) {
     applicationCategory: 'DeveloperApplication',
     operatingSystem: p.platform,
     description: c.lead,
-    url: SITE + '/' + p.id,
-    inLanguage: 'en',
+    url: SITE + (HU ? '/hu' : '') + '/' + p.id,
+    inLanguage: LANG,
     publisher: { '@id': ORG_ID },
     brand: { '@type': 'Brand', name: 'CPC Utils' }
   };
@@ -352,7 +357,7 @@ function productPage(id) {
     </div></section>` : '';
 
   const features = c.features ? `<section class="section section-alt"><div class="wrap">
-      <div class="section-head"><h2 class="reveal">${esc(c.features.h)}</h2>${c.features.sub ? `<p class="section-sub reveal">${esc(c.features.sub)}</p>` : ''}</div>
+      <div class="section-head"><h2 class="reveal">${esc(c.features.h || c.features.h2)}</h2>${c.features.sub ? `<p class="section-sub reveal">${esc(c.features.sub)}</p>` : ''}</div>
       <div class="feature-grid">${c.features.items.map(f => `<article class="card feature-card reveal"><h3>${esc(f.h)}</h3><p>${esc(f.p)}</p></article>`).join('')}</div>
     </div></section>` : '';
 
@@ -513,7 +518,53 @@ const stub = (title, h1, text) => page({
 
 /* ---------- write ---------- */
 fs.mkdirSync(OUT, { recursive: true });
-const write = (f, s) => { fs.mkdirSync(path.dirname(path.join(OUT, f)), { recursive: true }); fs.writeFileSync(path.join(OUT, f), s, 'utf8'); };
+/* --- nyelvi lokalizalas (2026-12-17): link-prefix, hreflang, switcher, canonical --- */
+function localizePage(html, f) {
+  const isDoc = f.startsWith('docs/') || f.startsWith('legal/');
+  const p = (f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, ''));
+  const enPath = p;
+  const huPath = p === '/' ? '/hu/' : '/hu' + p;
+  if (HU) html = html.replace('<html lang="en">', '<html lang="hu">');
+  if (!isDoc) {
+    const alt = `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">\n<link rel="alternate" hreflang="hu" href="${SITE}${huPath}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`;
+    html = html.replace('</head>', alt + '\n</head>');
+  }
+  if (HU && !isDoc) {
+    html = html.replace(`<link rel="canonical" href="${SITE}${enPath}">`, `<link rel="canonical" href="${SITE}${huPath}">`);
+    html = html.replace(/href="(\/(?!\/)[^"]*)"/g, (m, pth) => {
+      if (pth.startsWith('/hu/') || pth === '/hu') return m;
+      if (pth.startsWith('/assets/') || pth.startsWith('/docs') || pth.startsWith('/legal')) return m;
+      const out = pth === '/' ? '/hu/' : ('/hu' + pth);
+      return 'href="' + out + '"';
+    });
+    if (UI.exact) {
+      html = html.replace(/>([^<>]+)</g, (m, t) => {
+        const key = t.replace(/\s+/g, ' ').trim();
+        const tr = UI.exact[key];
+        if (!tr) return m;
+        return '>' + t.replace(key, () => tr) + '<';
+      });
+      html = html.replace(/(aria-label|title|alt|content)="([^"]*)"/g, (m, a, v) => {
+        const tr = UI.exact[v];
+        return tr ? a + '="' + tr + '"' : m;
+      });
+    }
+  }
+  const sw = HU
+    ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
+    : `<div class="lang-switch" role="group" aria-label="Language"><a href="${enPath}" hreflang="en" aria-current="true" class="is-active">EN</a><a href="${huPath}" hreflang="hu">HU</a></div>`;
+  html = html.replace('<div class="lang-switch" data-lang-switch></div>', sw);
+  return html;
+}
+
+const write = (f, s) => {
+  if (HU && !/\.html$/.test(f)) return;
+  if (HU && (f.startsWith('legal/') || f.startsWith('docs/'))) return;
+  if (/\.html$/.test(f)) s = localizePage(s, f);
+  const outF = HU ? path.join('hu', f) : f;
+  fs.mkdirSync(path.dirname(path.join(OUT, outF)), { recursive: true });
+  fs.writeFileSync(path.join(OUT, outF), s, 'utf8');
+};
 
 write('index.html', home);
 write('sfx-builder.html', productPage('sfx-builder'));
@@ -704,7 +755,7 @@ function buildDocs() {
   return chapters;
 }
 
-const chapters = buildDocs();
+const chapters = HU ? [] : buildDocs();
 
 /* ---------- launcher docs ---------- */
 const HELP_LOCAL_LAUNCHER = path.join(__dirname, '..', 'docs-src', 'launcher');
@@ -733,9 +784,9 @@ function buildLauncherDocs() {
   if (fs.existsSync(imgSrc)) { fs.mkdirSync(imgOut, { recursive: true }); fs.cpSync(imgSrc, imgOut, { recursive: true }); }
   return list;
 }
-const launcherChapters = buildLauncherDocs();
+const launcherChapters = HU ? [] : buildLauncherDocs();
 
-write('docs/index.html', page({
+if (!HU) write('docs/index.html', page({
   title: 'Documentation — CPC Utils',
   description: 'User guides for CPC 7z SFX Builder and CPC MInst Launcher: interface, sources, installer mode, profiles, WinPE and command line.',
   active: 'docs',
@@ -757,7 +808,8 @@ const urls = ['', 'sfx-builder', 'launcher', 'download', 'buy', 'faq', 'about', 
     'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal')).map(u => 'hu/' + u);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('_headers', `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n`);
 
 console.log('Kesz:', fs.readdirSync(OUT).join(', '));

@@ -1,0 +1,33 @@
+{
+  "tag": "Két eszköz",
+  "pillTop": "CPC 7z SFX Builder {version} — ingyenes letöltés",
+  "h1Lines": [
+    "Hordozható Windows-",
+    "eszközök, amelyek",
+    "egyszerűen futnak"
+  ],
+  "sub": "Két program azoknak, akik gépeket javítanak: egy vizuális builder, amely egy mappából egyetlen önkicsomagoló exe-t készít, és egy launcher, amely ugyanazt az eszközlistát viszi át Windowsról WinPE-be. Mindkettő egyetlen hordozható futtatható fájl — nincs telepítő, nincs .NET, nincs futtatókörnyezet.",
+  "ctaPrimary": "Ingyenes letöltés",
+  "ctaSecondary": "Tekintse meg mindkét eszközt",
+  "trust": [
+    "64 bites Windows",
+    "nincs futtatókörnyezet",
+    "Windows és WinPE",
+    "nincs fiók, nincs e-mail",
+    "Magyarországon készült"
+  ],
+  "shotCard": {
+    "k": "Két program, egy szabály",
+    "p": "Nincs mit telepíteni, nincs mit regisztrálni: egyetlen exe és a mellette lévő beállítások mappája, pendrive-on vagy WinPE-lemezképben."
+  },
+  "shots": [
+    {
+      "img": "launcher-main.png",
+      "alt": "A CPC MInst Launcher csoportosított eszközökkel, a keresőmezővel és egy csoport-előnézeti felugró ablakkal"
+    },
+    {
+      "img": "hero-progress.png",
+      "alt": "A CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál"
+    }
+  ]
+}

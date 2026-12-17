@@ -1,6 +1,7 @@
 // download.js - a Worker manifestből élő verzió/méret/SHA + letöltés link, kártyánként (data-api)
 (function () {
   'use strict';
+  var HU_LANG = document.documentElement.lang === 'hu';
 
   function fmtSize(b) {
     if (!b) return '—';
@@ -25,20 +26,20 @@
         setText(card, '.dl-date', m.released || '—');
         var useExe = !!(m.exe_url && m.exe_size);
         setText(card, '.dl-size', fmtSize(useExe ? m.exe_size : (m.size || m.exe_size)));
-        setText(card, '.dl-sha', useExe ? (m.exe_sha256 || '') : (m.sha256 || m.exe_sha256 || 'shown in the package'));
+        setText(card, '.dl-sha', useExe ? (m.exe_sha256 || '') : (m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package')));
         var btn = card.querySelector('.dl-btn');
         var url = m.exe_url || m.download_url;
         if (btn && url) { btn.href = url; btn.textContent = 'Download ' + m.version; }
         if (card.getAttribute('data-product') === 'sfx-builder') {
           var badge = document.getElementById('version-badge');
           var badgeText = document.getElementById('version-text');
-          if (badge && badgeText) { badgeText.textContent = 'Latest release: ' + m.version; badge.hidden = false; }
+          if (badge && badgeText) { badgeText.textContent = (HU_LANG ? 'Legfrissebb kiadás: ' : 'Latest release: ') + m.version; badge.hidden = false; }
         }
       })
       .catch(function () {
         setText(card, '.dl-version', 'unavailable');
         var btn = card.querySelector('.dl-btn');
-        if (btn) { btn.removeAttribute('href'); btn.textContent = 'Update server unreachable'; }
+        if (btn) { btn.removeAttribute('href'); btn.textContent = (HU_LANG ? 'A frissítő szerver nem érhető el' : 'Update server unreachable'); }
       });
   });
 })();

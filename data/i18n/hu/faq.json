@@ -1,0 +1,45 @@
+{
+  "h2": "Gyakori kérdések",
+  "items": [
+    {
+      "q": "Valóban ingyenes?",
+      "a": "Igen, és a csomagok az Öné: bármi, amit az ingyenes kiadással készít, korlátozás nélkül felhasználható. A Free egy rövid márkajelző indítóképernyőt ad (splash) az általa készített csomaghoz. A Pro ($29.90, örökös licenc) eltávolítja azt, hozzáadja a telepítő módot és a csendes csomagokat, valamint 12 hónap frissítést és támogatást tartalmaz."
+    },
+    {
+      "q": "Szükségem van .NET-re vagy telepítésre?",
+      "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
+    },
+    {
+      "q": "Milyen forrásokat használhatok?",
+      "a": "Egy mappát vagy egy meglévő archívumot. A 7z, zip, rar, tar, cab és iso mind támogatott, és az archívum tartalmát úgy adja hozzá, hogy a már tömörített részeket nem tömöríti újra."
+    },
+    {
+      "q": "Ellenőrizhetem a csomagot a kiadás előtt?",
+      "a": "Igen. Az Ellenőrzés oldal külön-külön jelenti a konfigurációt, a tartalmat és az integritást, és csak akkor ír ki „Megfelelt” (Passed) állapotot, ha minden sor zöld."
+    },
+    {
+      "q": "Figyelmeztetni fogja a Windows a felhasználót?",
+      "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows a Central PC Service-t jeleníti meg kiadóként, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
+    },
+    {
+      "q": "Mit ad hozzá a Pro kiadás?",
+      "a": "Telepítő módot, ablak nélküli csendes csomagokat, és nincs indítóképernyő a kimenetben. Az ingyenes kiadás már így is teljes csomagokat készít, és korlátozás nélkül felhasználhatja őket. A teljes összehasonlító táblázat az Árak oldalon található."
+    },
+    {
+      "q": "Hány nyelven érhető el a felület?",
+      "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Minden nyelv egyetlen fájl, így az újabbak frissítéssel érkeznek, nem új kiadással."
+    },
+    {
+      "q": "A 7-Zip saját SFX modulját használja?",
+      "a": "Nem. A minden csomagban lévő kicsomagoló a mi saját, az LZMA SDK 24.08-ból készült változatunk, saját javításainkkal: márkázott indítóképernyő hosszú kicsomagolások alatt, közérthető hibaüzenetek a nyers Win32 hibakódok helyett, és a mi ikonunk, ha Ön nem választ másikat. Az SDK közkincs (public domain), így nem harmadik fél modulja dönti el, hogy a csomagjai mikor kapnak javítást."
+    },
+    {
+      "q": "Mennyibe kerülnek a licencek?",
+      "a": "A CPC 7z SFX Builder ingyenes; a Pro $29.90 örökös licenc, 12 hónap frissítéssel és opcionális, évi $10-es hosszabbítással. A CPC MInst Launcher minden funkciójával ingyenes; PRO licencje örökös licenc három szinten ($9.90, $14.90, $19.90), mindegyikben ugyanaz a PRO-hozzáférés. A teljes táblázat az Árak oldalon található."
+    },
+    {
+      "q": "Hogyan vásárolhatok licencet?",
+      "a": "A fizetés előkészítés alatt áll. Amíg el nem indul, írjon a support@cpcutils.com címre a termék nevével és cége adataival; a kulcs és a számla e-mailben érkezik, általában még aznap."
+    }
+  ]
+}
