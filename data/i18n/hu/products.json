@@ -57,7 +57,7 @@
         "Egyetlen profil Windows és WinPE alatt",
         "Ikonok a programból, ikonkönyvtárból vagy saját .ico fájlból",
         "Asztali és Start menübeli parancsikonok; indítható a Windows-szal is",
-        "1,3 MB, egyetlen hordozható EXE, 12 felületi nyelv"
+        "1,3 MB, egyetlen hordozható EXE, 12 felületi nyelv, nincs .NET és külön futtatókörnyezet"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
     },

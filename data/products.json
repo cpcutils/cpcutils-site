@@ -57,7 +57,7 @@
         "One profile, Windows and WinPE",
         "Icons from the program, the icon library or your own .ico",
         "Desktop and Start menu shortcuts; can also start with Windows",
-        "1.3 MB, single portable exe, 12 interface languages"
+        "1.3 MB, single portable exe, 12 interface languages, no .NET or runtime"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
     },
