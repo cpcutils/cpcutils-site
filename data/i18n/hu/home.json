@@ -5,7 +5,7 @@
     "items": [
       {
         "h": "Egy EXE, telepítés nélkül",
-        "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
+        "p": "Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
       },
       {
         "h": "A beállítások a programmal maradnak",
@@ -23,7 +23,7 @@
   },
   "whatIs": {
     "h": "Mi az a CPC Utils?",
-    "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül pendrive-ról."
+    "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül külső meghajtóról."
   },
   "gallery": {
     "h": "Képernyőképek",

@@ -7,7 +7,7 @@
     },
     {
       "q": "Szükségem van .NET-re vagy telepítésre?",
-      "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
+      "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
     },
     {
       "q": "Milyen forrásokat használhatok?",

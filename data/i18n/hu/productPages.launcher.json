@@ -17,7 +17,7 @@
     },
     {
       "h": "Gépeljen a kereséshez",
-      "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló pendrive-hoz két billentyűleütés is elég."
+      "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló külső meghajtóhoz két billentyűleütés is elég."
     },
     {
       "h": "Profilok",
@@ -161,7 +161,7 @@
       },
       {
         "q": "Mi történik, ha egy eszköz eltűnik?",
-        "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás pendrive már azelőtt látható, hogy az ügyfél leülne."
+        "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás külső meghajtó már azelőtt látható, hogy az ügyfél leülne."
       },
       {
         "q": "Hogyan szerezhetem be?",

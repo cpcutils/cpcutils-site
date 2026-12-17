@@ -40,7 +40,7 @@
       "blurb": "A grouped, searchable tool list that carries one profile from Windows into WinPE, and opens the MInstAll .ini you already have.",
       "long": [
         "Every portable tool you carry sits in one grouped, searchable list: disk tools, diagnostics, backup and restore, password resets, file managers. Type a few letters and the item is there; press Enter and it runs with the profile you picked.",
-        "Profiles are plain .ini files in the MInstAll format, so the menu you already built keeps working: edit it in Notepad, keep it on the stick, carry it between machines.",
+        "Profiles are plain .ini files in the MInstAll format, so the menu you already built keeps working: edit it in Notepad, keep it on an external drive, carry it between machines.",
         "The launcher creates desktop and Start menu shortcuts, including inside WinPE, and its tray icon waits for the shell to come up instead of giving up on first boot. One native 64-bit exe, no runtime, 12 interface languages."
       ],
       "spec": "1.3 MB · 64-bit Windows and WinPE · 12 languages · Free, PRO from $9.90",

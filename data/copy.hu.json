@@ -13,7 +13,7 @@
     ],
     "sub": "Két segédprogram azoknak, akik gépeket javítanak – és mindenkinek, aki többet akar kihozni a Windowsból: egy vizuális csomagkészítő (builder), amely egy mappában levő fájlokból önkicsomagoló EXE-t állít elő, és egy gyorsindító (launcher), amely egyetlen kereshető listába rendezi a programjait és ugyanúgy működik normál Windows, mint WinPE alatt. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
     "ctaPrimary": "Ingyenes letöltés",
-    "ctaSecondary": "Mindkét program megtekintése",
+    "ctaSecondary": "Programok megtekintése a weboldalon",
     "trust": [
       "64 bites Windows",
       "Futtatókörnyezet nélkül",
@@ -50,7 +50,7 @@
     "h2": "Miért számít még mindig a hordozhatóság",
     "items": [
       "Nincs telepítő, nincs .NET, nincs futtatókörnyezet, amit a lemezképhez kellene adni",
-      "USB-pendrive-ról, szervizasztali gépről vagy WinPE-lemezképről fut",
+      "Külső meghajtóról, szervizasztali gépről vagy WinPE-lemezképről fut",
       "A beállítások egyszerű fájlok az exe mellett; nincs mit regisztrálni",
       "Törölje a mappát, és az eszköz eltűnik"
     ]
@@ -64,7 +64,7 @@
       },
       {
         "q": "Szükségem van .NET-re vagy telepítésre?",
-        "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
+        "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
       },
       {
         "q": "Milyen forrásokat használhatok?",
@@ -210,7 +210,7 @@
       {
         "name": "CPC MInst Launcher",
         "sub": "Ugyanazok a PRO funkciók mindhárom szinten – Ön dönti el, mennyit szeretne fizetni. A PRO licenc életre szóló licenc: automatikus frissítések, a Continuous csatorna és technikai támogatás.",
-        "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE-viselkedés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc technikusonként (felhasználónként) jár, és lefedi az elsődleges munkaállomást, valamint az adott technikus által ügyfélgépeken használt hordozható pendrive-okat és WinPE-médiákat. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket elsőként kezeljük.",
+        "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE-viselkedés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc technikusonként (felhasználónként) jár, és lefedi az elsődleges munkaállomást, valamint az adott technikus által ügyfélgépeken használt hordozható külső meghajtókat és WinPE-médiákat. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket elsőként kezeljük.",
         "plans": [
           {
             "name": "Free",
@@ -625,7 +625,7 @@
         },
         {
           "h": "Gépeljen a kereséshez",
-          "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló pendrive-hoz két billentyűleütés is elég."
+          "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló külső meghajtóhoz két billentyűleütés is elég."
         },
         {
           "h": "Profilok",
@@ -769,7 +769,7 @@
           },
           {
             "q": "Mi történik, ha egy eszköz eltűnik?",
-            "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás pendrive már azelőtt látható, hogy az ügyfél leülne."
+            "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás külső meghajtó már azelőtt látható, hogy az ügyfél leülne."
           },
           {
             "q": "Hogyan szerezhetem be?",
@@ -846,7 +846,7 @@
       "items": [
         {
           "h": "Egy EXE, telepítés nélkül",
-          "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
+          "p": "Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
         },
         {
           "h": "A beállítások a programmal maradnak",
@@ -864,7 +864,7 @@
     },
     "whatIs": {
       "h": "Mi az a CPC Utils?",
-      "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül pendrive-ról."
+      "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül külső meghajtóról."
     },
     "gallery": {
       "h": "Képernyőképek",
