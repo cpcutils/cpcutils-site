@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17 07:28:31",
+  "generated": "2026-12-17 17:44:07",
   "products": [
     {
       "id": "sfx-builder",
@@ -96,6 +96,13 @@
       "name": "CPC MInst Launcher",
       "releases": [
         {
+          "date": "2026-12-17",
+          "version": "1.0.8.44",
+          "build": 844,
+          "size": 1350656,
+          "sha": "ddd51d031115381f09090a3dc91a73ec1d4ce9a8b02946080a353582d5537c90"
+        },
+        {
           "date": "2026-12-16",
           "version": "1.0.8.43",
           "build": 843,
@@ -171,13 +178,6 @@
           "build": 833,
           "size": 1349632,
           "sha": "8ebcee1c008c265219d626377331a2da9a4ba8b73a50652aeedb08929ced20ac"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.32",
-          "build": 832,
-          "size": 1349632,
-          "sha": "5f290566edc9a3f4fb219e6e05af76cc1c006677c7ea3a34e24f2a94b7838dc5"
         }
       ]
     }
