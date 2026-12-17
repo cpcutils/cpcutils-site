@@ -34,8 +34,7 @@ The page shows the licence state and the related actions:
 
 | Element | Meaning |
 |---|---|
-| **License ID** | The unique identifier of the licence. |
-| **License ID** | The unique identifier of the licence. |
+| **License ID** | The unique identifier of the licence. Click it to copy it to the clipboard. Quote it when you open an issue on GitHub — it is a reference, not the licence key. |
 | **Key identifier** | The first eight characters of the licence public key (fingerprint). |
 | **License** | The duration of the usage right: perpetual. |
 | **Updates and support** | The end of the update and support period (for example `2031. 11. 03-ig`). Afterwards the program can still be used, but no further updates or support are included. |
@@ -43,6 +42,10 @@ The page shows the licence state and the related actions:
 | **Export** / **Import** | Moving the licence with a `.cpckey` file (see the next section). |
 
 If the running build is newer than the update entitlement, the page indicates that this version runs in free mode and that the previous version remains Pro.
+
+## License ID and issues
+
+The **License ID** is shown on the License page; click it to copy it to the clipboard. Quote it when you open an issue on GitHub: it identifies the licence without revealing the key. Never post the licence key or a licence file in a public issue — the License ID and the Key identifier are safe to share.
 
 ## Offline Activation and Troubleshooting
 

@@ -29,7 +29,7 @@ A lap a licenc állapotát és a hozzá tartozó műveleteket mutatja:
 
 | Elem | Jelentése |
 |---|---|
-| **Licencazonosító** | A licenc egyedi azonosítója. |
+| **Licencazonosító** | A licenc egyedi azonosítója. Kattintson rá a vágólapra másoláshoz. Ezt idézze, ha GitHub issue-t nyit — ez hivatkozás, nem a licenckulcs. |
 | **Kulcsazonosító** | A licenc nyilvános kulcsának első nyolc karaktere (ujjlenyomat). |
 | **Licenc** | A használati jogosultság időtartama: határozatlan idejű. |
 | **Frissítés és támogatás** | A frissítési és támogatási időszak vége (például `2031. 11. 03-ig`). Ez után a program tovább használható, de új verzió és támogatás már nem jár hozzá. |
@@ -37,6 +37,10 @@ A lap a licenc állapotát és a hozzá tartozó műveleteket mutatja:
 | **Exportálás** / **Importálás** | A licenc átvitele jelszóval védett `.cpckey` fájllal (lásd a következő szakaszt). A tippek röviden a műveletet írják le. |
 
 Ha a használt build frissebb, mint a frissítési jogosultság, a lap jelzi, hogy ez a verzió ingyenes módban fut, és az előző verzió marad Pro.
+
+## Licencazonosító és issue-k
+
+A **Licencazonosító** a Licenc lapon látható; kattintson rá a vágólapra másoláshoz. Ezt idézze, ha issue-t nyit a GitHubon: azonosítja a licencet anélkül, hogy a kulcsot kiadná. Soha ne tegyen közzé licenckulcsot vagy licencfájlt nyilvános issue-ban — a Licencazonosító és a Kulcsazonosító biztonságosan megosztható.
 
 ## Offline aktiválás és hibaelhárítás
 
