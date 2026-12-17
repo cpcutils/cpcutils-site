@@ -63,6 +63,10 @@
         "a": "Yes, and the packages are yours: anything you build with the free edition can be used without limits. Free adds a short branding splash to the package it builds. Pro ($29.90, perpetual) removes it, adds installer mode and silent packages, and includes 12 months of updates and support."
       },
       {
+        "q": "What are portable programs?",
+        "aHtml": "<p>Portable programs are applications that do not require installation. Once downloaded, they run immediately from a single executable file (EXE) or a self-contained folder, without modifying Windows system files or the Registry.</p><p>Traditional installers scatter files and settings across multiple locations on your computer (such as Program Files and AppData) and often leave remnants behind even after uninstallation. Portable programs keep all of their files and configuration inside their own folder, right next to the EXE.</p><p><strong>Why is this useful in everyday use?</strong></p><ul><li><strong>Ready to use:</strong> No setup wizards and no reboots. Just launch the program and get to work.</li><li><strong>Leaves no trace:</strong> When you no longer need it, simply delete the folder. It does not clutter Windows or leave unnecessary background processes behind.</li><li><strong>Runs from anywhere:</strong> Works the same way on your local drive, an external drive, a network share, or inside a WinPE environment.</li><li><strong>Easy backup and migration:</strong> When reinstalling Windows or moving to a new PC, there is no need to reinstall and reconfigure everything from scratch. Copy the folder over, and the program continues right where you left off with all your settings intact.</li></ul><p>Every CPC Utils tool follows this principle: a single portable EXE with no .NET or runtime dependencies, keeping all of its settings right alongside the executable.</p>"
+      },
+      {
         "q": "Do I need .NET or an installation?",
         "a": "No. It is one portable exe that talks to the Windows API directly. Copy it to an external drive, a network share or a WinPE image and run it."
       },
