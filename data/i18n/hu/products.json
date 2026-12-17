@@ -27,7 +27,8 @@
       "bullets": [
         "Mappa vagy archívum be, egyetlen EXE ki",
         "Azonnali keresés akár 8 000 tételes listában, gépelés közben",
-        "Telepítő mód, digitális aláírás, csendes build",
+        "Telepítő mód, digitális aláírás, csendes (ablak nélküli) futtatás",
+        "Előkészítő fájlok (.cmd, .exe, .reg) a kicsomagolás után, a főprogram előtt futnak, sorrendben",
         "Beépített ellenőrző oldal, amely kiadás előtt leteszteli a kész csomagot",
         "2 MB, 12 felületi nyelv, .NET és külön futtatókörnyezet nélkül"
       ],

@@ -27,7 +27,8 @@
       "bullets": [
         "Folder or archive in, one exe out",
         "Search an 8,000-file list by typing",
-        "Installer mode, signing, silent builds",
+        "Installer mode, signing, silent (windowless) run",
+        "Pre-install files (.cmd, .exe, .reg) run in order before the main program",
         "Check page tests the result before you ship",
         "2 MB, 12 interface languages, no .NET, no runtime"
       ],
