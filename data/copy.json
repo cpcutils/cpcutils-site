@@ -23,7 +23,7 @@
     ],
     "shotCard": {
       "k": "Two programs, one rule",
-      "p": "Nothing to install, nothing to register: a single exe and its settings folder, on a stick or in a PE image."
+      "p": "Nothing to install, nothing to register: a single exe and the settings folder next to it, run from anywhere – on Windows, from an external drive or in a WinPE image."
     },
     "shots": [
       {

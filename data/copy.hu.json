@@ -23,7 +23,7 @@
     ],
     "shotCard": {
       "k": "Két program, egy elv",
-      "p": "Nincs telepítés, nincs regisztráció: egyetlen EXE és a mellette lévő beállítási mappa – pendrive-on vagy WinPE-lemezképben."
+      "p": "Nincs telepítés, nincs regisztráció: egyetlen EXE és a mellette lévő beállítási mappa, bárhonnan futtatva – Windowson, külső meghajtón vagy WinPE-lemezképben."
     },
     "shots": [
       {
