@@ -11,7 +11,7 @@
       "Windows-programok,",
       "komplikációk nélkül"
     ],
-    "sub": "Két segédprogram azoknak, akik gépeket javítanak: egy vizuális (GUI) csomagkészítő, amely egy mappából önkicsomagoló EXE-t állít elő, és egy indító, amely ugyanazt a programlistát viszi át Windowsról WinPE-re. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
+    "sub": "Két segédprogram azoknak, akik gépeket javítanak – és mindenkinek, aki többet akar kihozni a Windowsból: egy vizuális csomagkészítő (builder), amely egy mappában levő fájlokból önkicsomagoló EXE-t állít elő, és egy gyorsindító (launcher), amely egyetlen kereshető listába rendezi a programjait és ugyanúgy működik normál Windows, mint WinPE alatt. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
     "ctaPrimary": "Ingyenes letöltés",
     "ctaSecondary": "Mindkét program megtekintése",
     "trust": [
