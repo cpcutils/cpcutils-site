@@ -10,7 +10,7 @@
     {
       "id": "sfx-builder",
       "name": "CPC 7z SFX Builder",
-      "tagline": "Önkicsomagoló 7-Zip csomagok, vizuálisan összeállítva.",
+      "tagline": "Önkicsomagoló 7-Zip csomagok, parancssor és szkriptek nélkül.",
       "blurb": "Egy mappából vagy meglévő archívumból egyetlen önkicsomagoló exe-t készít, telepítő móddal, aláírással és egy ellenőrző oldallal, amely csak akkor írja ki a Passed feliratot, ha minden sor zöld.",
       "long": [
         "Válasszon ki egy programmappát vagy egy meglévő archívumot, a program pedig egyetlen .exe fájlt készít belőle, amely a célgépen önmagát bontja ki – tömörítőprogram, rendszergazdai jog, .NET vagy külön futtatókörnyezet nélkül.",

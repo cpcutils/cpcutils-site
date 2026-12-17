@@ -1,4 +1,4 @@
 {
   "title": "CPC Utils – hordozható Windows-eszközök szerviztechnikusoknak",
-  "description": "A CPC Utils kis, hordozható Windows-eszközöket készít: egy vizuális 7-Zip önkicsomagoló buildert és egy launchert Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
+  "description": "A CPC Utils hordozható Windows-eszközöket készít: önkicsomagoló 7-Zip csomagok parancssor és szkriptek nélkül, és egy launcher Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
 }
