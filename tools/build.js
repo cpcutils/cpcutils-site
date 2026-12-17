@@ -307,7 +307,7 @@ const home = page({
   <div class="wrap">
     <div class="section-head"><h2 class="reveal">${esc(copy.home.faq.h)}</h2></div>
     <div class="faq">
-      ${copy.home.faq.items.map((f, i) => `<details class="faq-item reveal"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}
+      ${copy.home.faq.items.map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
     </div>
   </div>
 </section>
@@ -505,7 +505,7 @@ const faq = page({
   canonical: SITE + '/faq',
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.faq.h2)}</h1></div></section>
   <section class="section"><div class="wrap"><div class="faq">
-    ${copy.faq.items.map((f, i) => `<details class="faq-item"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
+    ${copy.faq.items.map((f, i) => `<details class="faq-item"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
   </div></div></section>`
 });
 

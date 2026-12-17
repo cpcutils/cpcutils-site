@@ -64,10 +64,12 @@
       },
       {
         "q": "What are portable programs?",
+        "anchor": "portable",
         "aHtml": "<p>Portable programs are applications that do not require installation. Once downloaded, they run immediately from a single executable file (EXE) or a self-contained folder, without modifying Windows system files or the Registry.</p><p>Traditional installers scatter files and settings across multiple locations on your computer (such as Program Files and AppData) and often leave remnants behind even after uninstallation. Portable programs keep all of their files and configuration inside their own folder, right next to the EXE.</p><p><strong>Why is this useful in everyday use?</strong></p><ul><li><strong>Ready to use:</strong> No setup wizards and no reboots. Just launch the program and get to work.</li><li><strong>Leaves no trace:</strong> When you no longer need it, simply delete the folder. It does not clutter Windows or leave unnecessary background processes behind.</li><li><strong>Runs from anywhere:</strong> Works the same way on your local drive, an external drive, a network share, or inside a WinPE environment.</li><li><strong>Easy backup and migration:</strong> When reinstalling Windows or moving to a new PC, there is no need to reinstall and reconfigure everything from scratch. Copy the folder over, and the program continues right where you left off with all your settings intact.</li></ul><p>Every CPC Utils tool follows this principle: a single portable EXE with no .NET or runtime dependencies, keeping all of its settings right alongside the executable.</p>"
       },
       {
         "q": "What is 7-Zip SFX, and why was CPC 7z SFX Builder created?",
+        "anchor": "sfx",
         "aHtml": "<p>An SFX (Self-Extracting Archive) is an executable file (EXE) that bundles both the compressed data and the code needed to extract it. The target PC does not need 7-Zip or any other archiving tool installed: the file runs on its own and handles the extraction or installation.</p><p>Out of the box, standard 7-Zip only creates very basic self-extracting archives. Anything more advanced (such as an installer wizard, shortcuts, administrator elevation, or silent unattended deployment) has no graphical interface in 7-Zip. Traditionally, you have to assemble these via the command line using hand-written config files and SFX modules from 7-Zip's separately downloaded extras package, making the process slow and error-prone.</p><p>CPC 7z SFX Builder fills this gap. It is not just a graphical front-end for 7-Zip: it ships its own SFX module (our patched build from the LZMA SDK 24.08) embedded directly inside every generated EXE, and the installer mode is handled by a small custom wizard bundled into the package. Together they enable capabilities the stock 7-Zip module does not support:</p><ul><li><strong>Full installer mode:</strong> wizard pages, Desktop and Start Menu shortcuts, and a proper Windows uninstall entry.</li><li><strong>Clean elevation and silent runs:</strong> proper administrator (UAC) handling and completely windowless, unattended deployment.</li><li><strong>Verifiable integrity:</strong> built-in integrity checks and digital code signing support to ensure the package arrives intact.</li><li><strong>Zero dependencies:</strong> the resulting EXE is native code, requiring no .NET or external runtime on the target machine.</li></ul>"
       },
       {
@@ -892,6 +894,14 @@
         {
           "q": "Where is the documentation?",
           "a": "The full user guide for both programs is on this site under Docs (/docs). The same help (English and Hungarian) ships in the program package: the builder's help folder and the launcher's help folder."
+        },
+        {
+          "q": "What counts as a portable program?",
+          "aHtml": "<p>A program that runs without installation: a single EXE with its settings stored in its own folder. Nothing goes into the Registry, and deleting the folder removes it completely. <a href=\"/faq#portable\">More about portable programs</a></p>"
+        },
+        {
+          "q": "What is 7-Zip SFX?",
+          "aHtml": "<p>A self-extracting archive: one EXE that carries both the compressed data and the extractor. Our builder adds a wizard and its own SFX module on top of 7-Zip's basics. <a href=\"/faq#sfx\">More about 7-Zip SFX</a></p>"
         }
       ]
     },

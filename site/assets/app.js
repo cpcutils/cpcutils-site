@@ -153,6 +153,13 @@
     }
   });
 
+  /* ---- FAQ horgony: a megnyitott details ---- */
+  if (location.hash) {
+    var hEl = null;
+    try { hEl = document.querySelector(location.hash); } catch (e) {}
+    if (hEl && hEl.tagName === 'DETAILS') hEl.open = true;
+  }
+
   /* ---- analytics: cookieless, only if a provider is configured later ---- */
   // window.__cpcAnalytics && loadAnalytics();
 })();

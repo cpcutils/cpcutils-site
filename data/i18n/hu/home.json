@@ -140,6 +140,14 @@
       {
         "q": "Hol található a dokumentáció?",
         "a": "Mindkét program teljes felhasználói útmutatója ezen az oldalon található a Dokumentáció (/docs) alatt. Ugyanez a súgó (angolul és magyarul) a program csomagjában is megtalálható: a builder súgómappájában és a launcher súgómappájában."
+      },
+      {
+        "q": "Mi számít hordozható programnak?",
+        "aHtml": "<p>Olyan program, amely telepítés nélkül fut: egyetlen EXE, a beállításait a saját mappájában tárolja. A rendszerleíró adatbázisba semmi sem kerül, a mappa törlésével nyom nélkül eltűnik. <a href=\"/faq#portable\">Bővebben a hordozható programokról</a></p>"
+      },
+      {
+        "q": "Mi az a 7-Zip SFX?",
+        "aHtml": "<p>Önkicsomagoló archívum: egyetlen EXE, amely a tömörített adatokat és a kicsomagolót is tartalmazza. A builderünk a 7-Zip alapjaira varázslót és saját SFX modult tesz. <a href=\"/faq#sfx\">Bővebben a 7-Zip SFX-ről</a></p>"
       }
     ]
   },
