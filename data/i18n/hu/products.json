@@ -29,7 +29,7 @@
         "Azonnali keresés akár 8 000 tételes listában, gépelés közben",
         "Telepítő mód, digitális aláírás, csendes build",
         "Beépített ellenőrző oldal, amely kiadás előtt leteszteli a kész csomagot",
-        "2 MB, .NET és külön futtatókörnyezet nélkül"
+        "2 MB, 12 felületi nyelv, .NET és külön futtatókörnyezet nélkül"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder"
     },
@@ -51,12 +51,12 @@
       "icon": "grid-2x2",
       "appIcon": "/assets/img/launcher-icon.png",
       "bullets": [
-        "Csoportosított programlista gyorskereséssel",
+        "Csoportosított lista virtuális mappákkal, drag & drop átrendezéssel",
         "Beacon gyorskereső (Ctrl+Q, bármikor előhívható): programok, fájlok, beállítások, számológép, parancsok",
         "Egyetlen profil Windows és WinPE alatt",
-        "Megnyitja a meglévő MInstAll .ini fájlokat",
-        "Parancsikonok az asztalon és a Start menüben",
-        "1,3 MB, egyetlen hordozható EXE"
+        "Ikonok a programból, ikonkönyvtárból vagy saját .ico fájlból",
+        "Asztali és Start menübeli parancsikonok; indítható a Windows-szal is",
+        "1,3 MB, egyetlen hordozható EXE, 12 felületi nyelv"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
     },
