@@ -11,7 +11,7 @@
       "tools that",
       "just run"
     ],
-    "sub": "Two programs for people who fix machines: a GUI builder that turns a folder into one self-extracting exe, and a launcher that carries the same tool list from Windows into WinPE. Both are single portable executables — no installer, no .NET, no runtime.",
+    "sub": "Programs for people who fix machines: a GUI builder that turns a folder into one self-extracting exe, and a launcher that carries the same tool list from Windows into WinPE. Each is a single portable executable — no installer, no .NET, no runtime.",
     "ctaPrimary": "Free Download",
     "ctaSecondary": "See both tools",
     "trust": [

@@ -11,7 +11,7 @@
       "Windows-programok,",
       "telepítés nélkül"
     ],
-    "sub": "Két segédprogram azoknak, akik gépeket javítanak, és mindenkinek, aki többet akar kihozni a Windowsból. A csomagkészítő (builder) egy mappa fájljaiból vagy egy archívumból parancssor és szkriptek nélkül készít önkicsomagoló EXE-t. A gyorsindító (launcher) egyetlen kereshető listába rendezi a programjait, és normál Windows, valamint WinPE alatt is ugyanúgy működik. Mindkettő egyetlen hordozható futtatható fájl: nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
+    "sub": "Segédprogramok azoknak, akik gépeket javítanak, és mindenkinek, aki többet akar kihozni a Windowsból. A csomagkészítő (builder) egy mappa fájljaiból vagy egy archívumból parancssor és szkriptek nélkül készít önkicsomagoló EXE-t. A gyorsindító (launcher) egyetlen kereshető listába rendezi a programjait, és normál Windows, valamint WinPE alatt is ugyanúgy működik. Mindegyik egyetlen hordozható futtatható fájl: nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
     "ctaPrimary": "Ingyenes letöltés",
     "ctaSecondary": "Programok megtekintése a weboldalon",
     "trust": [
