@@ -26,7 +26,7 @@
       "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
         "Mappából vagy archívumból egyetlen önkicsomagoló EXE",
-        "Azonnali keresés akár 8 000 tételes listában, gépelés közben",
+        "Több ezer fájlos mappát is csomagol; a futtatandó EXE gépeléssel azonnal kiválasztható",
         "Telepítő mód, digitális aláírás, csendes (ablak nélküli) futtatás",
         "Előkészítő fájlok (.cmd, .exe, .reg) a kicsomagolás után, a főprogram előtt futnak, sorrendben",
         "Beépített ellenőrző oldal, amely kiadás előtt leteszteli a kész csomagot",

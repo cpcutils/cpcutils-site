@@ -26,7 +26,7 @@
       "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
         "Folder or archive in, one exe out",
-        "Search an 8,000-file list by typing",
+        "Packs folders with thousands of files; the program to run is selected by typing",
         "Installer mode, signing, silent (windowless) run",
         "Pre-install files (.cmd, .exe, .reg) run in order before the main program",
         "Check page tests the result before you ship",
