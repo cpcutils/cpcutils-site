@@ -10,7 +10,7 @@
     {
       "id": "sfx-builder",
       "name": "CPC 7z SFX Builder",
-      "tagline": "Self-extracting 7-Zip packages, built visually.",
+      "tagline": "Self-extracting 7-Zip packages — GUI, no command line or scripts.",
       "blurb": "Turns a folder or an existing archive into one self-extracting exe, with installer mode, signing and a Check page that says Passed only when every line is green.",
       "long": [
         "Point it at a program folder or an existing archive and the builder produces a single .exe that unpacks itself on the target machine: no archiver, no admin rights, no .NET, no runtime.",

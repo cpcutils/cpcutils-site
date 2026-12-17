@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "CPC Utils — portable Windows tools for technicians",
-    "description": "CPC Utils builds small portable Windows tools: a visual 7-Zip self-extracting package builder and a tool launcher for Windows and WinPE. No installer, no runtime, no account."
+    "description": "CPC Utils builds small portable Windows tools: a GUI 7-Zip self-extracting package builder and a tool launcher for Windows and WinPE. No installer, no runtime, no account."
   },
   "hero": {
     "tag": "Two tools",
@@ -11,7 +11,7 @@
       "tools that",
       "just run"
     ],
-    "sub": "Two programs for people who fix machines: a visual builder that turns a folder into one self-extracting exe, and a launcher that carries the same tool list from Windows into WinPE. Both are single portable executables — no installer, no .NET, no runtime.",
+    "sub": "Two programs for people who fix machines: a GUI builder that turns a folder into one self-extracting exe, and a launcher that carries the same tool list from Windows into WinPE. Both are single portable executables — no installer, no .NET, no runtime.",
     "ctaPrimary": "Free Download",
     "ctaSecondary": "See both tools",
     "trust": [
@@ -443,7 +443,7 @@
     "sfx-builder": {
       "title": "CPC 7z SFX Builder - self-extracting 7-Zip package builder",
       "h1": "CPC 7z SFX Builder",
-      "lead": "Visual builder for self-extracting 7-Zip packages: folder or archive in, one portable exe out, with installer mode and verification.",
+      "lead": "GUI builder for self-extracting 7-Zip packages: folder or archive in, one portable exe out, with installer mode and verification.",
       "secondary": {
         "label": "Docs",
         "href": "/docs"
