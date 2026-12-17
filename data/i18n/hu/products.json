@@ -25,7 +25,7 @@
       "icon": "package-plus",
       "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
-        "Mappa vagy archívum be, egyetlen EXE ki",
+        "Egyetlen EXE fájl bármely mappából vagy archívumból",
         "Azonnali keresés akár 8 000 tételes listában, gépelés közben",
         "Telepítő mód, digitális aláírás, csendes (ablak nélküli) futtatás",
         "Előkészítő fájlok (.cmd, .exe, .reg) a kicsomagolás után, a főprogram előtt futnak, sorrendben",
