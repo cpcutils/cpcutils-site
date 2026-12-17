@@ -623,7 +623,7 @@
     "launcher": {
       "title": "CPC MInst Launcher — one tool list for Windows and WinPE",
       "h1": "CPC MInst Launcher",
-      "lead": "Tool list for a service bench: grouped, searchable, one click to launch, same profile in Windows and WinPE. No installer, no runtime.",
+      "lead": "Tool list for a service bench: grouped, searchable, one click to launch, same profile in Windows and WinPE. No installer, no runtime, no plugins — the whole list lives in one profile.",
       "secondary": {
         "label": "See the builder",
         "href": "/sfx-builder"
@@ -736,6 +736,10 @@
             "q": "What is the Beacon?",
             "aHtml": "<p>The Beacon quick search can be brought up at any time with Ctrl+Q, over any window. Among the results you will find your own collection – your profile, or a dragged-in folder with your favourite shortcuts – as well as the Windows Start menu. It can instantly reach applications, web search, Windows settings or system commands, and doubles as a calculator. It is especially useful for developers and advanced users: it supports command-line (PowerShell, batch) and system commands.</p><p>Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading &gt; it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path.</p>",
             "a": "The Ctrl+Q quick search window. Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading > it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
+          },
+          {
+            "q": "How is it different from other launchers?",
+            "a": "It is not built from plugins, and there is nothing you have to configure separately: a single EXE, a single profile (.ini), every element editable by hand — and the same profile runs in Windows and WinPE. If you prefer to launch by typing, there is the Beacon (Ctrl+Q)."
           },
           {
             "q": "Does it replace MInstAll?",

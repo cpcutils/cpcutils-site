@@ -1,7 +1,7 @@
 {
   "title": "CPC MInst Launcher – egyetlen eszközlista Windowsra és WinPE-re",
   "h1": "CPC MInst Launcher",
-  "lead": "Eszközlista egy szervizasztalra: csoportosított, kereshető, egy kattintással indítható, ugyanaz a profil Windowsban és WinPE-ben. Nincs telepítő, nincs futtatókörnyezet.",
+  "lead": "Eszközlista egy szervizasztalra: csoportosított, kereshető, egy kattintással indítható, ugyanaz a profil Windowsban és WinPE-ben. Nincs telepítő, nincs futtatókörnyezet, nincs plugin – a lista egyetlen profilból áll.",
   "secondary": {
     "label": "A builder megtekintése",
     "href": "/sfx-builder"
@@ -149,7 +149,11 @@
         "aHtml": "<p>A Beacon gyorskereső bármikor előhívható a Ctrl+Q billentyűkombinációval, akármelyik ablak felett. A találatok között ott van a saját gyűjteménye – a profilja, illetve egy behúzott mappa a kedvenc parancsikonjaival –, valamint a Windows Start menüje is. Képes alkalmazások, webkeresés, Windows-beállítások vagy rendszerparancsok azonnali elérésére, és számológépként is használható. Különösen hasznos fejlesztőknek és haladó felhasználóknak: támogatja a parancssori (PowerShell, batch) és rendszerparancsokat.</p><p>Nyomja meg a Ctrl+Q billentyűt bárhol: egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében, számológépként is működik, elérési utakat és Beállítások oldalakat nyit meg, és egy vezető &gt; jellel 251 beépített parancssablont listáz. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat.</p>"
       },
       {
-        "q": "Kiváltja a MInstAllt?",
+        "q": "Miben más, mint más gyorsindítók?",
+            "a": "Nem pluginokból áll össze, és nincs benne semmi, amit külön be kellene állítani: egyetlen EXE, egyetlen profil (.ini), minden elem kézzel szerkeszthető – és ugyanaz a profil fut Windowsban és WinPE-ben. Aki gyorsan, gépeléssel akar indítani, annak ott a Beacon (Ctrl+Q)."
+          },
+          {
+            "q": "Kiváltja a MInstAllt?",
         "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye úgy nyílik meg, ahogy van. Önálló program, launcher, nem telepítő."
       },
       {
