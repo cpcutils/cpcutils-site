@@ -1,17 +1,17 @@
 {
   "meta": {
-    "title": "CPC Utils — hordozható Windows-eszközök szerviztechnikusoknak",
+    "title": "CPC Utils – hordozható Windows-eszközök szerviztechnikusoknak",
     "description": "A CPC Utils kis, hordozható Windows-eszközöket készít: egy vizuális 7-Zip önkicsomagoló buildert és egy launchert Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
   },
   "hero": {
     "tag": "Két eszköz",
-    "pillTop": "CPC 7z SFX Builder {version} — ingyenes letöltés",
+    "pillTop": "CPC 7z SFX Builder {version} – ingyenes letöltés",
     "h1Lines": [
       "Telepítés nélküli",
       "Windows-eszközök,",
       "komplikációk nélkül"
     ],
-    "sub": "Két program azoknak, akik gépeket javítanak: egy vizuális builder, amely egy mappából egyetlen önkicsomagoló exe-t készít, és egy launcher, amely ugyanazt az eszközlistát viszi át Windowsról WinPE-be. Mindkettő egyetlen hordozható futtatható fájl — nincs telepítő, nincs .NET, nincs futtatókörnyezet.",
+    "sub": "Két program azoknak, akik gépeket javítanak: egy vizuális építőeszköz, amely egy mappából önkicsomagoló EXE-t készít, és egy indító, amely ugyanazt az eszközlistát viszi át Windowsról WinPE-re. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
     "ctaPrimary": "Ingyenes letöltés",
     "ctaSecondary": "Tekintse meg mindkét eszközt",
     "trust": [

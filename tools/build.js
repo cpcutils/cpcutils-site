@@ -554,6 +554,7 @@ function localizePage(html, f) {
     ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
     : `<div class="lang-switch" role="group" aria-label="Language"><a href="${enPath}" hreflang="en" aria-current="true" class="is-active">EN</a><a href="${huPath}" hreflang="hu">HU</a></div>`;
   html = html.replace('<div class="lang-switch" data-lang-switch></div>', sw);
+  if (HU) html = html.split('\u2014').join('\u2013');   // HU szovegben ne maradjon angol em-dash
   return html;
 }
 
