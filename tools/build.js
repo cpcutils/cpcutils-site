@@ -27,6 +27,8 @@ const fmtSize = b => (b === undefined || b === null) ? '\u2014' : (b >= 1048576 
 const BUILDV = Date.now().toString(36);
 // Google Search Console / Bing Webmaster verification meta kódok (data/site-verification.json: { google, bing })
 const VERIFY = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'site-verification.json'), 'utf8')); } catch { return {}; } })();
+// IndexNow kulcs (data/indexnow-key.txt) -> a site gyokerében <kulcs>.txt
+const INKEY = (() => { try { return fs.readFileSync(path.join(DATA, 'indexnow-key.txt'), 'utf8').trim(); } catch { return ''; } })();
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const SITE = 'https://cpcutils.com';
 const ORG_ID = SITE + '/#organization';
@@ -734,6 +736,7 @@ write('legal/third-party.html', page({
   </div>
   <p class="hint" style="margin-top:26px">The complete licence texts ship with each release and are linked from the program's License page.</p></section>`
 }));
+if (INKEY && !HU) write(INKEY + '.txt', INKEY + '\n');
 write('robots.txt', 'User-agent: *\nAllow: /\nSitemap: https://cpcutils.com/sitemap.xml\n');
 /* ---------- docs: a meglevo sugo bebontezese ---------- */
 /* 2026-11-16: a repoba tett masolat elsobbseget kap (docs-src), hogy a build
