@@ -868,8 +868,8 @@
           "p": "Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
         },
         {
-          "h": "A beállítások a programmal maradnak",
-          "p": "A profilok és a konfiguráció egyszerű fájlok a program mappájában. A teljes készlet egyben mozgatható, és semmilyen nyomot nem hagy a gépen."
+          "h": "A beállítások a program mellett maradnak",
+          "p": "A profilok és a beállítások sima fájlokként, közvetlenül a program mappájában tárolódnak. Az egész mappa egyben áthelyezhető, a program pedig nem ír sem a Windows rendszerkönyvtáraiba, sem a Registrybe."
         },
         {
           "h": "Windows és WinPE",

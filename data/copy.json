@@ -835,8 +835,8 @@
           "p": "Copy it to an external drive, a network share or a PE image. No setup, no .NET, no runtime to add to the machine."
         },
         {
-          "h": "Settings travel with it",
-          "p": "Profiles and preferences are plain files in the program folder, so the whole tool moves intact and leaves nothing behind."
+          "h": "Settings stay next to the program",
+          "p": "Profiles and settings are stored as plain files right in the program folder. The whole folder can be moved in one piece, and the program writes neither to Windows system folders nor to the Registry."
         },
         {
           "h": "Windows and WinPE",
