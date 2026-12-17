@@ -406,7 +406,7 @@ function productPage(id) {
 
   const faqBlock = c.faq ? `<section class="section"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(c.faq.h)}</h2></div>
-      <div class="faq">${c.faq.items.map((f, i) => `<details class="faq-item reveal"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>
+      <div class="faq">${c.faq.items.map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}</div>
     </div></section>` : '';
 
   const ctaBlock = c.cta ? `<section class="cta-band"><div class="wrap cta-inner">

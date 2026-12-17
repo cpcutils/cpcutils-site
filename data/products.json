@@ -52,7 +52,7 @@
       "appIcon": "/assets/img/launcher-icon.png",
       "bullets": [
         "Grouped tool list with type-to-search",
-        "Beacon quick search (Ctrl+Q): tools, Start menu, calculator, commands",
+        "Beacon quick search (Ctrl+Q, callable any time): programs, files, settings, calculator, commands",
         "One profile, Windows and WinPE",
         "Opens your existing MInstAll .ini",
         "Shortcuts on the desktop and in the Start menu",

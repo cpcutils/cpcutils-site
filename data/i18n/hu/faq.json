@@ -16,6 +16,10 @@
       "anchor": "sfx"
     },
     {
+      "q": "Mire használható a launcher gyorskeresője (Beacon)?",
+      "aHtml": "<p>A Beacon gyorskereső bármikor előhívható a Ctrl+Q billentyűkombinációval, akármelyik ablak felett. Képes alkalmazások és a profiljában lévő fájlok/mappák, webkeresés, Windows-beállítások vagy rendszerparancsok azonnali elérésére, és számológépként is használható. Különösen hasznos fejlesztőknek és haladó felhasználóknak: támogatja a parancssori (PowerShell, batch) és rendszerparancsokat.</p><p>Részletek: <a href=\"/launcher#beacon\">a launcher oldal Beacon szekciója</a>.</p>"
+    },
+    {
       "q": "Szükségem van .NET-re vagy telepítésre?",
       "a": "Nem. Egyetlen hordozható exe, amely közvetlenül a Windows API-val kommunikál. Másolja külső meghajtóra, hálózati megosztásra vagy WinPE-lemezképre, és futtassa."
     },

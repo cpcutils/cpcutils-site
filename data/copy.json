@@ -73,6 +73,10 @@
         "aHtml": "<p>An SFX (Self-Extracting Archive) is an executable file (EXE) that bundles both the compressed data and the code needed to extract it. The target PC does not need 7-Zip or any other archiving tool installed: the file runs on its own and handles the extraction or installation.</p><p>Out of the box, standard 7-Zip only creates very basic self-extracting archives. Anything more advanced (such as an installer wizard, shortcuts, administrator elevation, or silent unattended deployment) has no graphical interface in 7-Zip. Traditionally, you have to assemble these via the command line using hand-written config files and SFX modules from 7-Zip's separately downloaded extras package, making the process slow and error-prone.</p><p>CPC 7z SFX Builder fills this gap. It is not just a graphical front-end for 7-Zip: it ships its own SFX module (our patched build from the LZMA SDK 24.08) embedded directly inside every generated EXE, and the installer mode is handled by a small custom wizard bundled into the package. Together they enable capabilities the stock 7-Zip module does not support:</p><ul><li><strong>Full installer mode:</strong> wizard pages, Desktop and Start Menu shortcuts, and a proper Windows uninstall entry.</li><li><strong>Clean elevation and silent runs:</strong> proper administrator (UAC) handling and completely windowless, unattended deployment.</li><li><strong>Verifiable integrity:</strong> built-in integrity checks and digital code signing support to ensure the package arrives intact.</li><li><strong>Zero dependencies:</strong> the resulting EXE is native code, requiring no .NET or external runtime on the target machine.</li></ul>"
       },
       {
+        "q": "What is the launcher's quick search (Beacon) used for?",
+        "aHtml": "<p>The Beacon quick search can be brought up at any time with Ctrl+Q, over any window. It can instantly reach applications and files/folders in your profile, web search, Windows settings or system commands, and doubles as a calculator. It is especially useful for developers and advanced users: it supports command-line (PowerShell, batch) and system commands.</p><p>Details: <a href=\"/launcher#beacon\">the Beacon section on the launcher page</a>.</p>"
+      },
+      {
         "q": "Do I need .NET or an installation?",
         "a": "No. It is one portable exe that talks to the Windows API directly. Copy it to an external drive, a network share or a WinPE image and run it."
       },
@@ -730,6 +734,7 @@
           },
           {
             "q": "What is the Beacon?",
+            "aHtml": "<p>The Beacon quick search can be brought up at any time with Ctrl+Q, over any window. It can instantly reach applications and files/folders in your profile, web search, Windows settings or system commands, and doubles as a calculator. It is especially useful for developers and advanced users: it supports command-line (PowerShell, batch) and system commands.</p><p>Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading &gt; it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path.</p>",
             "a": "The Ctrl+Q quick search window. Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading > it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
           },
           {

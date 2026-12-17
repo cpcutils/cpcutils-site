@@ -52,7 +52,7 @@
       "appIcon": "/assets/img/launcher-icon.png",
       "bullets": [
         "Csoportosított programlista gyorskereséssel",
-        "Beacon gyorskeresés (Ctrl+Q): programok, Start menü, számológép, parancsok",
+        "Beacon gyorskereső (Ctrl+Q, bármikor előhívható): programok, fájlok, beállítások, számológép, parancsok",
         "Egyetlen profil Windows és WinPE alatt",
         "Megnyitja a meglévő MInstAll .ini fájlokat",
         "Parancsikonok az asztalon és a Start menüben",
