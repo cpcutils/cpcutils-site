@@ -13,11 +13,11 @@
       "tagline": "Önkicsomagoló 7-Zip csomagok, vizuálisan összeállítva.",
       "blurb": "Egy mappából vagy meglévő archívumból egyetlen önkicsomagoló exe-t készít, telepítő móddal, aláírással és egy ellenőrző oldallal, amely csak akkor írja ki a Passed feliratot, ha minden sor zöld.",
       "long": [
-        "Mutasson rá egy programmappára vagy egy meglévő archívumra, és a builder egyetlen .exe-t készít, amely a célgépen magát bontja ki: nincs szükség archiválóra, rendszergazdai jogra, .NET-re vagy futókörnyezetre.",
-        "A telepítő mód varázslóoldalakat, parancsikonokat és egy eltávolítási bejegyzést ad hozzá, ugyanaz a csomag pedig ablak nélkül is elkészíthető a felügyelet nélküli telepítéshez. Az eredmény időbélyeggel, a Windows tanúsítványtárából származó saját tanúsítvánnyal aláírható.",
-        "Kiadás előtt az ellenőrző oldal kibontja az elkészült exe-t és leteszteli, és csak akkor írja ki a Passed feliratot, ha minden sor zöld. Források: 7z, zip, rar, tar, gz, bz2, xz, cab és iso. Tetszőleges számú build-profil, 12 felületi nyelv."
+        "Válasszon ki egy programmappát vagy egy meglévő archívumot, a program pedig egyetlen .exe fájlt készít belőle, amely a célgépen önmagát bontja ki – tömörítőprogram, rendszergazdai jog, .NET vagy külön futtatókörnyezet nélkül.",
+        "A telepítő mód varázslóoldalakat, parancsikonokat és eltávolítási bejegyzést ad a csomaghoz, de ugyanez ablak nélküli, felügyelet nélküli telepítésre is elkészíthető. A végeredmény időbélyeggel, a Windows tanúsítványtárából származó saját tanúsítvánnyal is aláírható.",
+        "Kiadás előtt a beépített ellenőrző oldal kibontja és leteszteli az elkészült EXE-t, és csak akkor jelzi sikeresnek (Passed), ha minden ellenőrzés hiba nélkül lefut. Támogatott források: 7z, zip, rar, tar, gz, bz2, xz, cab és iso. Tetszőleges számú build-profil, 12 felületi nyelv."
       ],
-      "spec": "2 MB · 64 bites Windows · 12 nyelv · Free, Pro 29,90 $",
+      "spec": "2 MB · 64 bites Windows · 12 nyelv · Ingyenes, Pro 29,90 $",
       "status": "available",
       "statusLabel": "Elérhető",
       "accent": true,
@@ -25,25 +25,25 @@
       "icon": "package-plus",
       "appIcon": "/assets/img/builder-icon.png",
       "bullets": [
-        "Mappa vagy archívum be, egy exe ki",
-        "Keresés 8 000 tételes listában gépeléssel",
-        "Telepítő mód, aláírás, néma build",
-        "Az ellenőrző oldal még kiadás előtt leteszteli az eredményt",
-        "2 MB, nincs .NET, nincs futókörnyezet"
+        "Mappa vagy archívum be, egyetlen EXE ki",
+        "Azonnali keresés akár 8 000 tételes listában, gépelés közben",
+        "Telepítő mód, digitális aláírás, csendes build",
+        "Beépített ellenőrző oldal, amely kiadás előtt leteszteli a kész csomagot",
+        "2 MB, .NET és külön futtatókörnyezet nélkül"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder"
     },
     {
       "id": "launcher",
       "name": "CPC MInst Launcher",
-      "tagline": "Egy eszközlista a Windowshoz és a WinPE-hez.",
+      "tagline": "Egyetlen programlista Windowsra és WinPE-re.",
       "blurb": "Csoportosított, kereshető eszközlista, amely egy profilt visz át a Windowsból a WinPE-be, és megnyitja a már meglévő MInstAll .ini fájlját.",
       "long": [
-        "Minden hordozható eszköze, amit magával visz, egyetlen csoportosított, kereshető listában kap helyet: lemezeszközök, diagnosztika, biztonsági mentés és visszaállítás, jelszó-visszaállítás, fájlkezelők. Írjon be néhány betűt, és máris ott az elem; nyomjon Entert, és az a kiválasztott profillal indul el.",
-        "A profilok egyszerű .ini fájlok MInstAll formátumban, így a már felépített menü továbbra is működik: szerkesztheti a Jegyzettömbben, tarthatja a pendrive-on, viheti át gépről gépre.",
-        "A launcher asztali és Start menübeli parancsikonokat hoz létre, a WinPE-ben is, a tálcai ikonja pedig megvárja a shell indulását, ahelyett hogy már az első betöltéskor feladná. Egyetlen natív 64 bites exe, nincs futókörnyezet, 12 felületi nyelv."
+        "Minden hordozható segédprogramja egyetlen csoportosított, gyorsan kereshető listába kerül: lemezkezelők, diagnosztika, mentés és visszaállítás, jelszókezelők, fájlkezelők. Elég néhány betűt begépelni, egy Enter, és a program már indul is a kiválasztott profillal.",
+        "A profilok egyszerű .ini fájlok MInstAll formátumban, így a meglévő menüje gond nélkül tovább használható: szerkeszthető Jegyzettömbben, tárolható pendrive-on, és szabadon áthelyezhető másik gépre.",
+        "A program asztali és Start menübeli parancsikonokat is létrehoz – WinPE alatt is –, a tálcai ikonja pedig megvárja a rendszerhéj (shell) elindulását, nem adja fel az első betöltési kísérletnél. Egyetlen natív 64 bites EXE, futtatókörnyezet nélkül, 12 felületi nyelven."
       ],
-      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Free, PRO 9,90 $-tól",
+      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $-tól",
       "status": "available",
       "statusLabel": "Elérhető",
       "accent": false,
@@ -51,19 +51,19 @@
       "icon": "grid-2x2",
       "appIcon": "/assets/img/launcher-icon.png",
       "bullets": [
-        "Csoportosított eszközlista gyorskereséssel",
-        "Beacon gyorskeresés (Ctrl+Q): eszközök, Start menü, számológép, parancsok",
-        "Egy profil, Windows és WinPE",
-        "Megnyitja a meglévő MInstAll .ini fájlját",
+        "Csoportosított programlista gyorskereséssel",
+        "Beacon gyorskeresés (Ctrl+Q): programok, Start menü, számológép, parancsok",
+        "Egyetlen profil Windows és WinPE alatt",
+        "Megnyitja a meglévő MInstAll .ini fájlokat",
         "Parancsikonok az asztalon és a Start menüben",
-        "1,3 MB, egyetlen hordozható exe"
+        "1,3 MB, egyetlen hordozható EXE"
       ],
       "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
     },
     {
       "id": "next-slot",
-      "name": "More tools",
-      "tagline": "Ugyanaz az elv, más feladatokra alkalmazva.",
+      "name": "További programok",
+      "tagline": "Ugyanez a szemlélet, más szerviz- és rendszergazdai feladatokra.",
       "blurb": "A következő kis segédprogram: egy feladat, egy hordozható exe, a beállítások mellette.",
       "status": "placeholder",
       "statusLabel": "Tervezett",
@@ -72,9 +72,9 @@
       "icon": "wrench",
       "appIcon": "/assets/img/more-tools-icon.png",
       "bullets": [
-        "Kicsi, egyetlen exe-t tartalmazó segédprogramok",
-        "Elsősorban hordozható, semmit sem kell telepíteni",
-        "A beállítások az exe mellett laknak"
+        "Kicsi, egyfájlos EXE segédprogramok",
+        "Valódi hordozhatóság, telepítés nélkül",
+        "A beállítások az EXE mellett maradnak"
       ],
       "api": null
     }

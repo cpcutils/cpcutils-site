@@ -1,68 +1,132 @@
 {
   "shared": {
-    "h": "Ami minden CPC Utils eszközben közös",
-    "sub": "A szabályok, amelyeket nem szegünk meg, bármelyik programot is választja.",
+    "h": "Ami minden CPC Utils programban közös",
+    "sub": "Alapelvek, amelyekből egyik szoftvernél sem engedünk.",
     "items": [
       {
-        "h": "Egy exe, semmi telepítenivaló",
-        "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítés, nincs .NET, nincs futtatókörnyezet, amit a géphez kellene adni."
+        "h": "Egy EXE, telepítés nélkül",
+        "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
       },
       {
-        "h": "A beállítások együtt utaznak vele",
-        "p": "A profilok és beállítások egyszerű fájlok a program mappájában, így a teljes eszköz érintetlenül mozgatható, és semmit nem hagy maga után."
+        "h": "A beállítások a programmal maradnak",
+        "p": "A profilok és a konfiguráció egyszerű fájlok a program mappájában. A teljes készlet egyben mozgatható, és semmilyen nyomot nem hagy a gépen."
       },
       {
         "h": "Windows és WinPE",
-        "p": "Olyan gépekhez készült, amelyek már elromlottak, nem csak az egészséges asztali gépekhez. Ugyanaz a mappa fut egy szervizasztalon vagy egy WinPE-lemezképben."
+        "p": "Hibás, mentésre szoruló gépekre is készült, nem csak hibátlanul futó asztali rendszerekre. Ugyanaz a mappa fut a szervizasztalon és WinPE-lemezképben is."
       },
       {
         "h": "Ellenőrizhető eredmény",
-        "p": "Aláírások, hash-értékek és ellenőrzés, hogy egy módosított fájl látványosan hibát jelezzen, ne pedig csendben jusson el az ügyfélhez."
+        "p": "Digitális aláírások, hash-értékek és beépített ellenőrzés gondoskodik róla, hogy egy sérült vagy módosított fájl azonnal hibát jelezzen, ne kerüljön észrevétlenül az ügyfélhez."
       }
     ]
   },
   "whatIs": {
     "h": "Mi az a CPC Utils?",
-    "sub": "Egy márka, egy szabály: minden program egyetlen feladatot végez el egy pendrive-on."
+    "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül pendrive-ról."
   },
   "gallery": {
     "h": "Képernyőképek",
-    "sub": "Két galéria, programonként egy. Kattintson az egyik képre, hogy minden képet teljes méretben böngésszen.",
-    "click": "Kattintson a galéria megnyitásához",
+    "sub": "Két galéria, programonként egy. Kattintson bármelyik képre a teljes méretű nézethez.",
+    "click": "Galéria megnyitása",
     "builderCover": "/assets/img/hero-progress.png",
     "launcherCover": "/assets/img/launcher-main.png",
-    "builderDesc": "A forrástól a kész csomagig: a Forrás fül, a telepítő mód, az élő készítési napló és az ellenőrzés, amely igazolja, hogy a csomag sértetlen.",
-    "launcherDesc": "Csoportosított eszközök, gyorskeresés, profilok és az elemszerkesztő – a launcher mindennapi képernyői, Windowstól WinPE-ig.",
+    "builderDesc": "A forrástól a kész csomagig: Forrás fül, telepítő mód, élő készítési napló és a csomag sértetlenségét igazoló ellenőrzés.",
+    "launcherDesc": "Csoportosított programlista, gyorskeresés, profilok és elemszerkesztő – a program mindennapi nézetei Windowstól WinPE-ig.",
     "builder": [
-      { "src": "/assets/img/shot-builder-59.png", "alt": "CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál", "caption": "Készítés folyamatban: forráslista, napló és a folyamatjelző 59%-nál" },
-      { "src": "/assets/img/shot-builder-94.png", "alt": "CPC 7z SFX Builder csomagot csomagol újra 94%-nál", "caption": "Újracsomagolás 94%-nál: az utolsó lépés, mielőtt az exe elkészül" },
-      { "src": "/docs/assets/img/en/04-source.png", "alt": "A Forrás fül egy kiválasztott archívummal és az ellenőrzési listával", "caption": "Forrás: archívum vagy mappa, a készítés előtt ellenőrizve" },
-      { "src": "/docs/assets/img/en/08-installer.png", "alt": "A Telepítő fül", "caption": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC" },
-      { "src": "/docs/assets/img/en/09-build.png", "alt": "Készítés folyamatban: napló és folyamatjelző", "caption": "Készítési napló és haladás valós időben" },
-      { "src": "/docs/assets/img/en/11-verify.png", "alt": "Az Ellenőrzés fül sikeres ellenőrzés után (zöld Megfelelt állapot)", "caption": "Ellenőrzés: minden sor zöld, mielőtt kiadja" },
-      { "src": "/docs/assets/img/en/10-unpacker.png", "alt": "A Kicsomagoló fül", "caption": "Kicsomagoló: csomag megnyitása telepítés nélkül" },
-      { "src": "/docs/assets/img/en/12-license.png", "alt": "A Licenc fül", "caption": "Licenc: adja meg a kulcsot egyszer" }
+      {
+        "src": "/assets/img/shot-builder-59.png",
+        "alt": "CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál",
+        "caption": "Készítés folyamatban: forráslista, napló és a folyamatjelző 59%-nál"
+      },
+      {
+        "src": "/assets/img/shot-builder-94.png",
+        "alt": "CPC 7z SFX Builder csomagot csomagol újra 94%-nál",
+        "caption": "Újracsomagolás 94%-nál: az utolsó lépés, mielőtt az exe elkészül"
+      },
+      {
+        "src": "/docs/assets/img/en/04-source.png",
+        "alt": "A Forrás fül egy kiválasztott archívummal és az ellenőrzési listával",
+        "caption": "Forrás: archívum vagy mappa, a készítés előtt ellenőrizve"
+      },
+      {
+        "src": "/docs/assets/img/en/08-installer.png",
+        "alt": "A Telepítő fül",
+        "caption": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC"
+      },
+      {
+        "src": "/docs/assets/img/en/09-build.png",
+        "alt": "Készítés folyamatban: napló és folyamatjelző",
+        "caption": "Készítési napló és haladás valós időben"
+      },
+      {
+        "src": "/docs/assets/img/en/11-verify.png",
+        "alt": "Az Ellenőrzés fül sikeres ellenőrzés után (zöld Megfelelt állapot)",
+        "caption": "Ellenőrzés: minden sor zöld, mielőtt kiadja"
+      },
+      {
+        "src": "/docs/assets/img/en/10-unpacker.png",
+        "alt": "A Kicsomagoló fül",
+        "caption": "Kicsomagoló: csomag megnyitása telepítés nélkül"
+      },
+      {
+        "src": "/docs/assets/img/en/12-license.png",
+        "alt": "A Licenc fül",
+        "caption": "Licenc: adja meg a kulcsot egyszer"
+      }
     ],
     "launcher": [
-      { "src": "/assets/img/shot-launcher.png", "alt": "CPC MInst Launcher az asztalon, csoport-előnézettel", "caption": "Csoportosított eszközlista csoport-előnézettel az asztalon" },
-      { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "A launcher ablak csoportosított eszközlistával és az infósávval.", "caption": "Csoportosított eszközlista az infósávval" },
-      { "src": "/docs/launcher/assets/img/en/02-interface-editor.webp", "alt": "Az elemszerkesztő: ikon, megjelenített név, célútvonal, argumentumok, csoport, indítási mappa, asztali név és az elemenkénti kapcsolók.", "caption": "Elem szerkesztése: ikon, név, útvonal, argumentumok" },
-      { "src": "/docs/launcher/assets/img/en/03-groups.webp", "alt": "A csoportkezelő átrendező gombokkal és a rejtett jelzővel.", "caption": "Csoportkezelő: sorrend, átnevezés, elrejtés" },
-      { "src": "/docs/launcher/assets/img/en/04-search.webp", "alt": "A gyorskeresés ablak találatokkal a profilból és a Start menüből.", "caption": "Gyorskeresés: profil és Start menü" },
-      { "src": "/docs/launcher/assets/img/en/05-profiles.webp", "alt": "A profilváltó a felső sávban a profilműveletekkel.", "caption": "Profilok: váltás a felső sávban" },
-      { "src": "/docs/launcher/assets/img/en/06-icons.webp", "alt": "Az ikonválasztó: fájlikonok és könyvtárikonok egy rácsban.", "caption": "Ikonválasztó: fájlikonok és könyvtárikonok" },
-      { "src": "/docs/launcher/assets/img/en/07-winpe.webp", "alt": "A launcher WinPE-ben fut, a PE-profillal és asztali parancsikonokkal.", "caption": "Ugyanaz a lista WinPE-ben" }
+      {
+        "src": "/assets/img/shot-launcher.png",
+        "alt": "CPC MInst Launcher az asztalon, csoport-előnézettel",
+        "caption": "Csoportosított eszközlista csoport-előnézettel az asztalon"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/01-what-is-it.webp",
+        "alt": "A launcher ablak csoportosított eszközlistával és az infósávval.",
+        "caption": "Csoportosított eszközlista az infósávval"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/02-interface-editor.webp",
+        "alt": "Az elemszerkesztő: ikon, megjelenített név, célútvonal, argumentumok, csoport, indítási mappa, asztali név és az elemenkénti kapcsolók.",
+        "caption": "Elem szerkesztése: ikon, név, útvonal, argumentumok"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/03-groups.webp",
+        "alt": "A csoportkezelő átrendező gombokkal és a rejtett jelzővel.",
+        "caption": "Csoportkezelő: sorrend, átnevezés, elrejtés"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/04-search.webp",
+        "alt": "A gyorskeresés ablak találatokkal a profilból és a Start menüből.",
+        "caption": "Gyorskeresés: profil és Start menü"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/05-profiles.webp",
+        "alt": "A profilváltó a felső sávban a profilműveletekkel.",
+        "caption": "Profilok: váltás a felső sávban"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/06-icons.webp",
+        "alt": "Az ikonválasztó: fájlikonok és könyvtárikonok egy rácsban.",
+        "caption": "Ikonválasztó: fájlikonok és könyvtárikonok"
+      },
+      {
+        "src": "/docs/launcher/assets/img/en/07-winpe.webp",
+        "alt": "A launcher WinPE-ben fut, a PE-profillal és asztali parancsikonokkal.",
+        "caption": "Ugyanaz a lista WinPE-ben"
+      }
     ]
   },
   "faq": {
-    "h": "Gyakori kérdések a CPC Utils-ról",
+    "h": "Gyakori kérdések a CPC Utils programokról",
     "items": [
       {
         "q": "Van ingyenes változat?",
-        "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül működik, bármit is készít vele. A fizetős kiadások az Árak oldalon felsorolt extrákat adják hozzá: a builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást."
+        "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül használható. A fizetős változatok az Árak oldalon felsorolt kiegészítéseket tartalmazzák: a 7z SFX Builder Pro eltávolítja az indítóképernyőt és feloldja a telepítő módot; az MInst Launcher PRO pedig automatikus frissítéseket, Continuous frissítési csatornát és támogatást ad."
       },
       {
-        "q": "Szükségem van fiókra vagy e-mail-címre?",
+        "q": "Szükséges fiók vagy e-mail-cím a használathoz?",
         "a": "Az ingyenes kiadások letöltéséhez vagy futtatásához nincs szükség fiókra vagy e-mail-címre. Nincs fiók, nincs hírlevél és nincs telemetria. E-mail-címre csak fizetős licenc vásárlásakor van szükség, hogy a kulcs és a nyugta kézbesíthető legyen."
       },
       {
@@ -80,8 +144,8 @@
     ]
   },
   "cta": {
-    "h2": "Kezdje egyetlen eszközzel, tartsa meg az egész készletet",
-    "p": "Mindkét program ugyanazt a szabályt követi, és minden, amit legközelebb hozzáadunk, szintén: egy hordozható exe, semmi telepítenivaló, a beállítások mellette.",
+    "h2": "Kezdje egyetlen programmal, bővítse a teljes készlettel",
+    "p": "Mindkét szoftver ugyanazt az elvet követi, és minden újabb eszközünk is így készül: egyetlen hordozható EXE, telepítés nélkül, a beállításokkal közvetlenül mellette.",
     "primary": "Ingyenes letöltés",
     "secondary": "Árak megtekintése"
   }

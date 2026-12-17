@@ -4,26 +4,26 @@
     "description": "A CPC Utils kis, hordozható Windows-eszközöket készít: egy vizuális 7-Zip önkicsomagoló buildert és egy launchert Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
   },
   "hero": {
-    "tag": "Két eszköz",
+    "tag": "Két program",
     "pillTop": "CPC 7z SFX Builder {version} – ingyenes letöltés",
     "h1Lines": [
       "Telepítés nélküli",
-      "Windows-eszközök,",
+      "Windows-programok,",
       "komplikációk nélkül"
     ],
-    "sub": "Két program azoknak, akik gépeket javítanak: egy vizuális építőeszköz, amely egy mappából önkicsomagoló EXE-t készít, és egy indító, amely ugyanazt az eszközlistát viszi át Windowsról WinPE-re. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
+    "sub": "Két segédprogram azoknak, akik gépeket javítanak: egy vizuális (GUI) csomagkészítő, amely egy mappából önkicsomagoló EXE-t állít elő, és egy indító, amely ugyanazt a programlistát viszi át Windowsról WinPE-re. Mindkettő egyetlen hordozható futtatható fájl – nincs telepítő, nincs .NET és nincs külön futtatókörnyezet.",
     "ctaPrimary": "Ingyenes letöltés",
-    "ctaSecondary": "Tekintse meg mindkét eszközt",
+    "ctaSecondary": "Mindkét program megtekintése",
     "trust": [
       "64 bites Windows",
-      "nincs futtatókörnyezet",
+      "Futtatókörnyezet nélkül",
       "Windows és WinPE",
-      "nincs fiók, nincs e-mail",
-      "hazai fejlesztés"
+      "Regisztráció és e-mail nélkül",
+      "Magyar fejlesztés"
     ],
     "shotCard": {
-      "k": "Két program, egy szabály",
-      "p": "Nincs mit telepíteni, nincs mit regisztrálni: egyetlen exe és a mellette lévő beállítások mappája, pendrive-on vagy WinPE-lemezképben."
+      "k": "Két program, egy elv",
+      "p": "Nincs telepítés, nincs regisztráció: egyetlen EXE és a mellette lévő beállítási mappa – pendrive-on vagy WinPE-lemezképben."
     },
     "shots": [
       {
@@ -37,8 +37,8 @@
     ]
   },
   "umbrella": {
-    "h2": "Ma két eszköz, egyetlen közös szabály",
-    "p": "Minden program egyetlen feladatot végez, és egyetlen hordozható exe-ként érkezik: nincs mit telepíteni, a beállítások mellette vannak, nincs fiók. Már készülnek a további eszközök."
+    "h2": "Ma két program, közös alapelveken",
+    "p": "Minden szoftver egyetlen feladatot old meg, és egyetlen hordozható EXE-ként érkezik: nem igényel telepítést, a beállításait maga mellett tárolja, és fiók sem kell hozzá. A kínálat folyamatosan bővül."
   },
   "productCard": {
     "learnMore": "További információ",
@@ -841,39 +841,39 @@
   },
   "home": {
     "shared": {
-      "h": "Ami minden CPC Utils eszközben közös",
-      "sub": "A szabályok, amelyeket nem szegünk meg, bármelyik programot is választja.",
+      "h": "Ami minden CPC Utils programban közös",
+      "sub": "Alapelvek, amelyekből egyik szoftvernél sem engedünk.",
       "items": [
         {
-          "h": "Egy exe, semmi telepítenivaló",
-          "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítés, nincs .NET, nincs futtatókörnyezet, amit a géphez kellene adni."
+          "h": "Egy EXE, telepítés nélkül",
+          "p": "Másolja pendrive-ra, hálózati megosztásra vagy WinPE-lemezképbe. Nincs telepítő, nincs .NET és nincs külön futtatókörnyezet, amit a célgépre kellene tenni."
         },
         {
-          "h": "A beállítások együtt utaznak vele",
-          "p": "A profilok és beállítások egyszerű fájlok a program mappájában, így a teljes eszköz érintetlenül mozgatható, és semmit nem hagy maga után."
+          "h": "A beállítások a programmal maradnak",
+          "p": "A profilok és a konfiguráció egyszerű fájlok a program mappájában. A teljes készlet egyben mozgatható, és semmilyen nyomot nem hagy a gépen."
         },
         {
           "h": "Windows és WinPE",
-          "p": "Olyan gépekhez készült, amelyek már elromlottak, nem csak az egészséges asztali gépekhez. Ugyanaz a mappa fut egy szervizasztalon vagy egy WinPE-lemezképben."
+          "p": "Hibás, mentésre szoruló gépekre is készült, nem csak hibátlanul futó asztali rendszerekre. Ugyanaz a mappa fut a szervizasztalon és WinPE-lemezképben is."
         },
         {
           "h": "Ellenőrizhető eredmény",
-          "p": "Aláírások, hash-értékek és ellenőrzés, hogy egy módosított fájl látványosan hibát jelezzen, ne pedig csendben jusson el az ügyfélhez."
+          "p": "Digitális aláírások, hash-értékek és beépített ellenőrzés gondoskodik róla, hogy egy sérült vagy módosított fájl azonnal hibát jelezzen, ne kerüljön észrevétlenül az ügyfélhez."
         }
       ]
     },
     "whatIs": {
       "h": "Mi az a CPC Utils?",
-      "sub": "Egy márka, egy szabály: minden program egyetlen feladatot végez el egy pendrive-on."
+      "sub": "Egy márka, egy elv: minden program egyetlen feladatot old meg, közvetlenül pendrive-ról."
     },
     "gallery": {
       "h": "Képernyőképek",
-      "sub": "Két galéria, programonként egy. Kattintson az egyik képre, hogy minden képet teljes méretben böngésszen.",
-      "click": "Kattintson a galéria megnyitásához",
+      "sub": "Két galéria, programonként egy. Kattintson bármelyik képre a teljes méretű nézethez.",
+      "click": "Galéria megnyitása",
       "builderCover": "/assets/img/hero-progress.png",
       "launcherCover": "/assets/img/launcher-main.png",
-      "builderDesc": "A forrástól a kész csomagig: a Forrás fül, a telepítő mód, az élő készítési napló és az ellenőrzés, amely igazolja, hogy a csomag sértetlen.",
-      "launcherDesc": "Csoportosított eszközök, gyorskeresés, profilok és az elemszerkesztő – a launcher mindennapi képernyői, Windowstól WinPE-ig.",
+      "builderDesc": "A forrástól a kész csomagig: Forrás fül, telepítő mód, élő készítési napló és a csomag sértetlenségét igazoló ellenőrzés.",
+      "launcherDesc": "Csoportosított programlista, gyorskeresés, profilok és elemszerkesztő – a program mindennapi nézetei Windowstól WinPE-ig.",
       "builder": [
         {
           "src": "/assets/img/shot-builder-59.png",
@@ -960,14 +960,14 @@
       ]
     },
     "faq": {
-      "h": "Gyakori kérdések a CPC Utils-ról",
+      "h": "Gyakori kérdések a CPC Utils programokról",
       "items": [
         {
           "q": "Van ingyenes változat?",
-          "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül működik, bármit is készít vele. A fizetős kiadások az Árak oldalon felsorolt extrákat adják hozzá: a builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást."
+          "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül használható. A fizetős változatok az Árak oldalon felsorolt kiegészítéseket tartalmazzák: a 7z SFX Builder Pro eltávolítja az indítóképernyőt és feloldja a telepítő módot; az MInst Launcher PRO pedig automatikus frissítéseket, Continuous frissítési csatornát és támogatást ad."
         },
         {
-          "q": "Szükségem van fiókra vagy e-mail-címre?",
+          "q": "Szükséges fiók vagy e-mail-cím a használathoz?",
           "a": "Az ingyenes kiadások letöltéséhez vagy futtatásához nincs szükség fiókra vagy e-mail-címre. Nincs fiók, nincs hírlevél és nincs telemetria. E-mail-címre csak fizetős licenc vásárlásakor van szükség, hogy a kulcs és a nyugta kézbesíthető legyen."
         },
         {
@@ -985,8 +985,8 @@
       ]
     },
     "cta": {
-      "h2": "Kezdje egyetlen eszközzel, tartsa meg az egész készletet",
-      "p": "Mindkét program ugyanazt a szabályt követi, és minden, amit legközelebb hozzáadunk, szintén: egy hordozható exe, semmi telepítenivaló, a beállítások mellette.",
+      "h2": "Kezdje egyetlen programmal, bővítse a teljes készlettel",
+      "p": "Mindkét szoftver ugyanazt az elvet követi, és minden újabb eszközünk is így készül: egyetlen hordozható EXE, telepítés nélkül, a beállításokkal közvetlenül mellette.",
       "primary": "Ingyenes letöltés",
       "secondary": "Árak megtekintése"
     }
