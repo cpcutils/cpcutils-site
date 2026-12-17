@@ -25,6 +25,8 @@ const versionOf = (id) => { const r = latestRelease(id); return r ? r.version : 
 const fmtSize = b => (b === undefined || b === null) ? '\u2014' : (b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.round(b / 1024) + ' KB');
 
 const BUILDV = Date.now().toString(36);
+// Google Search Console / Bing Webmaster verification meta kódok (data/site-verification.json: { google, bing })
+const VERIFY = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'site-verification.json'), 'utf8')); } catch { return {}; } })();
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const SITE = 'https://cpcutils.com';
 const ORG_ID = SITE + '/#organization';
@@ -150,6 +152,8 @@ function page({ title, description, content, active = '', scripts = '', ld = '',
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+${VERIFY.google ? `<meta name="google-site-verification" content="${esc(VERIFY.google)}">` : ''}
+${VERIFY.bing ? `<meta name="msvalidate.01" content="${esc(VERIFY.bing)}">` : ''}
 <link rel="canonical" href="${canonical}">
 <meta name="theme-color" content="#191919">
 <meta property="og:type" content="website">
