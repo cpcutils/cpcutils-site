@@ -638,7 +638,7 @@ write('about.html', page({
         <li><strong>Central PC Service Bt.</strong> (Central PC Service Szolgáltató Betéti Társaság)</li>
         <li>Registered seat: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary</li>
         <li>Shop and service site: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
-        <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02</li>
+        <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934</li>
         <li>Shop website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
         <li>Product support: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>
       </ul>

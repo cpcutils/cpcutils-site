@@ -110,7 +110,6 @@
     "The link you followed points at a page that is not here. The front page, the download and the docs are a good place to restart.": "A követett hivatkozás egy olyan oldalra mutat, ami nincs itt. A főoldal, a letöltés és a dokumentáció jó hely az újrakezdéshez.",
     "Back to the start": "Vissza a kezdőlapra",
     "This page does not exist.": "Ez az oldal nem létezik.",
-    "Company registration no. 02-06-074448 · Tax no. 25504934-1-02": "Cégjegyzékszám: 02-06-074448 · Adószám: 25504934-1-02",
     "Date": "Dátum",
     "Contact — CPC Utils": "Kapcsolat – CPC Utils",
     "Download — CPC Utils": "Letöltés – CPC Utils",
@@ -127,6 +126,7 @@
     "Publisher: the certificate holder — the company behind CPC Utils (see About).": "Kiadó: a tanúsítvány birtokosa – a CPC Utils mögötti cég (lásd: Rólunk).",
     "Certificate issued by: Microsoft (Microsoft Trusted Signing)": "A tanúsítvány kiállítója: Microsoft (Microsoft Trusted Signing)",
     "right-click the .exe → Properties → Digital Signatures — the signature should be valid.": "jobb klikk az .exe-re → Tulajdonságok → Digitális aláírások – az aláírásnak érvényesnek kell lennie.",
-    "Windows SmartScreen may still warn on a brand-new release: that is download reputation, not a missing signature. If it does, choose \"More info\" and continue.": "A Windows SmartScreen még figyelmeztethet egy vadonatúj kiadásnál: ez a letöltés hírneve, nem hiányzó aláírás. Ha így tesz, válassza a „További információ” lehetőséget, majd folytassa."
+    "Windows SmartScreen may still warn on a brand-new release: that is download reputation, not a missing signature. If it does, choose \"More info\" and continue.": "A Windows SmartScreen még figyelmeztethet egy vadonatúj kiadásnál: ez a letöltés hírneve, nem hiányzó aláírás. Ha így tesz, válassza a „További információ” lehetőséget, majd folytassa.",
+    "Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934": "Cégjegyzékszám: 02-06-074448 · Adószám: 25504934-1-02 · EU-s adószám: HU25504934"
   }
 }
