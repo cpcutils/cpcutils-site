@@ -34,7 +34,8 @@
   ],
   "closing": {
     "h": "Minden egyetlen ablakban",
-    "p": "A forrásfájlok, az indítási beállítások, a telepítő mód és az Ellenőrzés oldal ugyanabban a projektben kapnak helyet. Nincs exportálás, nincs második eszköz.",
+    "p": "A forrásfájlok, az indítási beállítások, a telepítő mód és az Ellenőrzés oldal ugyanabban a projektben kapnak helyet. Nincs exportálás, nincs szükség külön segédprogramra.",
+    "hint": "Magyar fejlesztés (Pécs) – terméktámogatás magyar és angol nyelven.",
     "link": {
       "label": "Ingyenes letöltés",
       "href": "/download"
@@ -74,8 +75,8 @@
     ]
   },
   "spotlight": {
-    "h": "Csomagoljon újra egy meglévő önkicsomagoló exe-t",
-    "p": "Húzzon be egy kész exe-t, és a kicsomagoló futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd építsen újra. Nem kell a nulláról kezdenie.",
+    "h": "Csomagoljon újra egy meglévő önkicsomagoló EXE-t",
+    "p": "Húzzon be egy kész EXE-t, és a program futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd csomagolja újra – nem kell a nulláról kezdenie.",
     "img": "spot-unpack.png",
     "alt": "Meglévő csomag kicsomagolása 55%-nál, élő naplóval és megszakítás gombbal",
     "link": {
@@ -85,7 +86,7 @@
   },
   "spotlight2": {
     "h": "Egy csomag, amely igazolni tudja magát",
-    "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor ír „Megfelelt” értéket, ha minden sor zöld. Ne az ügyfél gépén derüljön ki.",
+    "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor jelez „Megfelelt” állapotot, ha minden sor zöld. Így nem az ügyfél gépén derül ki, ha valami hibás.",
     "img": "spot-installer.png",
     "alt": "Telepítő mód beállítva, miközben a készítés 54%-nál jár",
     "reverse": true,
@@ -96,7 +97,7 @@
   },
   "gallery": {
     "h": "Bizonyíték, nem ígéret",
-    "sub": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat, a stubot és az integritást. Csak akkor ír „Megfelelt” értéket, ha minden sor zöld.",
+    "sub": "Pillantson bele a felületbe: kiadás előtti ellenőrzés, nagy fájllisták kezelése és sorrendben futó előkészítő lépések.",
     "items": [
       {
         "img": "gal-verify.png",
@@ -106,18 +107,18 @@
       {
         "img": "builder-filelist.png",
         "alt": "Forrásfájl-lista a fájlok aktuális számával és a teljes mérettel",
-        "caption": "Több ezer fájl – beolvasás közben számlálva"
+        "caption": "Több ezer fájl – folyamatos számlálás beolvasás közben"
       },
       {
         "img": "builder-preinstall.png",
-        "alt": "Futtatás oldal a kitöltött előtelepítési bejegyzésekkel, balról jobbra",
-        "caption": "Az előtelepítési bejegyzések a megadott sorrendben futnak le"
+        "alt": "Futtatás oldal a kitöltött előkészítő lépésekkel, balról jobbra",
+        "caption": "Az előkészítő lépések a megadott sorrendben futnak le"
       }
     ]
   },
   "langs": {
     "h": "A felület nyelvei",
-    "sub": "Tizenkét nyelv, mindegyik egyetlen szövegfájl: az új nyelv frissítéssel érkezik, nem új kiadással.",
+    "sub": "Tizenkét felületi nyelv. A nyelvi fájlok egyszerű szöveges állományok, így az újabb fordítások gyorsan bekerülnek a frissítésekbe.",
     "items": [
       "Deutsch",
       "English",
