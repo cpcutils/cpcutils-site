@@ -600,36 +600,36 @@
         ],
         "cards": [
           {
-            "h": "Egy lista, három forrás",
-            "p": "Profilelemek, virtuális mappák és a Windows által ismert programok (Start menü, Store-alkalmazások, App Paths). Az index indításkor a háttérben épül fel: a másodperc töredéke alatt, rendszergazdai jog és lemezírás nélkül."
+            "h": "Háttérben épülő, többforrású index",
+            "p": "A saját lista mellett az aktuális és az összes felhasználó Start menüjét, a Store-alkalmazásokat és az App Paths bejegyzéseket is beolvassa. Az index indításkor a memóriában áll össze a másodperc töredéke alatt – rendszergazdai jog és lemezírás nélkül."
           },
           {
-            "h": "Kétnyelvű és monogramos keresés",
-            "p": "A programok a Windows nyelvén jelennek meg, de angolul és kezdőbetűkkel is megtalálhatók: a calc és a szamologep a Számológépet, a tc a Total Commandert, a hds a Hard Disk Sentinelt hozza fel."
+            "h": "Rugalmas név- és rövidítésfelismerés",
+            "p": "Kezeli a CamelCase összetételeket, az ékezetmentes gépelést és a szóköz nélküli kezdőbetűket is. Magyar Windows alatt is gond nélkül megtalálja a programokat angol névvel vagy rövidítéssel (például calc a Számológéphez)."
           },
           {
             "h": "Intelligens rangsorolás",
-            "p": "Pontos egyezés, szóeleji találat, néven belüli egyezés, majd alternatív név – a névtalálat mindig megelőzi az elérési utat, azonos egyezésnél pedig a saját profilelem kerül a Start menü elé."
+            "p": "A találatok sorrendjét egyértelmű szabályok adják: pontos egyezés, szóeleji találat, néven belüli egyezés, majd alternatív név. A névtalálat mindig megelőzi az elérési utat, holtversenynél pedig a saját profilelem kerül a Start menü elé."
           },
           {
-            "h": "Beépített számológép",
-            "p": "Írjon be bármilyen számítást, és az eredmény az első sorban jelenik meg: + - * / ^, zárójelek, %, sqrt(), round(), abs(). Az Enter vágólapra másolja az eredményt."
+            "h": "Integrált számológép",
+            "p": "A négy alapművelet mellett kezeli a hatványozást (^), a zárójelezést, a százalékszámítást (%), valamint a sqrt(), round() és abs() függvényeket is. A vágólapra tiszta, formázatlan számérték kerül."
           },
           {
-            "h": "Parancsmód (>)",
-            "p": "Kezdje a sort > jellel, és a mező programok helyett parancsokat listáz – 251 beépített sablon a felület nyelvén, plusz a saját commands.txt a Launcher mellett. Enter: cmd /k, Shift+Enter: rendszergazdaként, Ctrl+Enter: PowerShell."
+            "h": "Rugalmas parancsfuttatás (>)",
+            "p": "A > jellel a mező teljes értékű parancsindítóvá válik, a beépített és a saját parancsok pedig egyetlen billentyűkombinációval futtathatók: Enterrel nyitva maradó konzolban (cmd /k), Shift+Enterrel rendszergazdaként, Ctrl+Enterrel PowerShellben."
           },
           {
-            "h": "Hálózati címek",
-            "p": "A gép hálózati adapterei az IP- és MAC-címükkel együtt megjelennek, a virtuális adapterek külön jelölve. Enter: IP másolása, Shift+Enter: MAC-cím másolása, Ctrl+Enter: mindkettő."
+            "h": "Hálózati adapterek egy helyen",
+            "p": "A gép összes fizikai és virtuális hálózati adaptere megjelenik az IP- és MAC-címével együtt, a virtuális eszközök külön jelölésével. Enterrel az IP, Shift+Enterrel a MAC-cím, Ctrl+Enterrel mindkettő a vágólapra kerül."
           },
           {
             "h": "Tanul a használatból",
-            "p": "A Launcher megjegyzi, mit indít el és milyen kereséssel (usage.dat az EXE mellett). A gyakran használt találatok automatikusan előrébb kerülnek, az egyező rész pedig kiemelve látszik."
+            "p": "A Launcher helyben megjegyzi, melyik keresőszóval mit indít el (usage.dat az EXE mellett, mindenféle felhő nélkül). A gyakran használt találatok idővel automatikusan előrébb ugranak, az egyező karakterek pedig kiemelve látszanak."
           },
           {
-            "h": "Privát keresés és WinPE",
-            "p": "A webes keresési sorban a Shift+Enter privát böngészőablakban nyitja meg a találatot. WinPE-ben nincs Start menü: ott a Beacon a profilban és annak mappáiban keres, a webes sor pedig ugyanúgy elérhető."
+            "h": "Privát böngészés és WinPE-támogatás",
+            "p": "A webes keresési sor Shift+Enterrel közvetlenül privát böngészőablakban nyílik meg. WinPE környezetben – Start menü híján – a kereső tisztán a profil elemeire és mappáira támaszkodik, a webes sor megtartásával."
           }
         ],
         "img": "launcher-search-startmenu.webp",
