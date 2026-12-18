@@ -402,7 +402,7 @@
     "sfx-builder": {
       "title": "CPC 7z SFX Builder - self-extracting 7-Zip package builder",
       "h1": "CPC 7z SFX Builder",
-      "lead": "GUI builder for self-extracting 7-Zip packages: folder or archive in, one portable exe out, with installer mode and verification.",
+      "lead": "Self-extracting 7-Zip packages without the command line or scripts. Folder or archive in, one portable exe out, ready to run on any Windows machine – with optional installer mode and built-in verification.",
       "secondary": {
         "label": "Docs",
         "href": "/docs"
