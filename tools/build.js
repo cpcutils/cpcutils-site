@@ -36,8 +36,8 @@ const WEBSITE_ID = SITE + '/#website';
 const orgNode = {
   '@type': 'Organization',
   '@id': ORG_ID,
-  name: 'Central PC Service Bt.',
-  alternateName: ['Central PC', 'CPC Utils'],
+  name: 'CPC Utils',
+  alternateName: ['Central PC', 'Central PC Service Bt.'],
   legalName: 'Central PC Service Szolgáltató Betéti Társaság',
   url: SITE + '/',
   logo: SITE + '/assets/apple-touch-icon.png',
