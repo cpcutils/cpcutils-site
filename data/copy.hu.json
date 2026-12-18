@@ -451,7 +451,9 @@
         ]
       }
     ],
-    "copyright": "© 2026 Central PC Service Bt. Minden jog fenntartva."
+    "tagline": "Hordozható Windows- és WinPE-segédprogramok telepítés nélkül. Magyar fejlesztés.",
+    "brandLine": "A CPC Utils a <a href=\"https://www.centralpc.hu/\" target=\"_blank\" rel=\"noopener\">Central PC</a> szoftvermárkája.",
+    "copyright": "© 2026 CPC Utils. Minden jog fenntartva."
   },
   "productPages": {
     "sfx-builder": {

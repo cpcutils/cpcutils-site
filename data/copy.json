@@ -451,7 +451,9 @@
         ]
       }
     ],
-    "copyright": "© 2026 Central PC Service Bt. All rights reserved."
+    "tagline": "Portable Windows tools that just run. Built in Hungary.",
+    "brandLine": "CPC Utils is the software brand of <a href=\"https://www.centralpc.hu/english/\" target=\"_blank\" rel=\"noopener\">Central PC</a>.",
+    "copyright": "© 2026 CPC Utils. All rights reserved."
   },
   "productPages": {
     "sfx-builder": {

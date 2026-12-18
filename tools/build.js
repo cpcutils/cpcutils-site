@@ -135,7 +135,7 @@ function footer() {
   <div class="wrap footer-inner">
     <div class="foot-brand">
       <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">CPC Utils</span></a>
-      <p class="foot-note">Portable Windows tools that just run. Built in Pécs, Hungary.<br>${esc(copy.footer.copyright)}<br>Central PC Service Bt. · Registered office: 7632 Pécs, Anikó u. 12. · Workshop: 7632 Pécs, Nagy Imre út 32. · <a href="https://www.centralpc.hu/english/" target="_blank" rel="noopener">Central PC — laptop &amp; PC repair in Pécs</a></p>
+      <p class="foot-note">${esc(copy.footer.tagline)}<br>${copy.footer.brandLine}</p>
     </div>
     ${cols}
   </div>
