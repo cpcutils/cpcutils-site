@@ -388,7 +388,7 @@
             "legal/privacy"
           ],
           [
-            "Harmadik felek licencjei",
+            "Harmadik felek licencei",
             "legal/third-party"
           ]
         ]
@@ -936,23 +936,23 @@
         },
         {
           "q": "Szükséges fiók vagy e-mail-cím a használathoz?",
-          "a": "Az ingyenes kiadások letöltéséhez vagy futtatásához nincs szükség fiókra vagy e-mail-címre. Nincs fiók, nincs hírlevél és nincs telemetria. E-mail-címre csak fizetős licenc vásárlásakor van szükség, hogy a kulcs és a nyugta kézbesíthető legyen."
+          "a": "Az ingyenes kiadások letöltéséhez és használatához nincs szükség regisztrációra vagy e-mail-címre – nincs fiók, nincs hírlevél és nincs telemetria. E-mail-cím csak fizetős licenc vásárlásakor kell, hogy el tudjuk küldeni a licenckulcsot és a számlát."
         },
         {
           "q": "Fut 32 bites Windowson?",
-          "a": "Nem. Mindkét program 64 bites változat, ami lefedi a Windows 10-et és 11-et, valamint a szervizmédiákon használt 64 bites WinPE-lemezképeket."
+          "a": "Nem. Mindkét program kizárólag 64 bites változatban készül, így támogatja a Windows 10-et és 11-et, valamint a szervizmédiákon használt 64 bites WinPE-lemezképeket."
         },
         {
           "q": "Mely nyelvek támogatottak?",
-          "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen fájl, így az újak frissítéssel érkeznek."
+          "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. A nyelvi fájlok be vannak építve az EXE-be, így az újabb nyelvek egyszerűen programfrissítéssel érkeznek."
         },
         {
           "q": "Hol található a dokumentáció?",
-          "a": "Mindkét program teljes felhasználói útmutatója ezen az oldalon található a Dokumentáció (/docs) alatt. Ugyanez a súgó (angolul és magyarul) a program csomagjában is megtalálható: a builder súgómappájában és a launcher súgómappájában."
+          "a": "Mindkét program teljes felhasználói útmutatója elérhető itt a weboldalon, a Dokumentáció (/docs) menüpontban. Ugyanez a súgó (angolul és magyarul) a letöltött csomag súgómappájában is megtalálható."
         },
         {
           "q": "Mi számít hordozható programnak?",
-          "aHtml": "<p>Olyan program, amely telepítés nélkül fut: egyetlen EXE, a beállításait a saját mappájában tárolja. A rendszerleíró adatbázisba semmi sem kerül, a mappa törlésével nyom nélkül eltűnik. <a href=\"/faq#portable\">Bővebben a hordozható programokról</a></p>"
+          "aHtml": "<p>Olyan program, amely telepítés nélkül fut: egyetlen EXE, és a beállításait a saját mappájában tárolja. A Windows Registrybe semmi nem kerül, a mappa törlésével pedig a program teljesen eltávolítható. <a href=\"/faq#portable\">Bővebben a hordozható programokról</a></p>"
         },
         {
           "q": "Mi az a 7-Zip SFX?",
@@ -963,7 +963,7 @@
     },
     "cta": {
       "h2": "Kezdje egyetlen programmal, bővítse a teljes készlettel",
-      "p": "Mindkét szoftver ugyanazt az elvet követi, és minden újabb eszközünk is így készül: egyetlen hordozható EXE, telepítés nélkül, a beállításokkal közvetlenül mellette.",
+      "p": "Mindkét szoftver ugyanazt az elvet követi, és minden újabb eszközünk is így készül: egyetlen hordozható EXE, telepítés nélkül, a saját mappájában tárolt beállításokkal.",
       "primary": "Ingyenes letöltés",
       "secondary": "Árak megtekintése"
     }
