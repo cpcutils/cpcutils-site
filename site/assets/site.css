@@ -349,3 +349,14 @@ a:hover{color:var(--accent-text)}
 
 .with-ico{display:flex;align-items:center;gap:.45em}
 .name-ico{height:1.3em;width:1.3em;border-radius:.28em;flex:0 0 auto;box-shadow:0 0 0 1px var(--border)}
+
+/* 2026-12-19: builder aloldal sötét képeinek lila kerete/ragyogása (a háttérkép lilájából: #7D67CB) */
+.split .zoomwrap:has(img[src*="/assets/img/spot-"]),
+.gal-grid .zoomwrap:has(img[src*="/assets/img/gal-"]),
+.gal-grid .zoomwrap:has(img[src*="/assets/img/builder-"]) {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(125,103,203,.55);
+  box-shadow: 0 0 0 1px rgba(125,103,203,.22), 0 0 28px rgba(125,103,203,.42), 0 24px 60px rgba(0,0,0,.45);
+}
+.split .zoomwrap:has(img[src*="/assets/img/spot-"]) img { border-color: transparent; box-shadow: none; }
