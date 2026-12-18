@@ -586,16 +586,16 @@
       },
       "quicksearch": {
         "h": "Ctrl+Q — the Beacon",
-        "sub": "One box for tools, the Start menu, math, settings and the command line — the feature we reach for most.",
-        "p": "Press Ctrl+Q anywhere and the Beacon opens over the bench, whatever the launcher is doing. It looks in your tool list, your virtual folders and the Windows Start menu at once. Type a few letters, read the result, press Enter.",
+        "sub": "One search box for your own program list, the Start menu, Windows settings, calculations and commands – the feature you will use most.",
+        "p": "Press Ctrl+Q anywhere and the Beacon opens instantly over the desktop – even when the Launcher is running in the background. It searches your tool list, virtual folders and the Windows Start menu at once. Type a few letters, pick the result and press Enter.",
         "items": [
-          "Your tools, virtual folders and Start menu apps in one ranked list — up to six results, plus the web row.",
-          "The Windows language decides by name, and the English file name stays as an alias: szamitogep and computer both find Számítógép-kezelés.",
+          "Your tools, virtual folders and Start menu apps in one ranked list – up to six results, plus the web search row.",
+          "The Windows language decides the displayed name, but the English name stays searchable: szamitogep and computer both find Számítógép-kezelés.",
           "Monogram search: tc finds Total Commander, hds finds Hard Disk Sentinel.",
-          "Type a sum and the answer is the first row — Enter copies the number.",
+          "Built-in calculator: type any calculation (e.g. 150+80*3/2), the result appears in the first row – Enter copies it to the clipboard.",
           "Type > for command mode: 251 built-in templates in your language, plus your own commands.txt.",
-          "Paths, Settings pages and built-in tools: X:\\ or \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
-          "Enter runs, Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
+          "Paths, Windows Settings and built-in tools: X:\\ or \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
+          "Enter launches, Shift+Enter runs as administrator, Ctrl+Enter opens the containing folder, and Ctrl+Shift+C copies the path to the clipboard."
         ],
         "cards": [
           { "h": "One list, three sources", "p": "Profile items, virtual folders, and the programs Windows knows about — Start menu shortcuts of the current and all users, Store apps and App Paths entries. The index is built in the background at startup: a fraction of a second, no admin rights, nothing written to disk." },
