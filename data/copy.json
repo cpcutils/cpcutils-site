@@ -549,28 +549,28 @@
       },
       "sections": [
         {
-          "h": "Groups, not folders",
-          "p": "Backup, Diagnostics, Disk: groups you create, rename, reorder, sort or hide. Nothing depends on where a file happens to sit on disk."
+          "h": "Groups and virtual folders",
+          "p": "Organise your tools into your own groups (for example Backup, Diagnostics, Disk Management), and create virtual folders inside them. Everything can be renamed, reordered or hidden as you like – completely independent of where the files sit on disk."
         },
         {
-          "h": "Type to find",
-          "p": "Start typing and the list narrows without pressing Enter; Backspace widens it again. Groups collapse to the matches, so a 200-item external drive takes two keystrokes."
+          "h": "Instant list filtering (Ctrl+F)",
+          "p": "In the classic view, Ctrl+F (or simply typing) narrows the list without pressing Enter, and Backspace resets it. Groups automatically collapse to the matches, so two keystrokes are enough even among 200 programs."
         },
         {
           "h": "Profiles",
-          "p": "The switch at the top swaps the whole list: load, duplicate, rename, delete, import or export. An existing MInstAll collection opens as it is, without rebuilding."
+          "p": "Use the profile switcher at the top to swap the whole list with one click: you can have a separate profile for your Windows and one for WinPE. Load, copy, rename, import, export – and existing MInstAll collections open without rebuilding."
         },
         {
-          "h": "Same list in PE",
-          "p": "Flag items for WinPE or 64-bit only, and let autorun items start in order, skipping anything whose OS does not match. Settings that make no sense in PE are disabled instead of failing silently."
+          "h": "The same list in WinPE",
+          "p": "Items can be flagged for WinPE only or for 64-bit only, and autorun launches them in order, skipping those that do not belong. Settings that make no sense in WinPE are inactive from the start, so they do not cause hidden faults."
         },
         {
           "h": "Safe editing",
-          "p": "Every save writes a timestamped backup first. If the backup cannot be written, nothing is saved and you are told why. The last ten backups are kept."
+          "p": "Every change is preceded by an automatic, timestamped backup – the last ten versions are always kept. If a write fails, the program does not overwrite the profile; it tells you exactly what went wrong."
         },
         {
-          "h": "Icons and shortcuts",
-          "p": "Icons come from the program itself, from the icon library, or from a file you pick. Desktop and Start-menu shortcuts are generated for you, and removed when the item goes."
+          "h": "Custom icons and shortcuts",
+          "p": "Every single program and virtual folder can be given its own icon – from the program itself, from the built-in icon library, or from any file of your own. Desktop and Start-menu shortcuts are created automatically and disappear when the item is deleted."
         }
       ],
       "spotlight": {
