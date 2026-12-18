@@ -1,7 +1,7 @@
 {
   "title": "CPC 7z SFX Builder – önkicsomagoló 7-Zip csomagkészítő",
   "h1": "CPC 7z SFX Builder",
-  "lead": "Önkicsomagoló 7-Zip csomagok, parancssor és szkriptek nélkül: mappából vagy archívumból egyetlen hordozható exe, telepítő móddal és ellenőrzéssel.",
+  "lead": "Önkicsomagoló 7-Zip csomagok, parancssor és szkriptek nélkül. Mappából vagy archívumból egyetlen hordozható EXE, amely bármely Windows gépen azonnal elindul – választható telepítő móddal és beépített ellenőrzéssel.",
   "secondary": {
     "label": "Dokumentáció",
     "href": "/docs"
