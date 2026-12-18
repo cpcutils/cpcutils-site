@@ -90,7 +90,7 @@
       },
       {
         "q": "Will Windows warn the user?",
-        "a": "Two separate things. The builder itself is signed with a Microsoft-trusted certificate, so Windows shows Central PC Service as the publisher when you run the tool. A package you build is yours: we do not sign it. You can sign it yourself: the Build page takes a code-signing certificate from the Windows certificate store and adds a timestamp, and then Windows shows your name instead of Unknown publisher. Without a signature Windows shows the usual warning, and the package's own integrity check still catches any later modification."
+        "a": "Two separate things. The builder itself is signed with a Microsoft-trusted certificate, so Windows shows a verified publisher when you run the tool. A package you build is yours: we do not sign it. You can sign it yourself: the Build page takes a code-signing certificate from the Windows certificate store and adds a timestamp, and then Windows shows your name instead of Unknown publisher. Without a signature Windows shows the usual warning, and the package's own integrity check still catches any later modification."
       },
       {
         "q": "What does the Pro edition add?",

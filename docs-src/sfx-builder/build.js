@@ -207,7 +207,7 @@ function pageHtml({ lang, ch, title, body, chapters, prev, next }) {
     <h1>${esc(ch[lang] || ch.en)}</h1>
     ${body}
     <div class="pager">${pager}</div>
-    <footer>Help &middot; ${new Date().toISOString().slice(0, 10)} &middot; Central PC Service Bt.</footer>
+    <footer>Help &middot; ${new Date().toISOString().slice(0, 10)} &middot; CPC Utils</footer>
   </main>
 </div>
 </body>

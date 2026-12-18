@@ -33,7 +33,7 @@
     },
     {
       "q": "Figyelmeztetni fogja a Windows a felhasználót?",
-      "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows a Central PC Service-t jeleníti meg kiadóként, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
+      "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows ellenőrzött kiadót jelenít meg, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
     },
     {
       "q": "Mit ad hozzá a Pro kiadás?",
