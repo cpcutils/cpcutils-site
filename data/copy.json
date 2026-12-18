@@ -538,7 +538,7 @@
     "launcher": {
       "title": "CPC MInst Launcher — one tool list for Windows and WinPE",
       "h1": "CPC MInst Launcher",
-      "lead": "Fast, clear program launcher for Windows and WinPE: a grouped launcher list and instant Ctrl+Q quick search in one window. Just drag programs, folders or shortcuts onto the interface – what you arrange here is immediately available with mouse and keyboard. It runs from the same profile in both environments, with no installation and no external dependencies.",
+      "lead": "Fast, clear program launcher for Windows and WinPE: a grouped launcher list and a Ctrl+Q quick search you can bring up at any time in one window. Just drag programs, folders or shortcuts onto the interface – what you arrange here is immediately available with mouse and keyboard. It runs from the same profile in both environments, with no installation and no external dependencies.",
       "secondary": {
         "label": "Docs",
         "href": "/docs"
