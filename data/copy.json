@@ -60,7 +60,8 @@
     "items": [
       {
         "q": "Is it really free?",
-        "a": "Yes, and the packages are yours: anything you build with the free edition can be used without limits. Free adds a short branding splash to the package it builds. Pro ($29.90, perpetual) removes it, adds installer mode and silent packages, and includes 12 months of updates and support."
+        "product": "builder",
+        "a": "Yes. Packages built with the free edition may be used for any purpose without restriction. The only condition is that a short CPC Utils splash screen appears when the finished EXE is launched. The Pro edition ($29.90, one-time perpetual licence) removes it, unlocks installer mode and silent (windowless) operation, and includes 12 months of updates and support."
       },
       {
         "q": "What are portable programs?",
@@ -69,11 +70,13 @@
       },
       {
         "q": "What is 7-Zip SFX, and why was CPC 7z SFX Builder created?",
+        "product": "builder",
         "anchor": "sfx",
         "aHtml": "<p>An SFX (Self-Extracting Archive) is an executable file (EXE) that bundles both the compressed data and the code needed to extract it. The target PC does not need 7-Zip or any other archiving tool installed: the file runs on its own and handles the extraction or installation.</p><p>Out of the box, standard 7-Zip only creates very basic self-extracting archives. Anything more advanced (such as an installer wizard, shortcuts, administrator elevation, or silent unattended deployment) has no graphical interface in 7-Zip. Traditionally, you have to assemble these via the command line using hand-written config files and SFX modules from 7-Zip's separately downloaded extras package, making the process slow and error-prone.</p><p>CPC 7z SFX Builder fills this gap. It is not just a graphical front-end for 7-Zip: it ships its own SFX module (our patched build from the LZMA SDK 24.08) embedded directly inside every generated EXE, and the installer mode is handled by a small custom wizard bundled into the package. Together they enable capabilities the stock 7-Zip module does not support:</p><ul><li><strong>Full installer mode:</strong> wizard pages, Desktop and Start Menu shortcuts, and a proper Windows uninstall entry.</li><li><strong>Clean elevation and silent runs:</strong> proper administrator (UAC) handling and completely windowless, unattended deployment.</li><li><strong>Verifiable integrity:</strong> built-in integrity checks and digital code signing support to ensure the package arrives intact.</li><li><strong>Zero dependencies:</strong> the resulting EXE is native code, requiring no .NET or external runtime on the target machine.</li></ul>"
       },
       {
         "q": "What is the launcher's quick search (Beacon) used for?",
+        "product": "launcher",
         "aHtml": "<p>The Beacon quick search can be brought up at any time with Ctrl+Q, over any window. Among the results you will find your own collection – your profile, or a dragged-in folder with your favourite shortcuts – as well as the Windows Start menu. It can instantly reach applications, web search, Windows settings or system commands, and doubles as a calculator. It is especially useful for developers and advanced users: it supports command-line (PowerShell, batch) and system commands.</p><p>Details: <a href=\"/launcher#beacon\">the Beacon section on the launcher page</a>.</p>"
       },
       {
@@ -82,18 +85,22 @@
       },
       {
         "q": "Which sources can I use?",
+        "product": "builder",
         "a": "A folder or an existing archive. 7z, zip, rar, tar, cab and iso are all supported, and archive contents are added without recompressing what is already compressed."
       },
       {
         "q": "Can I check a package before I ship it?",
+        "product": "builder",
         "a": "Yes. The Check page reports config, content and integrity separately, and only says Passed when every line is green."
       },
       {
         "q": "Will Windows warn the user?",
+        "product": "builder",
         "a": "Two separate things. The builder itself is signed with a Microsoft-trusted certificate, so Windows shows a verified publisher when you run the tool. A package you build is yours: we do not sign it. You can sign it yourself: the Build page takes a code-signing certificate from the Windows certificate store and adds a timestamp, and then Windows shows your name instead of Unknown publisher. Without a signature Windows shows the usual warning, and the package's own integrity check still catches any later modification."
       },
       {
         "q": "What does the Pro edition add?",
+        "product": "builder",
         "a": "Installer mode, silent packages without a window, and no splash screen in the output. The free edition already builds complete packages, and you may use them without limits. The full matrix is on the Pricing page."
       },
       {
@@ -102,6 +109,7 @@
       },
       {
         "q": "Does it use 7-Zip's own SFX module?",
+        "product": "builder",
         "a": "No. The extractor inside every package is our own build from the LZMA SDK 24.08 with our patches: a branded splash during long extractions, error messages in plain language instead of raw Win32 codes, and our icon when you do not choose one. The SDK is public domain, so no third-party module decides when your packages get fixed."
       },
       {
@@ -762,6 +770,10 @@
           {
             "q": "How do I get it?",
             "a": "Download it from the download page - the free edition has every function. The PRO licence adds automatic updates, the Continuous channel and technical support."
+          },
+          {
+            "q": "What does the PRO licence add?",
+            "a": "The PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), and each tier grants the same PRO access: automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition."
           }
         ]
       },
@@ -912,6 +924,7 @@
         },
         {
           "q": "What is 7-Zip SFX?",
+        "product": "builder",
           "aHtml": "<p>A self-extracting archive: one EXE that carries both the compressed data and the extractor. Our builder adds a wizard and its own SFX module on top of 7-Zip's basics. <a href=\"/faq#sfx\">More about 7-Zip SFX</a></p>"
         }
       ]

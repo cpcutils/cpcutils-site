@@ -60,7 +60,8 @@
     "items": [
       {
         "q": "Valóban ingyenes?",
-        "a": "Igen, és a csomagok az Öné: bármi, amit az ingyenes kiadással készít, korlátozás nélkül felhasználható. A Free egy rövid márkajelző indítóképernyőt ad (splash) az általa készített csomaghoz. A Pro ($29.90, örökös licenc) eltávolítja azt, hozzáadja a telepítő módot és a csendes csomagokat, valamint 12 hónap frissítést és támogatást tartalmaz."
+        "product": "builder",
+        "a": "Igen. Az ingyenes kiadással készített csomagokat bármilyen célra, korlátozás nélkül felhasználhatja. Az egyetlen megkötés, hogy az elkészült EXE indításakor egy rövid CPC Utils indítóképernyő jelenik meg. A Pro kiadás (29,90 $, egyszeri díjas, örökös licenc) ezt eltávolítja, feloldja a telepítő módot és a csendes (ablak nélküli) futtatást, valamint 12 hónap frissítést és támogatást tartalmaz."
       },
       {
         "q": "Mik azok a hordozható (portable) programok?",
@@ -69,11 +70,13 @@
       },
       {
         "q": "Mi az a 7-Zip SFX, és miért volt szükség a CPC 7z SFX Builderre?",
+        "product": "builder",
         "aHtml": "<p>Az SFX (Self-Extracting Archive) egy olyan önkicsomagoló EXE fájl, amely egyszerre tartalmazza a tömörített adatokat és a kibontáshoz szükséges programkódot. A célgépen nincs szükség 7-Zipre vagy más tömörítőprogramra: a fájl önmagától elindul, és elvégzi a kicsomagolást vagy a telepítést.</p><p>A gyári 7-Zip alapból csak egy nagyon egyszerű önkicsomagoló fájlt tud készíteni. Ha ennél többre van szükség (például telepítő varázslóra, parancsikonokra, rendszergazdai futtatásra vagy csendes telepítésre), ahhoz a 7-Zip nem ad grafikus felületet. Ezeket hagyományosan parancssorból, kézzel írt konfigurációs fájlokkal és a 7-Zip külön letölthető kiegészítő csomagjából származó SFX modulokkal kell összerakni, ami lassú és könnyen elrontható folyamat.</p><p>A CPC 7z SFX Builder ezt a hiányt pótolja. Nem csupán egy grafikus felület a 7-Zip fölé: saját SFX modult használ (a saját, javított buildünk az LZMA SDK 24.08-ból), amely közvetlenül beépül minden elkészült EXE fájlba, a telepítő módot pedig a csomagba fűzött saját varázsló valósítja meg. Együtt ezek adják azokat a funkciókat, amelyeket a gyári 7-Zip nem kínál:</p><ul><li><strong>Valódi telepítő mód:</strong> varázslóoldalak, asztali és Start menübeli parancsikonok, valamint szabályos eltávolítási bejegyzés a Windowsban.</li><li><strong>Pontos jogosultságkezelés és csendes mód:</strong> rendszergazdai (UAC) futtatás vagy teljesen ablak nélküli, felügyelet nélküli telepítés.</li><li><strong>Ellenőrizhető sértetlenség:</strong> beépített integritásvizsgálat és digitális aláírás támogatása, hogy a csomag biztosan sértetlenül érkezzen meg a célgépre.</li><li><strong>Függőségek nélkül:</strong> az elkészült EXE natív kód, így a célgépen sem .NET-re, sem más futtatókörnyezetre nincs szüksége.</li></ul>",
         "anchor": "sfx"
       },
       {
         "q": "Mire használható a launcher gyorskeresője (Beacon)?",
+        "product": "launcher",
         "aHtml": "<p>A Beacon gyorskereső bármikor előhívható a Ctrl+Q billentyűkombinációval, akármelyik ablak felett. A találatok között ott van a saját gyűjteménye – a profilja, illetve egy behúzott mappa a kedvenc parancsikonjaival –, valamint a Windows Start menüje is. Képes alkalmazások, webkeresés, Windows-beállítások vagy rendszerparancsok azonnali elérésére, és számológépként is használható. Különösen hasznos fejlesztőknek és haladó felhasználóknak: támogatja a parancssori (PowerShell, batch) és rendszerparancsokat.</p><p>Részletek: <a href=\"/launcher#beacon\">a launcher oldal Beacon szekciója</a>.</p>"
       },
       {
@@ -82,18 +85,22 @@
       },
       {
         "q": "Milyen forrásokat használhatok?",
+        "product": "builder",
         "a": "Egy mappát vagy egy meglévő archívumot. A 7z, zip, rar, tar, cab és iso mind támogatott, és az archívum tartalmát úgy adja hozzá, hogy a már tömörített részeket nem tömöríti újra."
       },
       {
         "q": "Ellenőrizhetem a csomagot a kiadás előtt?",
+        "product": "builder",
         "a": "Igen. Az Ellenőrzés oldal külön-külön jelenti a konfigurációt, a tartalmat és az integritást, és csak akkor ír ki „Megfelelt” (Passed) állapotot, ha minden sor zöld."
       },
       {
         "q": "Figyelmeztetni fogja a Windows a felhasználót?",
+        "product": "builder",
         "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows ellenőrzött kiadót jelenít meg, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
       },
       {
         "q": "Mit ad hozzá a Pro kiadás?",
+        "product": "builder",
         "a": "Telepítő módot, ablak nélküli csendes csomagokat, és nincs indítóképernyő a kimenetben. Az ingyenes kiadás már így is teljes csomagokat készít, és korlátozás nélkül felhasználhatja őket. A teljes összehasonlító táblázat az Árak oldalon található."
       },
       {
@@ -102,6 +109,7 @@
       },
       {
         "q": "A 7-Zip saját SFX modulját használja?",
+        "product": "builder",
         "a": "Nem. A minden csomagban lévő kicsomagoló a mi saját, az LZMA SDK 24.08-ból készült változatunk, saját javításainkkal: márkázott indítóképernyő hosszú kicsomagolások alatt, közérthető hibaüzenetek a nyers Win32 hibakódok helyett, és a mi ikonunk, ha Ön nem választ másikat. Az SDK közkincs (public domain), így nem harmadik fél modulja dönti el, hogy a csomagjai mikor kapnak javítást."
       },
       {
@@ -116,7 +124,7 @@
   },
   "buy": {
     "h2": "Árak",
-    "p": "Két eszköz, két egyszerű modell. Az ingyenes kiadások teljes értékű eszközök, nem demók. A builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a Continuous csatornát és a támogatást.",
+    "p": "Két eszköz, két egyszerű modell. Az ingyenes kiadások teljes értékű eszközök, nem demók. A builder Pro eltünteti az indítóképernyőt és feloldja a telepítő módot; a launcher PRO licenc hozzáadja az automatikus frissítéseket, a folyamatos frissítési csatornát és a támogatást.",
     "cta": "Ingyenes letöltés"
   },
   "pricing": {
@@ -223,7 +231,7 @@
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "Ugyanazok a PRO funkciók mindhárom szinten – Ön dönti el, mennyit szeretne fizetni. A PRO licenc életre szóló licenc: automatikus frissítések, a Continuous csatorna és technikai támogatás.",
+        "sub": "Ugyanazok a PRO funkciók mindhárom szinten – Ön dönti el, mennyit szeretne fizetni. A PRO licenc életre szóló licenc: automatikus frissítések, a folyamatos frissítési csatorna és technikai támogatás.",
         "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE-viselkedés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc technikusonként (felhasználónként) jár, és lefedi az elsődleges munkaállomást, valamint az adott technikus által ügyfélgépeken használt hordozható külső meghajtókat és WinPE-médiákat. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket elsőként kezeljük.",
         "plans": [
           {
@@ -257,7 +265,7 @@
                 "on": false
               },
               {
-                "t": "Continuous frissítési csatorna",
+                "t": "Folyamatos frissítési csatorna",
                 "on": false
               },
               {
@@ -283,7 +291,7 @@
                 "on": true
               },
               {
-                "t": "Continuous frissítési csatorna",
+                "t": "Folyamatos frissítési csatorna",
                 "on": true
               },
               {
@@ -319,7 +327,7 @@
                 "on": true
               },
               {
-                "t": "Continuous frissítési csatorna",
+                "t": "Folyamatos frissítési csatorna",
                 "on": true
               },
               {
@@ -353,7 +361,7 @@
                 "on": true
               },
               {
-                "t": "Continuous frissítési csatorna",
+                "t": "Folyamatos frissítési csatorna",
                 "on": true
               },
               {
@@ -765,7 +773,7 @@
         "items": [
           {
             "q": "Tényleg ingyenes?",
-            "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90): mindhárom automatikus frissítést, Continuous frissítési csatornát és technikai támogatást ad – a PRO hozzáférés mindegyikben ugyanaz, csak az összeg különbözik."
+            "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90): mindhárom automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad – a PRO hozzáférés mindegyikben ugyanaz, csak az összeg különbözik."
           },
           {
             "q": "Mi a Beacon?",
@@ -794,7 +802,11 @@
           },
           {
             "q": "Hogyan szerezhetem be?",
-            "a": "Töltse le a letöltési oldalról – az ingyenes kiadás minden funkciót tartalmaz. A PRO licenc automatikus frissítést, Continuous csatornát és technikai támogatást ad."
+            "a": "Töltse le a letöltési oldalról – az ingyenes kiadás minden funkciót tartalmaz. A PRO licenc automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
+          },
+          {
+            "q": "Mit ad hozzá a PRO licenc?",
+            "a": "A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90), és mindhárom ugyanazt a PRO hozzáférést adja: automatikus frissítés, folyamatos frissítési csatorna és technikai támogatás. Minden funkció az ingyenes kiadásban is elérhető."
           }
         ]
       },
@@ -985,7 +997,7 @@
       "items": [
         {
           "q": "Van ingyenes változat?",
-          "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül használható. A fizetős változatok az Árak oldalon felsorolt kiegészítéseket tartalmazzák: a 7z SFX Builder Pro eltávolítja az indítóképernyőt és feloldja a telepítő módot; az MInst Launcher PRO pedig automatikus frissítéseket, Continuous frissítési csatornát és támogatást ad."
+          "a": "Igen. Mindkét programnak van ingyenes kiadása, amely korlátozás nélkül használható. A fizetős változatok az Árak oldalon felsorolt kiegészítéseket tartalmazzák: a 7z SFX Builder Pro eltávolítja az indítóképernyőt és feloldja a telepítő módot; az MInst Launcher PRO pedig automatikus frissítéseket, folyamatos frissítési csatornát és támogatást ad."
         },
         {
           "q": "Szükséges fiók vagy e-mail-cím a használathoz?",
@@ -1009,6 +1021,7 @@
         },
         {
           "q": "Mi az a 7-Zip SFX?",
+        "product": "builder",
           "aHtml": "<p>Önkicsomagoló archívum: egyetlen EXE, amely a tömörített adatokat és a kicsomagolót is tartalmazza. A builderünk a 7-Zip alapjaira varázslót és saját SFX modult tesz. <a href=\"/faq#sfx\">Bővebben a 7-Zip SFX-ről</a></p>"
         }
       ]

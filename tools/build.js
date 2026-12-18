@@ -313,7 +313,7 @@ const home = page({
   <div class="wrap">
     <div class="section-head"><h2 class="reveal">${esc(copy.home.faq.h)}</h2></div>
     <div class="faq">
-      ${copy.home.faq.items.map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
+      ${copy.home.faq.items.filter(f => !f.product || f.product === 'both').map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
     </div>
   </div>
 </section>
@@ -404,9 +404,13 @@ function productPage(id) {
         <p class="hint" style="margin-top:14px">Built and supported in Pécs, Hungary — support in English and Hungarian.</p></div>
     </div></section>` : '';
 
-  const faqBlock = c.faq ? `<section class="section"><div class="wrap">
-      <div class="section-head"><h2 class="reveal">${esc(c.faq.h)}</h2></div>
-      <div class="faq">${c.faq.items.map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}</div>
+  const faqData = c.faq || (id === 'sfx-builder'
+    ? { h: HU ? 'Kérdések a builderről' : 'Questions about the builder',
+        items: (copy.faq && Array.isArray(copy.faq.items) ? copy.faq.items.filter(f => f.product === 'builder') : []) }
+    : null);
+  const faqBlock = faqData ? `<section class="section" id="faq"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(faqData.h)}</h2></div>
+      <div class="faq">${faqData.items.map((f, i) => `<details class="faq-item reveal"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}</div>
     </div></section>` : '';
 
   const ctaBlock = c.cta ? `<section class="cta-band"><div class="wrap cta-inner">
@@ -511,8 +515,10 @@ const faq = page({
   canonical: SITE + '/faq',
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.faq.h2)}</h1></div></section>
   <section class="section"><div class="wrap"><div class="faq">
-    ${copy.faq.items.map((f, i) => `<details class="faq-item"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
-  </div></div></section>`
+    ${copy.faq.items.filter(f => !f.product || f.product === 'both').map((f, i) => `<details class="faq-item"${f.anchor ? ` id="${f.anchor}"` : ''}${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary>${f.aHtml || `<p>${esc(f.a)}</p>`}</details>`).join('')}
+  </div>
+  <p class="hint" style="margin-top:18px">${HU ? 'Termékspecifikus kérdések:' : 'Product-specific questions:'} <a href="/sfx-builder#faq">CPC 7z SFX Builder</a> · <a href="/launcher#faq">CPC MInst Launcher</a></p>
+  </div></section>`
 });
 
 const stub = (title, h1, text) => page({
