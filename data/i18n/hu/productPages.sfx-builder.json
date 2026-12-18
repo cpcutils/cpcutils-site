@@ -35,7 +35,7 @@
   "closing": {
     "h": "Minden egyetlen ablakban",
     "p": "A forrásfájlok, az indítási beállítások, a telepítő mód és az Ellenőrzés oldal ugyanabban a projektben kapnak helyet. Nincs exportálás, nincs szükség külön segédprogramra.",
-    "hint": "Magyar fejlesztés (Pécs) – terméktámogatás magyar és angol nyelven.",
+    "hint": "Magyar fejlesztés – terméktámogatás magyar és angol nyelven.",
     "link": {
       "label": "Ingyenes letöltés",
       "href": "/download"

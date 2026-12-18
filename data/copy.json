@@ -435,7 +435,7 @@
       ],
       "closing": {
         "h": "Everything in one window",
-        "p": "Source files, launch settings, installer mode and the Check page sit in the same project. No export, no second tool.",
+        "p": "Source files, launch settings, installer mode and the Check page sit in the same project. No export, no separate utility.",
         "link": {
           "label": "Free Download",
           "href": "/download"
@@ -476,7 +476,7 @@
       },
       "spotlight": {
         "h": "Repack an existing self-extracting exe",
-        "p": "Drop in a finished exe and the unpacker lists its contents without running it. Change what you need, then build again. You do not have to start from scratch.",
+        "p": "Drop in a finished exe and the program lists its contents without running it. Change what you need, then repack – you do not have to start from scratch.",
         "img": "spot-unpack.png",
         "alt": "Unpacking an existing package at 55% with the live log and a cancel button",
         "link": {
@@ -497,7 +497,7 @@
       },
       "gallery": {
         "h": "Proof, not promises",
-        "sub": "The Check page reports configuration, payload, stub and integrity separately. It says Passed only when every line is green.",
+        "sub": "Take a look inside the interface: pre-release verification, handling large file lists, and preparation steps running in order.",
         "items": [
           {
             "img": "gal-verify.png",
@@ -507,18 +507,18 @@
           {
             "img": "builder-filelist.png",
             "alt": "Source file list with the running count of files and total size",
-            "caption": "Thousands of files, counted while scanning"
+            "caption": "Thousands of files – counted continuously while scanning"
           },
           {
             "img": "builder-preinstall.png",
-            "alt": "Run page with the pre-install entries filled in, left to right",
-            "caption": "Pre-install entries run in the order given"
+            "alt": "Run page with the preparation steps filled in, left to right",
+            "caption": "Preparation steps run in the order you set"
           }
         ]
       },
       "langs": {
         "h": "Interface languages",
-        "sub": "Twelve languages, each one a single text file: a new one arrives with an update, not with a new build.",
+        "sub": "Twelve interface languages. The language files are plain text files, so new translations get into updates quickly.",
         "items": [
           "Deutsch",
           "English",
