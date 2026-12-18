@@ -40,7 +40,7 @@
     "img": "launcher-dock.webp",
     "alt": "A launcher az asztal jobb szélére dokkolva: csoportok és eszközök, az infósávban a kiválasztott elem mérete és elérési útja",
     "h": "Két billentyűleütés görgetés helyett",
-    "p": "A szűrés a már meglévő listán történik – nincs második ablak, nincs indexelés, nincs Enter. Gépeljen be néhány betűt: a lista gépelés közben szűkül, az infósáv pedig a kiválasztott eszköz méretét, elérési útját és operációs rendszerét mutatja.",
+    "p": "A szűrés közvetlenül a nyitott listán történik – nincs indexelés, nincs szükség Enterre. Elég begépelnie néhány betűt: a lista azonnal szűkül, az infósáv pedig mutatja a kiválasztott eszköz méretét, elérési útját és támogatott rendszerét.",
     "link": {
       "label": "Árak megtekintése",
       "href": "/buy"
@@ -115,24 +115,24 @@
     }
   },
   "features": {
-    "h": "Azok a részek, amelyeket naponta használ",
-    "sub": "Apró dolgok, amelyek eldöntik, hogy egy launcher megállja-e a helyét egy munkanapon.",
+    "h": "Részletek, amelyek naponta számítanak",
+    "sub": "Apróságok, amelyek eldöntik, hogy egy programindító megállja-e a helyét a mindennapi munkában.",
     "items": [
       {
         "h": "Nem áll az útjában",
-        "p": "Indítás után a tálcán maradhat, vagy a jobb szélre illeszthető keskeny eszközsávként, amely követi a tálcát."
+        "p": "Indítás után az értesítési területen maradhat, vagy keskeny sávként a képernyő jobb szélére dokkolható, igazodva a tálca helyzetéhez."
       },
       {
-        "h": "Előbb a billentyűzet",
+        "h": "Gyors billentyűzetkezelés",
         "p": "Az F10 futtat, az F2 szerkeszt, az F3 megnyitja az oldalsávot, a Del töröl, a nyílbillentyűk pedig a csoporton belül mozgatják az elemet."
       },
       {
-        "h": "A nem talált elem is látható",
-        "p": "Egy elem, amelynek a fájlja hiányzik, jelölten a listában marad, a várt elérési úttal az infósávban."
+        "h": "A hiányzó fájlok is láthatók",
+        "p": "Ha egy elem fájlja hiányzik, megjelölve a listában marad, az infósávban pedig megjelenik a várt elérési útja."
       },
       {
-        "h": "Egy hordozható exe",
-        "p": "Körülbelül 1,3 MB, a beállítások mellette vannak, nincs telepítendő .NET vagy futtatókörnyezet."
+        "h": "Egyetlen hordozható EXE",
+        "p": "Mindössze kb. 1,3 MB, a beállításait saját mappájában tárolja, és sem .NET-re, sem más futtatókörnyezetre nincs szüksége."
       }
     ]
   },
