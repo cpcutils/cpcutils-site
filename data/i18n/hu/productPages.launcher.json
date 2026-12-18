@@ -12,28 +12,28 @@
   },
   "sections": [
     {
-      "h": "Csoportok, nem mappák",
-      "p": "Biztonsági mentés, Diagnosztika, Lemez: Ön által létrehozott, átnevezhető, átrendezhető, rendezhető vagy elrejthető csoportok. Semmi sem függ attól, hogy egy fájl éppen hol található a lemezen."
+      "h": "Csoportok és virtuális mappák",
+      "p": "Rendezze eszközeit saját csoportokba (például Biztonsági mentés, Diagnosztika, Lemezkezelés), és hozzon létre bennük virtuális mappákat. Minden tetszőlegesen átnevezhető, átrendezhető vagy elrejthető – teljesen függetlenül attól, hol vannak a fájlok a lemezen."
     },
     {
-      "h": "Gépeljen a kereséshez",
-      "p": "Kezdjen el gépelni, és a lista Enter nélkül szűkül; a Backspace ismét kibővíti. A csoportok a találatokra szűkülnek (összecsukódnak), így egy 200 elemből álló külső meghajtóhoz két billentyűleütés is elég."
+      "h": "Azonnali listaszűrés (Ctrl+F)",
+      "p": "A hagyományos nézetben a Ctrl+F-fel (vagy egyszerű gépeléssel) Enter nélkül szűkíthető a lista, a Backspace pedig visszaállítja. A csoportok automatikusan a találatokra szűkülnek, így 200 program között is elég két billentyűleütés."
     },
     {
       "h": "Profilok",
-      "p": "A felül lévő kapcsoló az egész listát váltja: betöltés, duplikálás, átnevezés, törlés, importálás vagy exportálás. Egy meglévő MInstAll gyűjtemény úgy nyílik meg, ahogy van, újraépítés nélkül."
+      "p": "A felső profilváltóval egy kattintással cserélhető a teljes lista: készíthet külön profilt a saját Windowsához és külön profilt a WinPE-hez is. Betöltés, másolás, átnevezés, importálás, exportálás – és a meglévő MInstAll gyűjtemények is újraépítés nélkül megnyithatók."
     },
     {
-      "h": "Ugyanaz a lista PE-ben",
-      "p": "Jelölje meg az elemeket csak WinPE-re vagy 64 bitesre, és hagyja, hogy az automatikusan induló elemek sorrendben induljanak, kihagyva mindazt, aminek az operációs rendszere nem egyezik. A PE-ben értelmetlen beállítások le vannak tiltva, nem pedig csendben hibát okoznak."
+      "h": "Ugyanaz a lista WinPE-ben is",
+      "p": "Az elemek megjelölhetők csak WinPE-hez vagy 64 bites rendszerhez, az automatikus indítás pedig sorrendben futtatja őket, átugorva a nem odaillőket. A WinPE-ben értelmetlen beállítások eleve inaktívak, így nem okoznak rejtett hibákat."
     },
     {
       "h": "Biztonságos szerkesztés",
-      "p": "Minden mentés előbb időbélyeggel ellátott biztonsági mentést ír. Ha a biztonsági mentés nem írható, semmi sem kerül mentésre, és megtudja, miért. Az utolsó tíz biztonsági mentés megmarad."
+      "p": "Minden módosítás előtt automatikus, időbélyeges biztonsági másolat készül – az utolsó tíz változat mindig megmarad. Írási hiba esetén a program nem írja felül a profilt, hanem pontosan jelzi a probléma okát."
     },
     {
-      "h": "Ikonok és parancsikonok",
-      "p": "Az ikonok származhatnak magából a programból, az ikonkönyvtárból vagy egy Ön által választott fájlból. Az asztali és Start menü-parancsikonok automatikusan létrejönnek, és az elem törlésekor eltűnnek."
+      "h": "Egyedi ikonok és parancsikonok",
+      "p": "Minden egyes programhoz és saját mappához szabadon rendelhet egyedi ikont – magából a programból, a beépített ikonkönyvtárból vagy bármilyen saját fájlból. Az asztali és Start menübeli parancsikonok automatikusan létrejönnek, az elem törlésekor pedig eltűnnek."
     }
   ],
   "spotlight": {
