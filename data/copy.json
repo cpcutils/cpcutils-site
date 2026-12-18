@@ -598,23 +598,21 @@
           "Enter launches, Shift+Enter runs as administrator, Ctrl+Enter opens the containing folder, and Ctrl+Shift+C copies the path to the clipboard."
         ],
         "cards": [
-          { "h": "One list, three sources", "p": "Profile items, virtual folders, and the programs Windows knows about — Start menu shortcuts of the current and all users, Store apps and App Paths entries. The index is built in the background at startup: a fraction of a second, no admin rights, nothing written to disk." },
-          { "h": "Localized names, English aliases", "p": "A program shows under its Windows language name and keeps the English file name as an alias. calc and szamologep both find the Calculator; szamitogep and computer both find Számítógép-kezelés." },
-          { "h": "Monogram search", "p": "The initials of the words (and CamelCase parts) work as a short alias: tc finds Total Commander, hds finds Hard Disk Sentinel — two characters, no spaces." },
-          { "h": "Ranked by the match", "p": "Exact name, then starts with, then a word inside the name, then the alias — a better name match beats a path match, and on equal fit your own profile entry stays ahead of a Start menu entry." },
-          { "h": "A calculator in the box", "p": "Any arithmetic expression answers on the first row: + - * / ^, parentheses, %, sqrt(), round(), abs(). Enter copies the plain number to the clipboard." },
-          { "h": "Command mode: >", "p": "Start the line with > and the window lists command lines instead of programs — 251 built-in templates in the interface language, plus your own commands.txt next to the launcher. Enter runs in cmd /k, Shift+Enter as administrator, Ctrl+Enter opens PowerShell." },
-          { "h": "Paths, Settings, built-in tools", "p": "Type X:\\ or \\\\server\\share or %windir% and it becomes the first row. windows update, display, bluetooth open the right Settings page. Short names like cmd, powershell, regedit, services, diskmgmt, devmgmt, msconfig start the tool." },
-          { "h": "Network addresses", "p": "The machine's adapters are listed with their IP and MAC address; virtual ones are marked. Enter copies the IP, Shift+Enter the MAC, Ctrl+Enter both." },
-          { "h": "Learns from use", "p": "The launcher remembers what you launch and which query led to it (usage.dat next to the exe). Used often? The result moves ahead; the matched part is highlighted in the row." },
-          { "h": "Private search, same in WinPE", "p": "On the web row, Shift+Enter opens the search in a private browser window. In WinPE there is no Start menu: the Beacon searches the profile and its folders, and the web row stays." }
+          { "h": "A background, multi-source index", "p": "Besides your own list, it reads the Start menu of the current user and all users, Store apps and App Paths entries. At startup the index is assembled in memory in a fraction of a second — no administrator rights and no disk writes." },
+          { "h": "Flexible name and abbreviation matching", "p": "It handles CamelCase compounds, accent-free typing and initials without spaces. Even on Hungarian Windows it finds programs by English name or abbreviation (for example calc for Számológép)." },
+          { "h": "Smart ranking", "p": "Clear rules decide the order of results: exact match, word-start match, match inside the name, then alternative name. A name match always beats a path match, and on a tie your own profile item goes ahead of the Start menu." },
+          { "h": "Integrated calculator", "p": "Besides the four basic operations it handles exponentiation (^), parentheses, percentages (%), as well as sqrt(), round() and abs(). A clean, unformatted numeric value goes to the clipboard." },
+          { "h": "Flexible command runner (>)", "p": "With a > prefix the box becomes a full command launcher, and built-in and custom commands can be run with a single key combination: Enter in a console that stays open (cmd /k), Shift+Enter as administrator, Ctrl+Enter in PowerShell." },
+          { "h": "Network adapters in one place", "p": "Every physical and virtual network adapter on the machine appears with its IP and MAC address, with virtual devices marked separately. Enter copies the IP, Shift+Enter the MAC address, Ctrl+Enter both to the clipboard." },
+          { "h": "Learns from use", "p": "The Launcher remembers what you launch and with which query (usage.dat next to the EXE, no cloud of any kind). Frequently used results move up automatically — a strong history can outrank a name-prefix match too — and the matching characters are highlighted." },
+          { "h": "Private browsing and WinPE support", "p": "With Shift+Enter the web search row opens directly in a private browser window. In WinPE — with no Start menu — the search relies purely on the profile's items and folders, while the web row stays available." }
         ],
         "img": "launcher-search-startmenu.webp",
         "alt": "The Beacon over the desktop: Start menu results, Settings pages, the web row and the keycaps under the list",
         "img2": "launcher-search-calc.webp",
         "alt2": "A calculation in the Beacon: 150+80*3/2 = 270 as the first row",
         "img3": "launcher-search-profile.webp",
-        "alt3": "The Beacon with matches from the profile and from the Start menu; each row shows where it comes from",
+        "alt3": "The Beacon with matches from the profile and the Start menu — every row shows its source.",
         "cap3": "Each row shows where it comes from: the target path for a profile item, Start menu: … for a Windows program.",
         "docs": { "label": "Beacon in the docs", "href": "/docs/launcher/en/04-search.html" }
       },
