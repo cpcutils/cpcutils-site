@@ -114,7 +114,7 @@
       },
       {
         "q": "How much do the licences cost?",
-        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $9.90/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
+        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $9.90/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a one-time $9.90 lifetime licence. Full matrix on the Pricing page."
       },
       {
         "q": "How do I buy a licence?",
@@ -129,7 +129,7 @@
   },
   "pricing": {
     "h1": "Pricing",
-    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a lifetime PRO licence in three tiers - the same PRO access in each.",
+    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a one-time $9.90 lifetime PRO licence.",
     "howto": "Paid editions are not on sale yet. The checkout will run through Paddle (our Merchant of Record) once the account review is complete; the Buy buttons switch on at that point. Until then the free editions can be downloaded and used without limits.",
     "note": "All prices in USD. Applicable local VAT or sales tax is calculated at checkout by Paddle. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
@@ -231,7 +231,7 @@
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "Same PRO features across all three tiers - choose the amount you want to pay. A PRO licence is a lifetime licence: automatic updates, the Continuous channel and technical support.",
+        "sub": "Every feature of the launcher is free. The one-time $9.90 PRO licence adds automatic updates and priority support — and directly funds ongoing development.",
         "note": "There is no feature gating on the launcher: groups, search, profiles, WinPE behaviour and autorun are all in the free edition, in Windows and in PE alike. One PRO licence is issued per technician (user) and covers their primary workstation as well as portable external drives and WinPE media used by that technician on client machines. A PRO licence is linked to your Licence ID (shown in the About window); support requests that quote it are handled first.",
         "plans": [
           {
@@ -277,80 +277,11 @@
             "ctaHref": "/download"
           },
           {
-            "name": "PRO Tier 1",
+            "name": "PRO",
             "price": "$9.90",
-            "per": "one-time, lifetime",
-            "sub": "The entry tier. Same PRO licence as the other two.",
-            "items": [
-              {
-                "t": "Everything in Free",
-                "on": true
-              },
-              {
-                "t": "Automatic updates: download and install",
-                "on": true
-              },
-              {
-                "t": "Continuous update channel",
-                "on": true
-              },
-              {
-                "t": "Technical support by email",
-                "on": true
-              },
-              {
-                "t": "Priority on GitHub issues by Licence ID",
-                "on": true
-              },
-              {
-                "t": "Lifetime licence: current and future versions",
-                "on": true
-              }
-            ],
-            "cta": "Coming soon",
-            "ctaHref": ""
-          },
-          {
-            "name": "PRO Tier 2",
-            "price": "$14.90",
-            "per": "one-time, lifetime",
-            "tag": "Recommended",
+            "per": "ONE-TIME, LIFETIME",
             "highlight": true,
-            "sub": "The middle tier, for the everyday user.",
-            "items": [
-              {
-                "t": "Everything in Free",
-                "on": true
-              },
-              {
-                "t": "Automatic updates: download and install",
-                "on": true
-              },
-              {
-                "t": "Continuous update channel",
-                "on": true
-              },
-              {
-                "t": "Technical support by email",
-                "on": true
-              },
-              {
-                "t": "Priority on GitHub issues by Licence ID",
-                "on": true
-              },
-              {
-                "t": "Lifetime licence: current and future versions",
-                "on": true
-              }
-            ],
-            "cta": "Coming soon",
-            "ctaHref": ""
-          },
-          {
-            "name": "PRO Tier 3",
-            "price": "$19.90",
-            "per": "one-time, lifetime",
-            "sub": "The top tier, for a shop that uses it every day.",
+            "sub": "Automatic updates, priority support, and ongoing development.",
             "items": [
               {
                 "t": "Everything in Free",
@@ -740,7 +671,7 @@
         "items": [
           {
             "q": "Is it free?",
-            "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. The PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90): all three add automatic updates, the Continuous update channel and technical support - the PRO access is the same in each, only the amount differs."
+            "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. The PRO licence is a one-time $9.90 lifetime licence that adds automatic updates, the Continuous update channel and technical support."
           },
           {
             "q": "What is the Beacon?",
@@ -773,13 +704,13 @@
           },
           {
             "q": "What more does the PRO licence offer?",
-            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition; the PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), and each tier grants the same access."
+            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition; the PRO licence is a one-time $9.90 lifetime licence."
           }
         ]
       },
       "cta": {
         "h": "One tool list, Windows and WinPE",
-        "p": "Download the free edition, or buy a lifetime PRO licence in one of three tiers.",
+        "p": "Download the free edition, or buy a lifetime PRO licence.",
         "actions": [
           {
             "label": "Download free",

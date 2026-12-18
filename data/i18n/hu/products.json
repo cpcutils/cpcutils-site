@@ -44,7 +44,7 @@
         "A profilok egyszerű .ini fájlok MInstAll formátumban, így a meglévő menüje gond nélkül tovább használható: szerkeszthető Jegyzettömbben, tárolható külső meghajtón, és szabadon áthelyezhető másik gépre.",
         "A program asztali és Start menübeli parancsikonokat is létrehoz – WinPE alatt is –, a tálcai ikonja pedig megvárja a rendszerhéj (shell) elindulását, nem adja fel az első betöltési kísérletnél. Egyetlen natív 64 bites EXE, futtatókörnyezet nélkül, 12 felületi nyelven."
       ],
-      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $-tól",
+      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $",
       "status": "available",
       "statusLabel": "Elérhető",
       "accent": false,

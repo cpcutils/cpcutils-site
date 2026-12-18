@@ -1,6 +1,6 @@
 {
   "h1": "Árak",
-  "lead": "Két eszköz, két egyszerű modell. Minden ingyenes kiadás teljes értékű eszköz, nem demó: a 7z SFX Builder Pro ára $29.90 12 hónap frissítéssel, a Launcher pedig ingyenes, életre szóló PRO licenccel, három szintben – mindegyikben ugyanaz a PRO-hozzáférés.",
+  "lead": "Két eszköz, két egyszerű modell. Minden ingyenes kiadás teljes értékű eszköz, nem demó: a 7z SFX Builder Pro ára $29.90 12 hónap frissítéssel, a Launcher pedig ingyenes, életre szóló PRO licenccel $9.90-ért.",
   "howto": "A fizetős kiadások még nem kaphatók. A fizetés a Paddle-on keresztül (a Merchant of Record, azaz a hivatalos értékesítő és számlázó partner) fut majd, amint a fiókellenőrzés lezárul; a Vásárlás gombok ekkor kapcsolnak be. Addig az ingyenes kiadások korlátlanul letölthetők és használhatók.",
   "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Paddle számítja ki. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Amikor ez az időszak lejár, a builder továbbra is működik, csak egyszerűen nem kap több frissítést.",
   "products": [
@@ -102,7 +102,7 @@
     },
     {
       "name": "CPC MInst Launcher",
-      "sub": "Ugyanazok a PRO funkciók mindhárom szinten – Ön dönti el, mennyit szeretne fizetni. A PRO licenc életre szóló licenc: automatikus frissítések, a Continuous csatorna és technikai támogatás.",
+      "sub": "A launcher minden funkciója ingyenes. A 9,90 $-os, egyszeri díjas PRO licenc automatikus frissítéseket és kiemelt támogatást ad – és közvetlenül a program további fejlesztését támogatja.",
       "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE-viselkedés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc technikusonként (felhasználónként) jár, és lefedi az elsődleges munkaállomást, valamint az adott technikus által ügyfélgépeken használt hordozható külső meghajtókat és WinPE-médiákat. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket elsőként kezeljük.",
       "plans": [
         {
@@ -148,46 +148,11 @@
           "ctaHref": "/download"
         },
         {
-          "name": "PRO Tier 1",
+          "name": "PRO",
           "price": "$9.90",
-          "per": "egyszeri, életre szóló",
-          "sub": "A belépő szint. Ugyanaz a PRO licenc, mint a másik kettőnél.",
-          "items": [
-            {
-              "t": "Minden, ami a Free csomagban van",
-              "on": true
-            },
-            {
-              "t": "Automatikus frissítések: letöltés és telepítés",
-              "on": true
-            },
-            {
-              "t": "Continuous frissítési csatorna",
-              "on": true
-            },
-            {
-              "t": "Technikai támogatás e-mailben",
-              "on": true
-            },
-            {
-              "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
-              "on": true
-            },
-            {
-              "t": "Élethosszig tartó licenc: jelenlegi és jövőbeli verziók",
-              "on": true
-            }
-          ],
-          "cta": "Hamarosan",
-          "ctaHref": ""
-        },
-        {
-          "name": "PRO Tier 2",
-          "price": "$14.90",
-          "per": "egyszeri, életre szóló",
-          "tag": "Ajánlott",
+          "per": "EGYSZERI, ÉLETRE SZÓLÓ",
           "highlight": true,
-          "sub": "A középső szint, a mindennapi felhasználóknak.",
+          "sub": "Automatikus frissítések, kiemelt támogatás és a fejlesztés finanszírozása.",
           "items": [
             {
               "t": "Minden, ami a Free csomagban van",
@@ -198,41 +163,7 @@
               "on": true
             },
             {
-              "t": "Continuous frissítési csatorna",
-              "on": true
-            },
-            {
-              "t": "Technikai támogatás e-mailben",
-              "on": true
-            },
-            {
-              "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
-              "on": true
-            },
-            {
-              "t": "Élethosszig tartó licenc: jelenlegi és jövőbeli verziók",
-              "on": true
-            }
-          ],
-          "cta": "Hamarosan",
-          "ctaHref": ""
-        },
-        {
-          "name": "PRO Tier 3",
-          "price": "$19.90",
-          "per": "egyszeri, életre szóló",
-          "sub": "A legmagasabb szint, azoknak a műhelyeknek, amelyek nap mint nap használják.",
-          "items": [
-            {
-              "t": "Minden, ami a Free csomagban van",
-              "on": true
-            },
-            {
-              "t": "Automatikus frissítések: letöltés és telepítés",
-              "on": true
-            },
-            {
-              "t": "Continuous frissítési csatorna",
+              "t": "Folyamatos frissítési csatorna",
               "on": true
             },
             {

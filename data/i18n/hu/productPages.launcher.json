@@ -141,7 +141,7 @@
     "items": [
       {
         "q": "Tényleg ingyenes?",
-        "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90): mindhárom automatikus frissítést, Continuous frissítési csatornát és technikai támogatást ad – a PRO hozzáférés mindegyikben ugyanaz, csak az összeg különbözik."
+        "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc $9.90, egyszeri díjas, életre szóló licenc: automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
       },
       {
         "q": "Mi a Beacon?",
@@ -176,7 +176,7 @@
   },
   "cta": {
     "h": "Egyetlen eszközlista, Windows és WinPE",
-    "p": "Töltse le az ingyenes kiadást, vagy vásároljon életre szóló PRO licencet a három szint egyikén.",
+    "p": "Töltse le az ingyenes kiadást, vagy vásároljon életre szóló PRO licencet.",
     "actions": [
       {
         "label": "Ingyenes letöltés",
