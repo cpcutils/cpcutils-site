@@ -601,43 +601,35 @@
         "cards": [
           {
             "h": "Egy lista, három forrás",
-            "p": "Profilelemek, virtuális mappák és a Windows által ismert programok – az aktuális és az összes felhasználó Start menü parancsikonjai, Store-alkalmazások és App Paths bejegyzések. Az index a háttérben épül fel indításkor: a másodperc töredéke, nincs rendszergazdai jog, semmi sem íródik a lemezre."
+            "p": "Profilelemek, virtuális mappák és a Windows által ismert programok (Start menü, Store-alkalmazások, App Paths). Az index indításkor a háttérben épül fel: a másodperc töredéke alatt, rendszergazdai jog és lemezírás nélkül."
           },
           {
-            "h": "Lokalizált nevek, angol álnevek",
-            "p": "Egy program a Windows nyelvén szereplő nevén jelenik meg, az angol fájlnevet pedig álnévként tartja meg. A calc és a szamologep egyaránt megtalálja a Számológépet; a szamitogep és a computer a Számítógép-kezelést."
+            "h": "Kétnyelvű és monogramos keresés",
+            "p": "A programok a Windows nyelvén jelennek meg, de angolul és kezdőbetűkkel is megtalálhatók: a calc és a szamologep a Számológépet, a tc a Total Commandert, a hds a Hard Disk Sentinelt hozza fel."
           },
           {
-            "h": "Monogramos keresés",
-            "p": "A szavak kezdőbetűi (és a CamelCase részek) rövid álnévként működnek: a tc megtalálja a Total Commandert, a hds a Hard Disk Sentinelt – két karakter, szóköz nélkül."
+            "h": "Intelligens rangsorolás",
+            "p": "Pontos egyezés, szóeleji találat, néven belüli egyezés, majd alternatív név – a névtalálat mindig megelőzi az elérési utat, azonos egyezésnél pedig a saját profilelem kerül a Start menü elé."
           },
           {
-            "h": "A találat alapján rangsorolva",
-            "p": "Pontos név, majd azzal kezdődő, majd a néven belüli szó, majd az álnév – a jobb névtalálat megelőzi az elérésiút-találatot, egyenlő egyezésnél pedig a saját profilelem a Start menü bejegyzés előtt marad."
+            "h": "Beépített számológép",
+            "p": "Írjon be bármilyen számítást, és az eredmény az első sorban jelenik meg: + - * / ^, zárójelek, %, sqrt(), round(), abs(). Az Enter vágólapra másolja az eredményt."
           },
           {
-            "h": "Számológép a mezőben",
-            "p": "Bármely számtani kifejezés az első sorban ad választ: + - * / ^, zárójelek, %, sqrt(), round(), abs(). Az Enter a sima számot a vágólapra másolja."
-          },
-          {
-            "h": "Parancsmód: >",
-            "p": "Kezdje a sort > jellel, és az ablak programok helyett parancsokat listáz – 251 beépített sablon a felület nyelvén, plusz a saját commands.txt fájlja a launcher mellett. Az Enter a cmd /k-ban futtat, a Shift+Enter rendszergazdaként, a Ctrl+Enter a PowerShellt nyitja meg."
-          },
-          {
-            "h": "Elérési utak, Beállítások, beépített eszközök",
-            "p": "Írja be az X:\\ vagy \\\\server\\share vagy %windir% értéket, és az lesz az első sor. A windows update, display, bluetooth a megfelelő Beállítások oldalt nyitja meg. A rövid nevek, mint a cmd, powershell, regedit, services, diskmgmt, devmgmt, msconfig elindítják az eszközt."
+            "h": "Parancsmód (>)",
+            "p": "Kezdje a sort > jellel, és a mező programok helyett parancsokat listáz – 251 beépített sablon a felület nyelvén, plusz a saját commands.txt a Launcher mellett. Enter: cmd /k, Shift+Enter: rendszergazdaként, Ctrl+Enter: PowerShell."
           },
           {
             "h": "Hálózati címek",
-            "p": "A gép hálózati adapterei az IP- és MAC-címükkel együtt szerepelnek; a virtuálisak jelölve vannak. Az Enter az IP-t másolja, a Shift+Enter a MAC-címet, a Ctrl+Enter mindkettőt."
+            "p": "A gép hálózati adapterei az IP- és MAC-címükkel együtt megjelennek, a virtuális adapterek külön jelölve. Enter: IP másolása, Shift+Enter: MAC-cím másolása, Ctrl+Enter: mindkettő."
           },
           {
             "h": "Tanul a használatból",
-            "p": "A launcher megjegyzi, mit indít el és melyik keresés vezetett hozzá (usage.dat az exe mellett). Gyakran használta? A találat előrébb kerül; az egyező rész ki van emelve a sorban."
+            "p": "A Launcher megjegyzi, mit indít el és milyen kereséssel (usage.dat az EXE mellett). A gyakran használt találatok automatikusan előrébb kerülnek, az egyező rész pedig kiemelve látszik."
           },
           {
-            "h": "Privát keresés, ugyanaz WinPE-ben",
-            "p": "A webes sorban a Shift+Enter privát böngészőablakban nyitja meg a keresést. WinPE-ben nincs Start menü: a Beacon a profilban és annak mappáiban keres, a webes sor pedig megmarad."
+            "h": "Privát keresés és WinPE",
+            "p": "A webes keresési sorban a Shift+Enter privát böngészőablakban nyitja meg a találatot. WinPE-ben nincs Start menü: ott a Beacon a profilban és annak mappáiban keres, a webes sor pedig ugyanúgy elérhető."
           }
         ],
         "img": "launcher-search-startmenu.webp",
@@ -645,7 +637,7 @@
         "img2": "launcher-search-calc.webp",
         "alt2": "Számítás a Beaconban: 150+80*3/2 = 270 az első sorban",
         "img3": "launcher-search-profile.webp",
-        "alt3": "A Beacon a profilból és a Start menüből származó találatokkal; minden sor mutatja, honnan származik",
+        "alt3": "A Beacon a profilból és a Start menüből érkező találatokkal – minden sor jelzi a forrását.",
         "cap3": "Minden sor mutatja, honnan származik: a profilelemnél a célútvonal, Windows programnál Start menü: …",
         "docs": {
           "label": "A Beacon a dokumentációban",
