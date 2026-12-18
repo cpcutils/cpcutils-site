@@ -625,7 +625,7 @@
           },
           {
             "h": "Tanul a használatból",
-            "p": "A Launcher helyben megjegyzi, melyik keresőszóval mit indít el (usage.dat az EXE mellett, mindenféle felhő nélkül). A gyakran használt találatok idővel automatikusan előrébb ugranak, az egyező karakterek pedig kiemelve látszanak."
+            "p": "A Launcher helyben megjegyzi, mit indít el és milyen keresőszóval (usage.dat az EXE mellett, mindenféle felhő nélkül). A gyakran használt találatok automatikusan feljebb kerülnek – erős előzmény a név-előtag találatot is megelőzheti –, az egyező karakterek pedig kiemelve látszanak."
           },
           {
             "h": "Privát böngészés és WinPE-támogatás",
