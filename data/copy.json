@@ -114,7 +114,7 @@
       },
       {
         "q": "How much do the licences cost?",
-        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $10/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
+        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $9.90/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), the same PRO access in each. Full matrix on the Pricing page."
       },
       {
         "q": "How do I buy a licence?",
@@ -220,7 +220,7 @@
                 "on": true
               },
               {
-                "t": "Optional renewal: $10 per year",
+                "t": "Optional renewal: $9.90 per year",
                 "on": true
               }
             ],
