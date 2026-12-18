@@ -410,19 +410,19 @@
       "sections": [
         {
           "h": "See every file at a glance",
-          "p": "The full source list loads root files first, folders A to Z after them. The footer keeps the running file count and the total size, so the size of the job is visible before the build starts."
+          "p": "The source list shows the files in the root folder first, then the subfolders in alphabetical order. The status bar keeps showing the file count and total size, so you can see exactly how big the package will be before building."
         },
         {
           "h": "Set what runs after unpacking",
-          "p": "Pick the program to start, add parameters, a finish message, and preparation steps that run after extraction in the order you choose."
+          "p": "Pick the program to start, enter the command-line parameters and the finish message. The order of the preparation steps is freely configurable too, so everything runs exactly in the order you set."
         },
         {
           "h": "Choose where files go",
-          "p": "Unpack to Temp, a user folder, ProgramData or beside the package. Deleting the files after the run is a separate switch, so nothing disappears by accident."
+          "p": "Unpack to Temp, a user folder, the ProgramData folder or the package's own folder. Automatic deletion after the run is a separate switch, so the program stays in place if you want to launch it again later."
         },
         {
           "h": "Installer mode",
-          "p": "Add a wizard, a target folder, desktop and Start-menu shortcuts and an uninstall entry, or keep it a plain portable package. Same project, one switch."
+          "p": "Use the installer wizard with an optional target folder, desktop and Start-menu shortcuts and an uninstall entry – or stick with the simple portable package. Same project, one switch."
         },
         {
           "h": "Verify before you ship",
@@ -430,7 +430,7 @@
         },
         {
           "h": "Languages",
-          "p": "Twelve languages ship in the current build: German, English, Hungarian, Polish, French, Spanish, Portuguese, Italian, Czech, Romanian, Russian and Turkish. Each one is a single text file, so the next ones arrive with an update rather than a new build. The interface comes first, the help follows."
+          "p": "The program is currently available in twelve languages: Hungarian, English, German, Polish, French, Spanish, Portuguese, Italian, Czech, Romanian, Russian and Turkish. The language files are plain text files, so new translations get into updates quickly."
         }
       ],
       "closing": {
