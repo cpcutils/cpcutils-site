@@ -99,9 +99,9 @@
         "a": "Two separate things. The builder itself is signed with a Microsoft-trusted certificate, so Windows shows a verified publisher when you run the tool. A package you build is yours: we do not sign it. You can sign it yourself: the Build page takes a code-signing certificate from the Windows certificate store and adds a timestamp, and then Windows shows your name instead of Unknown publisher. Without a signature Windows shows the usual warning, and the package's own integrity check still catches any later modification."
       },
       {
-        "q": "What does the Pro edition add?",
+        "q": "What more does the Pro edition offer?",
         "product": "builder",
-        "a": "Installer mode, silent packages without a window, and no splash screen in the output. The free edition already builds complete packages, and you may use them without limits. The full matrix is on the Pricing page."
+        "a": "It unlocks installer mode and silent (windowless) run, and removes the splash screen shown when packages launch. The free edition already builds complete, fully usable packages without restrictions. The detailed comparison is on the Pricing page."
       },
       {
         "q": "How many languages does the interface have?",
@@ -772,8 +772,8 @@
             "a": "Download it from the download page - the free edition has every function. The PRO licence adds automatic updates, the Continuous channel and technical support."
           },
           {
-            "q": "What does the PRO licence add?",
-            "a": "The PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), and each tier grants the same PRO access: automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition."
+            "q": "What more does the PRO licence offer?",
+            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition; the PRO licence is a lifetime licence in three tiers ($9.90, $14.90, $19.90), and each tier grants the same access."
           }
         ]
       },

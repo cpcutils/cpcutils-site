@@ -99,9 +99,9 @@
         "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows ellenőrzött kiadót jelenít meg, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
       },
       {
-        "q": "Mit ad hozzá a Pro kiadás?",
+        "q": "Mivel tud többet a Pro kiadás?",
         "product": "builder",
-        "a": "Telepítő módot, ablak nélküli csendes csomagokat, és nincs indítóképernyő a kimenetben. Az ingyenes kiadás már így is teljes csomagokat készít, és korlátozás nélkül felhasználhatja őket. A teljes összehasonlító táblázat az Árak oldalon található."
+        "a": "Feloldja a telepítő módot és a csendes (ablak nélküli) futtatást, valamint eltávolítja a csomagok indulásakor megjelenő indítóképernyőt. Az ingyenes kiadás már önmagában is teljes értékű, korlátozás nélkül felhasználható csomagokat készít. A részletes összehasonlítás az Árak oldalon található."
       },
       {
         "q": "Hány nyelven érhető el a felület?",
@@ -805,8 +805,8 @@
             "a": "Töltse le a letöltési oldalról – az ingyenes kiadás minden funkciót tartalmaz. A PRO licenc automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
           },
           {
-            "q": "Mit ad hozzá a PRO licenc?",
-            "a": "A PRO licenc életre szóló licenc három szintben ($9.90, $14.90, $19.90), és mindhárom ugyanazt a PRO hozzáférést adja: automatikus frissítés, folyamatos frissítési csatorna és technikai támogatás. Minden funkció az ingyenes kiadásban is elérhető."
+            "q": "Mivel tud többet a PRO licenc?",
+            "a": "Automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad. Minden funkció az ingyenes kiadásban is elérhető; a PRO licenc életre szóló, három szintben ($9.90, $14.90, $19.90), és mindhárom ugyanazt a hozzáférést adja."
           }
         ]
       },
