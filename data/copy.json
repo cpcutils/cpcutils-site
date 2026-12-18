@@ -477,8 +477,8 @@
       "spotlight": {
         "h": "Repack an existing self-extracting exe",
         "p": "Drop in a finished exe and the program lists its contents without running it. Change what you need, then repack – you do not have to start from scratch.",
-        "img": "spot-unpack.png",
-        "alt": "Unpacking an existing package at 55% with the live log and a cancel button",
+        "img": "shot-builder-94.png",
+        "alt": "Repacking an existing package at 94% with the source list and build log",
         "link": {
           "label": "Free Download",
           "href": "/download"

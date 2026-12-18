@@ -77,8 +77,8 @@
   "spotlight": {
     "h": "Csomagoljon újra egy meglévő önkicsomagoló EXE-t",
     "p": "Húzzon be egy kész EXE-t, és a program futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd csomagolja újra – nem kell a nulláról kezdenie.",
-    "img": "spot-unpack.png",
-    "alt": "Meglévő csomag kicsomagolása 55%-nál, élő naplóval és megszakítás gombbal",
+    "img": "shot-builder-94.png",
+    "alt": "Meglévő csomag újracsomagolása 94%-nál, forráslista és készítési napló",
     "link": {
       "label": "Ingyenes letöltés",
       "href": "/download"
