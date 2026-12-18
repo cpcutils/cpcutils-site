@@ -587,16 +587,16 @@
       },
       "quicksearch": {
         "h": "Ctrl+Q – a Beacon",
-        "sub": "Egyetlen mező eszközökhöz, a Start menühöz, számításokhoz, beállításokhoz és a parancssorhoz – az a funkció, amelyet a leggyakrabban használunk.",
-        "p": "Nyomja meg a Ctrl+Q billentyűt bárhol, és a Beacon megnyílik az asztal felett, bármit is csinál éppen a launcher. Egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében. Gépeljen be néhány betűt, olvassa el az eredményt, nyomjon Entert.",
+        "sub": "Egyetlen keresőmező a programokhoz, a Start menüben, számításokhoz, beállításokhoz és parancsokhoz – a funkció, amelyet a leggyakrabban használunk.",
+        "p": "Nyomja meg a Ctrl+Q billentyűt bárhol, és a Beacon azonnal megnyílik az asztal felett – akkor is, ha a Launcher épp a háttérben fut. Egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében. Gépeljen be néhány betűt, válassza ki a találatot, és nyomjon Entert.",
         "items": [
-          "Az eszközei, a virtuális mappák és a Start menü alkalmazásai egyetlen rangsorolt listában – legfeljebb hat találat, plusz a webes sor.",
-          "A megjelenített nevet a Windows nyelve határozza meg, az angol fájlnév pedig álnévként marad meg: a szamitogep és a computer egyaránt megtalálja a Számítógép-kezelést.",
+          "Az eszközei, a virtuális mappák és a Start menü alkalmazásai egyetlen rangsorolt listában – legfeljebb hat találat, plusz a webes keresési sor.",
+          "A megjelenített nevet a Windows nyelve határozza meg, de az angol név is kereshető marad: a szamitogep és a computer egyaránt megtalálja a Számítógép-kezelést.",
           "Monogramos keresés: a tc megtalálja a Total Commandert, a hds a Hard Disk Sentinelt.",
-          "Írjon be egy számtani kifejezést, és az eredmény az első sorban jelenik meg – az Enter kimásolja a számot.",
+          "Beépített számológép: írjon be bármilyen számítást (pl. 150+80*3/2), az eredmény az első sorban jelenik meg – az Enter vágólapra másolja.",
           "Írjon > jelet a parancsmódhoz: 251 beépített sablon az Ön nyelvén, plusz a saját commands.txt fájlja.",
-          "Elérési utak, Beállítások oldalak és beépített eszközök: X:\\ vagy \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
-          "Az Enter futtat, a Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat."
+          "Elérési utak, Windows Beállítások és beépített eszközök: X:\\ vagy \\\\server\\share, windows update, cmd, regedit, diskmgmt.",
+          "Az Enter indít, a Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a tartalmazó mappát, a Ctrl+Shift+C pedig vágólapra másolja az elérési utat."
         ],
         "cards": [
           {
