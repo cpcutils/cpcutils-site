@@ -71,7 +71,7 @@
       {
         "q": "Mi az a 7-Zip SFX, és miért volt szükség a CPC 7z SFX Builderre?",
         "product": "builder",
-        "aHtml": "<p>Az SFX (Self-Extracting Archive) egy olyan önkicsomagoló EXE fájl, amely egyszerre tartalmazza a tömörített adatokat és a kibontáshoz szükséges programkódot. A célgépen nincs szükség 7-Zipre vagy más tömörítőprogramra: a fájl önmagától elindul, és elvégzi a kicsomagolást vagy a telepítést.</p><p>A gyári 7-Zip alapból csak egy nagyon egyszerű önkicsomagoló fájlt tud készíteni. Ha ennél többre van szükség (például telepítő varázslóra, parancsikonokra, rendszergazdai futtatásra vagy csendes telepítésre), ahhoz a 7-Zip nem ad grafikus felületet. Ezeket hagyományosan parancssorból, kézzel írt konfigurációs fájlokkal és a 7-Zip külön letölthető kiegészítő csomagjából származó SFX modulokkal kell összerakni, ami lassú és könnyen elrontható folyamat.</p><p>A CPC 7z SFX Builder ezt a hiányt pótolja. Nem csupán egy grafikus felület a 7-Zip fölé: saját SFX modult használ (a saját, javított buildünk az LZMA SDK 24.08-ból), amely közvetlenül beépül minden elkészült EXE fájlba, a telepítő módot pedig a csomagba fűzött saját varázsló valósítja meg. Együtt ezek adják azokat a funkciókat, amelyeket a gyári 7-Zip nem kínál:</p><ul><li><strong>Valódi telepítő mód:</strong> varázslóoldalak, asztali és Start menübeli parancsikonok, valamint szabályos eltávolítási bejegyzés a Windowsban.</li><li><strong>Pontos jogosultságkezelés és csendes mód:</strong> rendszergazdai (UAC) futtatás vagy teljesen ablak nélküli, felügyelet nélküli telepítés.</li><li><strong>Ellenőrizhető sértetlenség:</strong> beépített integritásvizsgálat és digitális aláírás támogatása, hogy a csomag biztosan sértetlenül érkezzen meg a célgépre.</li><li><strong>Függőségek nélkül:</strong> az elkészült EXE natív kód, így a célgépen sem .NET-re, sem más futtatókörnyezetre nincs szüksége.</li></ul>",
+        "aHtml": "<p>Az SFX (Self-Extracting Archive) egy olyan önkicsomagoló EXE fájl, amely egyszerre tartalmazza a tömörített adatokat és a kibontáshoz szükséges programkódot. A célgépen nincs szükség 7-Zipre vagy más tömörítőprogramra: a fájl önmagától elindul, és elvégzi a kicsomagolást vagy a telepítést.</p><p>A gyári 7-Zip alapból csak egy nagyon egyszerű önkicsomagoló fájlt tud készíteni. Ennél többre – például telepítővarázslóra, parancsikonokra, rendszergazdai futtatásra vagy csendes telepítésre – a 7-Zip már nem ad grafikus felületet. Ezeket hagyományosan parancssorból, kézzel írt konfigurációs fájlokkal és a 7-Zip külön letölthető kiegészítő csomagjából származó SFX modulokkal kell összerakni, ami lassú és könnyen elrontható folyamat.</p><p>A CPC 7z SFX Builder ezt a hiányt pótolja. Nem csupán egy grafikus felület a 7-Zip fölé: saját SFX modult használ (az LZMA SDK 24.08-ból készített saját, javított változatunkat), amely közvetlenül beépül minden elkészült EXE fájlba, a telepítő módot pedig a csomagba épített saját varázsló valósítja meg. Együtt ezek adják azokat a funkciókat, amelyeket a gyári 7-Zip nem kínál:</p><ul><li><strong>Valódi telepítő mód:</strong> varázslóoldalak, asztali és Start menübeli parancsikonok, valamint szabályos eltávolítási bejegyzés a Windowsban.</li><li><strong>Pontos jogosultságkezelés és csendes mód:</strong> rendszergazdai (UAC) futtatás vagy teljesen ablak nélküli, felügyelet nélküli telepítés.</li><li><strong>Ellenőrizhető sértetlenség:</strong> beépített integritásvizsgálat és digitális aláírás támogatása, hogy a csomag biztosan sértetlenül érkezzen meg a célgépre.</li><li><strong>Függőségek nélkül:</strong> az elkészült EXE natív kód, így a célgépen sem .NET-re, sem más futtatókörnyezetre nincs szüksége.</li></ul>",
         "anchor": "sfx"
       },
       {
@@ -86,17 +86,17 @@
       {
         "q": "Milyen forrásokat használhatok?",
         "product": "builder",
-        "a": "Egy mappát vagy egy meglévő archívumot. A 7z, zip, rar, tar, cab és iso mind támogatott, és az archívum tartalmát úgy adja hozzá, hogy a már tömörített részeket nem tömöríti újra."
+        "a": "Egy mappát vagy egy meglévő archívumot. A program támogatja a 7z, ZIP, RAR, TAR, CAB és ISO formátumokat, és az archívum tartalmát úgy adja hozzá, hogy a már tömörített fájlokat nem tömöríti újra."
       },
       {
         "q": "Ellenőrizhetem a csomagot a kiadás előtt?",
         "product": "builder",
-        "a": "Igen. Az Ellenőrzés oldal külön-külön jelenti a konfigurációt, a tartalmat és az integritást, és csak akkor ír ki „Megfelelt” (Passed) állapotot, ha minden sor zöld."
+        "a": "Igen. Az Ellenőrzés oldal külön-külön vizsgálja a konfigurációt, a tartalmat és az integritást, és csak akkor jelez „Megfelelt” állapotot, ha minden sor zöld."
       },
       {
         "q": "Figyelmeztetni fogja a Windows a felhasználót?",
         "product": "builder",
-        "a": "Két külön dolog. Maga a builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows ellenőrzött kiadót jelenít meg, amikor az eszközt futtatja. A csomag, amit Ön készít, az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal kódaláíró tanúsítványt vesz át a Windows tanúsítványtárából, és időbélyeget ad hozzá, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
+        "a": "Ez két külön kérdés. Maga a Builder egy Microsoft által megbízhatónak tartott tanúsítvánnyal van aláírva, így a Windows ellenőrzött kiadót jelenít meg a program indításakor. Az Ön által készített csomag viszont az Öné: mi nem írjuk alá. Ön maga is aláírhatja: a Készítés oldal képes használni a Windows tanúsítványtárában lévő kódaláíró tanúsítványát, és időbélyeggel is ellátja a fájlt, így a Windows az Ön nevét mutatja az „Ismeretlen kiadó” helyett. Aláírás nélkül a Windows a szokásos figyelmeztetést jeleníti meg, a csomag saját integritás-ellenőrzése pedig továbbra is észleli az utólagos módosításokat."
       },
       {
         "q": "Mivel tud többet a Pro kiadás?",
@@ -110,7 +110,7 @@
       {
         "q": "A 7-Zip saját SFX modulját használja?",
         "product": "builder",
-        "a": "Nem. A minden csomagban lévő kicsomagoló a mi saját, az LZMA SDK 24.08-ból készült változatunk, saját javításainkkal: márkázott indítóképernyő hosszú kicsomagolások alatt, közérthető hibaüzenetek a nyers Win32 hibakódok helyett, és a mi ikonunk, ha Ön nem választ másikat. Az SDK közkincs (public domain), így nem harmadik fél modulja dönti el, hogy a csomagjai mikor kapnak javítást."
+        "a": "Nem. A csomagokba beépülő kicsomagoló a saját, LZMA SDK 24.08-ból készített változatunk, saját javításainkkal: saját arculatú indítóképernyő hosszabb kicsomagolások alatt, közérthető hibaüzenetek a nyers Win32 hibakódok helyett, valamint alapértelmezett ikon, ha Ön nem választ sajátot. Az SDK közkincs (public domain), így nem harmadik fél modulja dönti el, hogy a csomagjai mikor kapnak javítást."
       },
       {
         "q": "Mennyibe kerülnek a licencek?",

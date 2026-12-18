@@ -405,7 +405,7 @@ function productPage(id) {
     </div></section>` : '';
 
   const faqData = c.faq || (id === 'sfx-builder'
-    ? { h: HU ? 'Kérdések a builderről' : 'Questions about the builder',
+    ? { h: HU ? 'Gyakori kérdések a Builderről' : 'Questions about the builder',
         items: (copy.faq && Array.isArray(copy.faq.items) ? copy.faq.items.filter(f => f.product === 'builder') : []) }
     : null);
   const faqBlock = faqData ? `<section class="section" id="faq"><div class="wrap">
