@@ -443,8 +443,8 @@
         }
       },
       "cta": {
-        "h": "Készítse el első csomagját még ma",
-        "p": "Nincs fiók, nincs e-mail. A letöltés mindig a legfrissebb kiadásra mutat.",
+        "h": "Készítse el az első csomagját percek alatt",
+        "p": "Regisztráció és e-mail-cím nélkül letölthető. Az ingyenes kiadás korlátozás nélkül használható – Pro licencre bármikor válthat.",
         "actions": [
           {
             "label": "Ingyenes letöltés",
