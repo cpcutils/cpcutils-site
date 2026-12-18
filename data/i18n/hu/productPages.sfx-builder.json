@@ -9,7 +9,7 @@
   "sections": [
     {
       "h": "Minden fájl egyetlen pillantásra",
-      "p": "A forráslista először a gyökérmappa fájljait, majd ábécérendben az almappákat mutatja. Az állapotsor folyamatosan jelzi a fájlszámot és a teljes méretet, így már a csomagolás előtt pontosan látható, mekkora csomag készül."
+      "p": "A forráslista először a gyökérmappa fájljait, majd ábécérendben az almappákat mutatja; néhány betű begépelésével több ezer fájl között is azonnal megtalálható az indító EXE. Az állapotsor folyamatosan jelzi a fájlszámot és a teljes méretet."
     },
     {
       "h": "Állítsa be, mi fusson kicsomagolás után",
@@ -25,7 +25,7 @@
     },
     {
       "h": "Ellenőrzés kiadás előtt",
-      "p": "A csomagok konfigurációs aláírással és tartalmi ellenőrzőösszeggel (hash) is elláthatók. A beépített Ellenőrzés oldal kiadás előtt külön-külön vizsgálja a beállításokat, a tartalmat és az integritást."
+      "p": "A csomagok konfigurációs aláírással és tartalmi ellenőrzőösszeggel (hash) is elláthatók. A beépített Ellenőrzés oldal kiadás előtt külön-külön vizsgálja a beállításokat, a tartalmat és az integritást – és azonnal jelzi, ha az EXE-t utólag módosították."
     },
     {
       "h": "Nyelvek",
@@ -70,36 +70,6 @@
       {
         "h": "Csomagolás és ellenőrzés",
         "p": "Egyetlen kattintás elkészíti az EXE-t. Az Ellenőrzés oldal csak akkor vált zöldre, ha a konfiguráció, a tartalom és az integritás egyaránt megfelelt."
-      }
-    ]
-  },
-  "features": {
-    "h2": "Olyan csomagokhoz készült, amelyeknek más gépén kell működniük",
-    "sub": "Azok a részletek, amelyek eldöntik, hogy egy csomag megállja-e a helyét az ügyfélnél.",
-    "items": [
-      {
-        "h": "Találjon meg egy fájlt több ezer közül",
-        "p": "Gépeljen be néhány betűt, és a kijelölés az első egyező névre ugrik – nem kell több ezer DLL-en át görgetni az indítóprogram megtalálásához."
-      },
-      {
-        "h": "A fő exe mindig elöl marad",
-        "p": "Előbb a gyökérmappában lévő fájlok jelennek meg, utána a mappák A-tól Z-ig. Nem kell tovább görgetni a DLL-eken át az indítóprogramért."
-      },
-      {
-        "h": "Ön dönti el, hová kerülnek a fájlok",
-        "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A takarítás külön kapcsoló, így véletlenül semmi sem tűnik el."
-      },
-      {
-        "h": "A telepítési lépések sorrendben futnak",
-        "p": "Az előtelepítési bejegyzések a kicsomagolás után és a főprogram előtt futnak le, balról jobbra, pontosan abban a sorrendben, ahogyan felsorolja őket."
-      },
-      {
-        "h": "Egyetlen kapcsoló teszi telepítővé",
-        "p": "Kapcsolja be a telepítő módot, és ugyanaz a projekt varázslót, parancsikonokat és eltávolítási bejegyzést kap. Kapcsolja ki, és ismét hordozható exe lesz."
-      },
-      {
-        "h": "Ellenőrzés kiadás előtt",
-        "p": "Minden csomag hordoz konfigurációs aláírást és tartalom-hasht. Ha utólag módosítja az exe-t, az Ellenőrzés oldal észreveszi."
       }
     ]
   },
