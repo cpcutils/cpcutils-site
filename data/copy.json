@@ -38,7 +38,7 @@
   },
   "umbrella": {
     "h2": "Two tools today, one rule for all of them",
-    "p": "Each program does one job and ships as a single portable exe: nothing to install, settings next to it, no account. More tools are in the works."
+    "p": "Each program solves one specific task and ships as a single portable exe: nothing to install, its settings are kept in its own folder, and no registration is required. More tools are in the works."
   },
   "productCard": {
     "learnMore": "Learn more",
