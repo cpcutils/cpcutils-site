@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 07:38:15",
+  "generated": "2026-12-18 07:42:11",
   "products": [
     {
       "id": "sfx-builder",
@@ -11,34 +11,6 @@
           "build": 844,
           "size": 2185728,
           "sha": "077dd1149e2eeb26610620d897039ab6a911072dfac2d874b2e3adea72196e6e"
-        },
-        {
-          "date": "2026-12-18",
-          "version": "1.0.8.43",
-          "build": 843,
-          "size": 2185728,
-          "sha": "65af76dacfaa6e45c2c69fb8853095a6d53140aeb9c6cc076d1f4629cb7d6130"
-        },
-        {
-          "date": "2026-12-18",
-          "version": "1.0.8.42",
-          "build": 842,
-          "size": 2185728,
-          "sha": "6ea0f604833af51ae20fe7ab023fc160bef9f262101122f3d8a0f8a075c59242"
-        },
-        {
-          "date": "2026-12-18",
-          "version": "1.0.8.41",
-          "build": 841,
-          "size": 2185216,
-          "sha": "8fff905a4b5b7e35bf55040399c54e23ba8cf3449f5ae05155e0e55a3fc9b263"
-        },
-        {
-          "date": "2026-12-18",
-          "version": "1.0.8.40",
-          "build": 840,
-          "size": 2183168,
-          "sha": "6bb60adeeec76abcff899a9edafb67f3c084c573333fcf10628cd5d9ee1e63bb"
         },
         {
           "date": "2026-12-17",
@@ -53,41 +25,6 @@
           "build": 838,
           "size": 2182144,
           "sha": "f9eba02678b9d18daf57f241a9deb89b3f836fae0609f2ce27efcfd83b5a33f0"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.37",
-          "build": 837,
-          "size": 2181632,
-          "sha": "69e262af9791cc7c0d912e87e3cb43f9b4195d6ad16e09688efb3dd74fc922ff"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.36",
-          "build": 836,
-          "size": 2181120,
-          "sha": "37c4df5723df49228bc6313556a6c9fb042cd5eb7baadcd91e664b94d964b119"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.35",
-          "build": 835,
-          "size": 2181120,
-          "sha": "6683ed65eae88f8745e51d7dd478e6616e5ed8c77f7f39a4cc8179f125713432"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.34",
-          "build": 834,
-          "size": 2181120,
-          "sha": "ae1c827b9bcfe784c71b75d146dc5233a7726b5aa672fbb1cfba5b99ee8bdebf"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.33",
-          "build": 833,
-          "size": 2180096,
-          "sha": "4ccca1b662fee6ff27051f0f5d5e2fc121d865f91a6d4536d7b250673c211260"
         }
       ]
     },
@@ -115,69 +52,6 @@
           "build": 843,
           "size": 1350656,
           "sha": "1e9bf58648844c11641778634d6664703cc991aa110eab804ba753530c33a963"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.42",
-          "build": 842,
-          "size": 1350656,
-          "sha": "63f2c9b0f61a068ff02b23941d983453e0d2815523019e35250cc0556f276324"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.41",
-          "build": 841,
-          "size": 1350656,
-          "sha": "e2dbc161be43a61aee96b9520779b25d1a784cf1e1b2f5716ae1a7cea602be8a"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.40",
-          "build": 840,
-          "size": 1350656,
-          "sha": "7a246d3e6d8e29e5f2382d2057b2d7c25c49f191c9f5d001f58726026fc1d845"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.39",
-          "build": 839,
-          "size": 1351168,
-          "sha": "9e2b379e4f45c3d5517c9118ccda550d34ca05578e1c6f8f700b42c6077d55ee"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.38",
-          "build": 838,
-          "size": 1350656,
-          "sha": "db71f426efc2fa5d1e2462ac53f2095d27ef0e4155a4bf7191130f6e005f54b4"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.37",
-          "build": 837,
-          "size": 1350656,
-          "sha": "c827388498af7d92a8f31bd78332e185489d15889c437f3bc9ad9af7df438d55"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.36",
-          "build": 836,
-          "size": 1350144,
-          "sha": "7b73c80858e5cd1e5e4f42d5c3eae2a25c0ad444191d4c931d613eace00982c4"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.35",
-          "build": 835,
-          "size": 1350144,
-          "sha": "577ea0373f4b0aed151f79cbcab8c3ac09ce18bd650615205a559d743b7b31ce"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.34",
-          "build": 834,
-          "size": 1349632,
-          "sha": "1b032d9455791e0e367843b446355475200f0e09b388e376a22d50c93a928162"
         }
       ]
     }
