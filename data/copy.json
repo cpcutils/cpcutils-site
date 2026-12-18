@@ -458,19 +458,19 @@
       },
       "steps": {
         "h2": "From folder to finished exe",
-        "sub": "No scripts, no configuration files, no second tool.",
+        "sub": "No scripts, no configuration files, no separate utility.",
         "items": [
           {
-            "h": "Point it at your source",
-            "p": "Pick a folder or an existing archive. The whole file list appears, root files first, with a live match count."
+            "h": "Choose your source",
+            "p": "Give a folder or an existing archive. The program loads the whole file list right away – root folder files first – with a running file count."
           },
           {
             "h": "Say what happens next",
-            "p": "Choose the program to start, where it unpacks, and any setup steps that run before it, in the order you set."
+            "p": "Choose the program to start, the extraction target folder, and the preparation steps that run before it – in exactly the order you set."
           },
           {
-            "h": "Build and check",
-            "p": "One click produces the exe. The Check page turns green only when the config, the content and the integrity check all pass."
+            "h": "Pack and check",
+            "p": "One click produces the exe. The Check page turns green only when the config, the content and the integrity all pass."
           }
         ]
       },
