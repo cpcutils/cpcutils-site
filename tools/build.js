@@ -568,6 +568,8 @@ const write = (f, s) => {
   if (HU && !/\.html$/.test(f)) return;
   if (HU && (f.startsWith('legal/') || f.startsWith('docs/'))) return;
   if (/\.html$/.test(f)) s = localizePage(s, f);
+  // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
+  if (/\.html$/.test(f)) s = s.split('\u2014').join('\u2013');
   const outF = HU ? path.join('hu', f) : f;
   fs.mkdirSync(path.dirname(path.join(OUT, outF)), { recursive: true });
   fs.writeFileSync(path.join(OUT, outF), s, 'utf8');
