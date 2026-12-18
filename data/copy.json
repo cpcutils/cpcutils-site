@@ -639,44 +639,44 @@
         ]
       },
       "faq": {
-        "h": "Questions about the launcher",
+        "h": "Questions about the Launcher",
         "items": [
           {
             "q": "Is it free?",
-            "a": "Yes, and not as a demo: every function is in the free edition, including WinPE. The PRO licence is a one-time $9.90 lifetime licence that adds automatic updates, the Continuous update channel and technical support."
+            "a": "Yes, and not as a demo: every function is available in the free edition, including WinPE support. The PRO licence is $9.90, one-time, lifetime – it adds automatic updates, the Continuous update channel and technical support."
           },
           {
             "q": "What is the Beacon?",
-            "aHtml": "<p>The Beacon quick search can be brought up at any time with Ctrl+Q, over any window. Among the results you will find your own collection – your profile, or a dragged-in folder with your favourite shortcuts – as well as the Windows Start menu. It can instantly reach applications, web search, Windows settings or system commands, and doubles as a calculator. It is especially useful for developers and advanced users: it supports command-line (PowerShell, batch) and system commands.</p><p>Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading &gt; it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path.</p>",
-            "a": "The Ctrl+Q quick search window. Press Ctrl+Q anywhere: it searches your tool list, virtual folders and the Windows Start menu at once, doubles as a calculator, opens paths and Settings pages, and with a leading > it lists 251 built-in command templates. Shift+Enter runs as administrator, Ctrl+Enter opens the folder, Ctrl+Shift+C copies the target path."
+            "aHtml": "<p>The Beacon is the Launcher's built-in quick search, which can be brought up over any window with Ctrl+Q. It searches your own profile, virtual folders and the Windows Start menu at once, also works as a calculator, opens paths and Windows Settings pages, and with a &gt; prefix reaches 251 built-in command templates (PowerShell, batch, system commands). Shift+Enter runs it as administrator, Ctrl+Enter opens the containing folder, and Ctrl+Shift+C copies the path to the clipboard.</p>",
+            "a": "The Beacon is the Launcher's built-in quick search, which can be brought up over any window with Ctrl+Q. It searches your own profile, virtual folders and the Windows Start menu at once, also works as a calculator, opens paths and Windows Settings pages, and with a > prefix reaches 251 built-in command templates (PowerShell, batch, system commands). Shift+Enter runs it as administrator, Ctrl+Enter opens the containing folder, and Ctrl+Shift+C copies the path to the clipboard."
           },
           {
             "q": "How is it different from other launchers?",
-            "a": "It is not built from plugins, and there is nothing you have to configure separately: a single EXE, a single profile (.ini), every element editable by hand — and the same profile runs in Windows and WinPE. If you prefer to launch by typing, there is the Beacon (Ctrl+Q)."
+            "a": "It is not built from plugins, and there is nothing you have to configure separately: a single EXE, a single hand-editable .ini profile that runs the same way in Windows and WinPE. And if you prefer to launch by typing, the Beacon (Ctrl+Q) is there for that."
           },
           {
             "q": "Does it replace MInstAll?",
-            "a": "It reads and writes the same profile format, so your existing collection opens as it is. It is an independent program, a launcher rather than an installer."
+            "a": "It reads and writes the same profile format, so your existing collection opens unchanged. It is a standalone launcher, not an installer."
           },
           {
             "q": "Does it run in WinPE?",
-            "a": "Yes, with the same profile. Autorun items start with the shell; settings that only make sense in Windows, such as starting with the system, are disabled in PE."
+            "a": "Yes, with the same profile. Autorun items start together with the shell; settings that only make sense in Windows – such as starting with the system – are disabled in WinPE."
           },
           {
             "q": "Do I have to rebuild my tool collection?",
-            "a": "No. Load your existing profile and it appears grouped as before. Fields the launcher does not use are preserved when it saves."
+            "a": "No. Just load your existing profile and it appears grouped as before. Fields the Launcher does not use are preserved untouched when it saves."
           },
           {
             "q": "What happens if a tool goes missing?",
-            "a": "The item stays in the list marked as not found, with its path in the info bar. A broken external drive is visible before a client sits down."
+            "a": "The item stays in the list marked as not found, and its expected path appears in the info bar. That way it is immediately visible if an external drive is not connected or is faulty."
           },
           {
             "q": "How do I get it?",
-            "a": "Download it from the download page - the free edition has every function. The PRO licence adds automatic updates, the Continuous channel and technical support."
+            "a": "Download it directly from the download page – the free edition is usable without registration, with full functionality. If you later want to switch to a PRO licence, the key can be entered at any time."
           },
           {
             "q": "What more does the PRO licence offer?",
-            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function is already available in the free edition; the PRO licence is a one-time $9.90 lifetime licence."
+            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function of the program is available in the free edition too; the PRO licence is $9.90, one-time and lifetime."
           }
         ]
       },
