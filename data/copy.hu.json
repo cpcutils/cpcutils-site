@@ -587,7 +587,7 @@
       },
       "quicksearch": {
         "h": "Ctrl+Q – a Beacon",
-        "sub": "Egyetlen keresőmező a programokhoz, a Start menüben, számításokhoz, beállításokhoz és parancsokhoz – a funkció, amelyet a leggyakrabban használunk.",
+        "sub": "Egyetlen keresőmező a saját programlistához, a Start menühöz, a Windows beállításaihoz, számításokhoz és parancsokhoz – a leggyakrabban használt funkció.",
         "p": "Nyomja meg a Ctrl+Q billentyűt bárhol, és a Beacon azonnal megnyílik az asztal felett – akkor is, ha a Launcher épp a háttérben fut. Egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében. Gépeljen be néhány betűt, válassza ki a találatot, és nyomjon Entert.",
         "items": [
           "Az eszközei, a virtuális mappák és a Start menü alkalmazásai egyetlen rangsorolt listában – legfeljebb hat találat, plusz a webes keresési sor.",
