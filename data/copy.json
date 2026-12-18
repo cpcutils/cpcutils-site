@@ -410,7 +410,7 @@
       "sections": [
         {
           "h": "See every file at a glance",
-          "p": "The source list shows the files in the root folder first, then the subfolders in alphabetical order. The status bar keeps showing the file count and total size, so you can see exactly how big the package will be before building."
+          "p": "The source list shows the files in the root folder first, then the subfolders in alphabetical order; typing a few letters finds the launcher EXE instantly among thousands of files. The status bar keeps showing the file count and total size."
         },
         {
           "h": "Set what runs after unpacking",
@@ -426,7 +426,7 @@
         },
         {
           "h": "Verify before you ship",
-          "p": "Every package can carry a config signature and a content hash, and the Check page reports config, content and integrity separately."
+          "p": "Every package can carry a config signature and a content hash, and the Check page reports config, content and integrity separately – and flags immediately if the EXE was modified afterwards."
         },
         {
           "h": "Languages",
@@ -471,36 +471,6 @@
           {
             "h": "Pack and check",
             "p": "One click produces the exe. The Check page turns green only when the config, the content and the integrity all pass."
-          }
-        ]
-      },
-      "features": {
-        "h2": "Built for packages that have to work on someone else's machine",
-        "sub": "The details that decide whether a package survives a customer site.",
-        "items": [
-          {
-            "h": "Find one file among thousands",
-            "p": "Type a few letters and the selection jumps to the first matching name — no scrolling past thousands of DLLs to find the launcher."
-          },
-          {
-            "h": "Your main exe stays on top",
-            "p": "Root files appear first, then folders A to Z. You stop scrolling past DLLs to find the launcher."
-          },
-          {
-            "h": "You control where files land",
-            "p": "Unpack to Temp, a user folder, ProgramData, or beside the package. Cleanup is a separate switch, so nothing vanishes by accident."
-          },
-          {
-            "h": "Run setup steps in order",
-            "p": "Pre-install entries run after extraction and before the main program, left to right, in exactly the order you list them."
-          },
-          {
-            "h": "One switch makes it an installer",
-            "p": "Turn installer mode on and the same project gets a wizard, shortcuts and an uninstall entry. Turn it off and it is a portable exe again."
-          },
-          {
-            "h": "Check before you ship",
-            "p": "Every package carries a config signature and a content hash. Change the exe afterwards and the Check page catches it."
           }
         ]
       },
