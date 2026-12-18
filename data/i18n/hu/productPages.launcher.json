@@ -108,7 +108,7 @@
   },
   "features": {
     "h": "Részletek, amelyek naponta számítanak",
-    "sub": "Apróságok, amelyek eldöntik, hogy egy programindító megállja-e a helyét a mindennapi munkában.",
+    "sub": "Apróságok, amelyek eldöntik, hogy egy gyorsindító megállja-e a helyét a mindennapi munkában.",
     "items": [
       {
         "h": "Nem áll az útjában",
@@ -146,7 +146,7 @@
       },
       {
         "q": "Kiváltja a MInstAllt?",
-        "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye változatlanul megnyílik. Önálló programindító (Launcher), nem telepítő."
+        "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye változatlanul megnyílik. Önálló gyorsindító (Launcher), nem telepítő."
       },
       {
         "q": "Fut WinPE-ben?",
