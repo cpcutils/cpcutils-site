@@ -539,9 +539,9 @@
     "launcher": {
       "title": "CPC MInst Launcher – egyetlen eszközlista Windowsra és WinPE-re",
       "h1": "CPC MInst Launcher",
-      "lead": "Eszközlista egy szervizasztalra: csoportosított, kereshető, egy kattintással indítható, ugyanaz a profil Windowsban és WinPE-ben. Nincs telepítő, nincs futtatókörnyezet, nincs plugin – a lista egyetlen profilból áll.",
+      "lead": "Gyors, átlátható programindító Windowsra és WinPE-re: csoportosított indítólista és azonnali Ctrl+Q-s gyorskereső egyetlen ablakban. Elég behúznia a programokat, mappákat vagy parancsikonokat a felületre – amit itt összerendez, az rögtön elérhető egérrel és billentyűzetről is. Ugyanazzal a profillal fut mindkét környezetben, telepítés és külső függőségek nélkül.",
       "secondary": {
-        "label": "A builder megtekintése",
+        "label": "A Builder megtekintése",
         "href": "/sfx-builder"
       },
       "heroShot": {
