@@ -577,7 +577,7 @@
         "img": "launcher-dock.webp",
         "alt": "The launcher docked at the right edge of the desktop: groups and tools, with the selected item's size and path in the info bar",
         "h": "Two keystrokes instead of a scroll",
-        "p": "Filtering happens on the list you already have — no second window, no indexing, no Enter. Type a few letters: the list narrows as you type, and the info bar shows the selected tool's size, path and OS.",
+        "p": "Filtering happens directly on the open list – no indexing, no need to press Enter. Just type a few letters: the list narrows instantly, and the info bar shows the selected tool's size, path and supported system.",
         "link": {
           "label": "See the pricing",
           "href": "/buy"
@@ -619,24 +619,24 @@
         "docs": { "label": "Beacon in the docs", "href": "/docs/launcher/en/04-search.html" }
       },
       "features": {
-        "h": "The parts you use every day",
-        "sub": "Small things that decide whether a launcher survives a working day.",
+        "h": "Details that matter every day",
+        "sub": "Small things that decide whether a launcher holds up in everyday work.",
         "items": [
           {
             "h": "Stays out of your way",
-            "p": "After launching it can live in the tray, or snap to the right edge as a narrow tool strip that follows the taskbar."
+            "p": "After launching it can stay in the notification area, or dock to the right edge of the screen as a narrow strip that follows the taskbar."
           },
           {
-            "h": "Keyboard first",
+            "h": "Fast keyboard control",
             "p": "F10 runs, F2 edits, F3 opens the side bar, Del removes, and the arrow keys move an item inside its group."
           },
           {
-            "h": "Not found is still visible",
-            "p": "An item whose file is missing stays in the list, marked, with the expected path in the info bar."
+            "h": "Missing files stay visible",
+            "p": "If an item's file is missing, it stays in the list, marked, and its expected path appears in the info bar."
           },
           {
             "h": "One portable exe",
-            "p": "About 1.3 MB, settings live next to it, no .NET and no runtime to install."
+            "p": "Only about 1.3 MB, it stores its settings in its own folder, and needs neither .NET nor any other runtime."
           }
         ]
       },
