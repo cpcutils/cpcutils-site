@@ -1,10 +1,38 @@
 {
-  "generated": "2026-12-17 17:44:07",
+  "generated": "2026-12-18 07:36:38",
   "products": [
     {
       "id": "sfx-builder",
       "name": "CPC 7z SFX Builder",
       "releases": [
+        {
+          "date": "2026-12-18",
+          "version": "1.0.8.43",
+          "build": 843,
+          "size": 2185728,
+          "sha": "65af76dacfaa6e45c2c69fb8853095a6d53140aeb9c6cc076d1f4629cb7d6130"
+        },
+        {
+          "date": "2026-12-18",
+          "version": "1.0.8.42",
+          "build": 842,
+          "size": 2185728,
+          "sha": "6ea0f604833af51ae20fe7ab023fc160bef9f262101122f3d8a0f8a075c59242"
+        },
+        {
+          "date": "2026-12-18",
+          "version": "1.0.8.41",
+          "build": 841,
+          "size": 2185216,
+          "sha": "8fff905a4b5b7e35bf55040399c54e23ba8cf3449f5ae05155e0e55a3fc9b263"
+        },
+        {
+          "date": "2026-12-18",
+          "version": "1.0.8.40",
+          "build": 840,
+          "size": 2183168,
+          "sha": "6bb60adeeec76abcff899a9edafb67f3c084c573333fcf10628cd5d9ee1e63bb"
+        },
         {
           "date": "2026-12-17",
           "version": "1.0.8.39",
@@ -60,34 +88,6 @@
           "build": 832,
           "size": 2180096,
           "sha": "436c4893ccb271ce399b821404f8762db025b39f034c6b21689561a024846c84"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.31",
-          "build": 831,
-          "size": 2180096,
-          "sha": "dfaafdfe663ffe1ba6685a30ef70383eeb065cf15aa0a64c260aea64c7bb84b1"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.30",
-          "build": 830,
-          "size": 2180096,
-          "sha": "ad5f71d0caf0c66dc02f3f5578ed7340f0e82b8f3fb18b422b8cb47ad4bed53f"
-        },
-        {
-          "date": "2026-11-28",
-          "version": "1.0.8.29",
-          "build": 829,
-          "size": 2179072,
-          "sha": "ca6f1c9330995b0dcd09a76cad96fd32c27230874c1d40885811850500fe669c"
-        },
-        {
-          "date": "2026-11-26",
-          "version": "1.0.8.28",
-          "build": 828,
-          "size": 2172416,
-          "sha": "bcda3082c00217efa552e5c81a028e3fb9d0fcc289c19561791af28c203e2f2d"
         }
       ]
     },
@@ -95,6 +95,13 @@
       "id": "launcher",
       "name": "CPC MInst Launcher",
       "releases": [
+        {
+          "date": "2026-12-18",
+          "version": "1.0.8.45",
+          "build": 845,
+          "size": 1350656,
+          "sha": "268c04f697baf40176cce6eeae9f189bb0246287f08e4b815a8aa5c40fba1d05"
+        },
         {
           "date": "2026-12-17",
           "version": "1.0.8.44",
@@ -171,13 +178,6 @@
           "build": 834,
           "size": 1349632,
           "sha": "1b032d9455791e0e367843b446355475200f0e09b388e376a22d50c93a928162"
-        },
-        {
-          "date": "2026-12-16",
-          "version": "1.0.8.33",
-          "build": 833,
-          "size": 1349632,
-          "sha": "8ebcee1c008c265219d626377331a2da9a4ba8b73a50652aeedb08929ced20ac"
         }
       ]
     }
