@@ -81,7 +81,7 @@
       },
       {
         "q": "Do I need .NET or an installation?",
-        "a": "No. It is one portable exe that talks to the Windows API directly. Copy it to an external drive, a network share or a WinPE image and run it."
+        "a": "No. The program is a single portable, native EXE that uses the Windows API directly. Copy it to an external drive, a network share or a WinPE image and run it immediately."
       },
       {
         "q": "Which sources can I use?",
