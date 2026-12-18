@@ -150,7 +150,7 @@
       },
       {
         "q": "Fut WinPE-ben?",
-        "a": "Igen, ugyanazzal a profillal. Az automatikusan induló elemek a shell-lel együtt indulnak; a csak Windowsban értelmes beállítások – például a rendszerrel való indítás – WinPE-ben le vannak tiltva."
+        "a": "Igen, ugyanazzal a profillal. Az automatikusan induló elemek a shell-lel együtt indulnak; a csak a telepített Windowsban használható beállítások – például a rendszerrel való indítás – WinPE-ben le vannak tiltva."
       },
       {
         "q": "Újra kell építenem az eszközgyűjteményemet?",

@@ -660,7 +660,7 @@
           },
           {
             "q": "Does it run in WinPE?",
-            "a": "Yes, with the same profile. Autorun items start together with the shell; settings that only make sense in Windows – such as starting with the system – are disabled in WinPE."
+            "a": "Yes, with the same profile. Autorun items start together with the shell; settings that are only usable in an installed Windows – such as starting with the system – are disabled in WinPE."
           },
           {
             "q": "Do I have to rebuild my tool collection?",
