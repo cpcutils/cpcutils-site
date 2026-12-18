@@ -42,7 +42,7 @@
       "long": [
         "Minden hordozható segédprogramja egyetlen csoportosított, gyorsan kereshető listába kerül: lemezkezelők, diagnosztika, mentés és visszaállítás, jelszó-visszaállítók, fájlkezelők. Elég néhány betűt begépelni, egy Enter, és a program már indul is.",
         "A profilokat egyszerű, MInstAll formátumú .ini fájlokban tárolja, így a meglévő menüje gond nélkül tovább használható: szerkeszthető Jegyzettömbben, tárolható külső meghajtón, és szabadon áthelyezhető másik gépre.",
-        "A program asztali és Start menübeli parancsikonokat is létrehoz – WinPE alatt is –, a tálcaikonja pedig megvárja a Windows felület (shell) betöltődését, így akkor is megbízhatóan megjelenik, ha a rendszer lassabban áll fel. Egyetlen natív 64 bites EXE, futtatókörnyezet nélkül, 12 felületi nyelven."
+        "A program asztali és Start menübeli parancsikonokat is létrehoz – WinPE alatt is –, a tálcaikonja pedig megvárja a Windows asztal betöltődését, így akkor is megbízhatóan megjelenik, ha a rendszer lassabban áll fel. Egyetlen natív 64 bites EXE, futtatókörnyezet nélkül, 12 felületi nyelven."
       ],
       "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $",
       "status": "available",
