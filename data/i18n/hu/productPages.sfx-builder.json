@@ -56,20 +56,20 @@
     ]
   },
   "steps": {
-    "h2": "A mappától a kész exe-ig",
-    "sub": "Nincs szkript, nincs konfigurációs fájl, nincs második eszköz.",
+    "h2": "A mappától a kész EXE-ig",
+    "sub": "Nincs szkript, nincs konfigurációs fájl, nincs szükség külön segédprogramra.",
     "items": [
       {
-        "h": "Mutasson rá a forrásra",
-        "p": "Válasszon egy mappát vagy egy meglévő archívumot. Megjelenik a teljes fájllista, előbb a gyökérmappában lévő fájlok, élő találatszámmal."
+        "h": "Válassza ki a forrást",
+        "p": "Adjon meg egy mappát vagy egy meglévő archívumot. A program azonnal betölti a teljes fájllistát – először a gyökérmappa fájljait –, folyamatosan frissülő fájlszámmal."
       },
       {
         "h": "Adja meg, mi történjen ezután",
-        "p": "Válassza ki az indítandó programot, hogy hová csomagoljon ki, és azokat a telepítési lépéseket, amelyek előtte futnak le, az Ön által megadott sorrendben."
+        "p": "Válassza ki az indítandó programot, a kicsomagolás célmappáját, valamint az előtte lefutó előkészítő lépéseket – pontosan az Ön által megadott sorrendben."
       },
       {
-        "h": "Buildelés és ellenőrzés",
-        "p": "Egyetlen kattintás elkészíti az exe-t. Az Ellenőrzés oldal csak akkor zöldül be, ha a konfiguráció, a tartalom és az integritás-ellenőrzés egyaránt megfelelt."
+        "h": "Csomagolás és ellenőrzés",
+        "p": "Egyetlen kattintás elkészíti az EXE-t. Az Ellenőrzés oldal csak akkor vált zöldre, ha a konfiguráció, a tartalom és az integritás egyaránt megfelelt."
       }
     ]
   },
