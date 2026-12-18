@@ -401,7 +401,7 @@ function productPage(id) {
 
   const closing = c.closing ? `<section class="section section-alt"><div class="wrap split">
       <div class="reveal"><h2>${esc(c.closing.h)}</h2><p>${esc(c.closing.p)}</p>${link(c.closing.link)}
-        <p class="hint" style="margin-top:14px">${esc(c.closing.hint || 'Built and supported in Pécs, Hungary — support in English and Hungarian.')}</p></div>
+        <p class="hint" style="margin-top:14px">${esc(c.closing.hint || 'Built and supported in Hungary — support in English and Hungarian.')}</p></div>
     </div></section>` : '';
 
   const faqData = c.faq || (id === 'sfx-builder'
