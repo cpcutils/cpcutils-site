@@ -944,7 +944,7 @@
         },
         {
           "q": "Mely nyelvek támogatottak?",
-          "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. A nyelvi fájlok be vannak építve az EXE-be, így az újabb nyelvek egyszerűen programfrissítéssel érkeznek."
+          "a": "Tizenkettő: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. A nyelvek külön fájlokban vannak, így az újabb nyelvek és fordítási javítások programfrissítéssel érkeznek."
         },
         {
           "q": "Hol található a dokumentáció?",
