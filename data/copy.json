@@ -442,8 +442,8 @@
         }
       },
       "cta": {
-        "h": "Build your first package today",
-        "p": "No account, no email. The download always points at the current release.",
+        "h": "Build your first package in minutes",
+        "p": "Download without registration or an email address. The free edition is fully usable without restrictions – you can switch to a Pro licence at any time.",
         "actions": [
           {
             "label": "Free Download",
