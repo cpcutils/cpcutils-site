@@ -697,7 +697,7 @@
       },
       "langs": {
         "h": "Interface languages",
-        "sub": "Twelve interface languages, each shown in its native name. The interface name is read from the language file itself.",
+        "sub": "Twelve selectable languages, each shown in its own name — the displayed name is read directly from the language file.",
         "items": [
           "Deutsch",
           "English",
@@ -715,7 +715,7 @@
       },
       "spotlight2": {
         "h": "One item, every field",
-        "p": "Name, target path, arguments, group and start folder in a single window. The icon can be changed by clicking it, and the checkbox row decides whether the item is hidden, 64-bit only, on the desktop, or an autorun item.",
+        "p": "Name, target path, parameters, group and start folder in a single window. The icon can be changed with a single click, and the switches at the bottom control hidden launch, 64-bit filtering, the desktop shortcut and autorun.",
         "img": "launcher-editor-purple.webp",
         "alt": "The item editor over the desktop: icon, display name, target path, arguments and the per-item switches, with the launcher list behind it",
         "reverse": true,
@@ -725,13 +725,13 @@
         }
       },
       "gallery": {
-        "h": "Two windows you will open often",
-        "sub": "Profiles and groups: the whole list structure, editable in a couple of clicks — no registry, nothing to install.",
+        "h": "Two windows you will use often",
+        "sub": "Profiles and groups: the whole structure is editable in a few clicks — no registry changes and nothing to install.",
         "items": [
           {
             "img": "launcher-profiles-window.webp",
             "alt": "Profiles window of CPC MInst Launcher: the profile list and the actions below it",
-            "caption": "Profiles — load, duplicate, rename, delete"
+            "caption": "Profiles — load, copy, rename, delete"
           },
           {
             "img": "launcher-groups.webp",
