@@ -409,28 +409,28 @@
       },
       "sections": [
         {
-          "h": "Minden fájl egyetlen pillantással",
-          "p": "A teljes forráslista előbb a gyökérmappában lévő fájlokat tölti be, utána a mappákat A-tól Z-ig. A lábléc folyamatosan mutatja a fájlok aktuális számát és a teljes méretet, így a feladat mérete már a készítés elindítása előtt látható."
+          "h": "Minden fájl egyetlen pillantásra",
+          "p": "A forráslista először a gyökérmappa fájljait, majd ábécérendben az almappákat mutatja. Az állapotsor folyamatosan jelzi a fájlszámot és a teljes méretet, így már a csomagolás előtt pontosan látható, mekkora csomag készül."
         },
         {
-          "h": "Állítsa be, mi fusson a kicsomagolás után",
-          "p": "Válassza ki az indítandó programot, adja meg a paramétereket, egy befejező üzenetet, valamint azokat az előkészítő lépéseket, amelyek a kicsomagolás után az Ön által választott sorrendben futnak le."
+          "h": "Állítsa be, mi fusson kicsomagolás után",
+          "p": "Válassza ki az indítandó programot, adja meg a parancssori paramétereket és a befejező üzenetet. Az előkészítő lépések sorrendje is szabadon beállítható, így minden pontosan a kívánt ütemben fut le."
         },
         {
           "h": "Válassza ki, hová kerüljenek a fájlok",
-          "p": "Kicsomagolhat a Temp mappába, egy felhasználói mappába, a ProgramData könyvtárba vagy a csomag mellé. A fájlok törlése a futás után külön kapcsoló, így véletlenül semmi sem tűnik el."
+          "p": "Kicsomagolhat a Temp mappába, felhasználói mappába, a ProgramData könyvtárba vagy a csomag saját mappájába. A futás utáni automatikus törlés külön kapcsolóval állítható, így a program a helyén marad, ha később többször is elindítaná."
         },
         {
           "h": "Telepítő mód",
-          "p": "Adjon hozzá varázslót, célmappát, asztali és Start menü-parancsikonokat, valamint eltávolítási bejegyzést, vagy hagyja egyszerű hordozható csomagként. Ugyanaz a projekt, egyetlen kapcsoló."
+          "p": "Használja a telepítővarázslót választható célmappával, asztali és Start menübeli parancsikonokkal, valamint eltávolítási bejegyzéssel – vagy maradjon az egyszerű hordozható csomagnál. Ugyanaz a projekt, egyetlen kapcsoló."
         },
         {
           "h": "Ellenőrzés kiadás előtt",
-          "p": "Minden csomag hordozhat konfigurációs aláírást és tartalom-hasht, az Ellenőrzés oldal pedig külön mutatja a konfigurációt, a tartalmat és az integritást."
+          "p": "A csomagok konfigurációs aláírással és tartalmi ellenőrzőösszeggel (hash) is elláthatók. A beépített Ellenőrzés oldal kiadás előtt külön-külön vizsgálja a beállításokat, a tartalmat és az integritást."
         },
         {
           "h": "Nyelvek",
-          "p": "A jelenlegi kiadás tizenkét nyelvet tartalmaz: német, angol, magyar, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. Mindegyik egyetlen szövegfájl, így a következő nyelvek frissítéssel érkeznek, nem új kiadással. Előbb a felület, utána a súgó."
+          "p": "A program jelenleg tizenkét nyelven érhető el: magyar, angol, német, lengyel, francia, spanyol, portugál, olasz, cseh, román, orosz és török. A nyelvi fájlok egyszerű szöveges állományok, így az újabb fordítások gyorsan bekerülnek a frissítésekbe."
         }
       ],
       "closing": {
