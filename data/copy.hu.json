@@ -38,7 +38,7 @@
   },
   "umbrella": {
     "h2": "Két programmal indulunk, továbbiak fejlesztés alatt",
-    "p": "Minden szoftver egyetlen feladatot old meg, és egyetlen hordozható EXE-ként érkezik: nem igényel telepítést, a beállításait maga mellett tárolja, és regisztráció sem kell hozzá."
+    "p": "Minden szoftver egy konkrét feladatot old meg, és egyetlen hordozható EXE-ként érkezik: nem igényel telepítést, a beállításait a saját mappájában tárolja, és regisztráció sem kell hozzá."
   },
   "productCard": {
     "learnMore": "További információ",
