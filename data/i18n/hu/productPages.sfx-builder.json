@@ -89,7 +89,7 @@
     "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor jelez „Megfelelt” állapotot, ha minden sor zöld. Így nem az ügyfél gépén derül ki, ha valami hibás.",
     "img": "shot-builder-verify.png",
     "alt": "Az Ellenőrzés oldal sikeres eredménnyel: Config Authentic, Payload Intact, Result Passed – minden sor zöld",
-    "reverse": true,
+    "reverse": false,
     "link": {
       "label": "Árak megtekintése",
       "href": "/buy"

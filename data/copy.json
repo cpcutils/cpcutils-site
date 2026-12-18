@@ -489,7 +489,7 @@
         "p": "The Check page reports the config, the payload and the integrity separately, and says Passed only when every line is green. A customer's machine is the wrong place to find out.",
         "img": "shot-builder-verify.png",
         "alt": "The Check page with a successful result: Config Authentic, Payload Intact, Result Passed – every line green",
-        "reverse": true,
+        "reverse": false,
         "link": {
           "label": "See the pricing",
           "href": "/buy"
