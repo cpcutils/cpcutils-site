@@ -540,8 +540,8 @@
       "h1": "CPC MInst Launcher",
       "lead": "Tool list for a service bench: grouped, searchable, one click to launch, same profile in Windows and WinPE. No installer, no runtime, no plugins — the whole list lives in one profile.",
       "secondary": {
-        "label": "See the builder",
-        "href": "/sfx-builder"
+        "label": "Docs",
+        "href": "/docs"
       },
       "heroShot": {
         "img": "launcher-main.png",

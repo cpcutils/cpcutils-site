@@ -3,8 +3,8 @@
   "h1": "CPC MInst Launcher",
   "lead": "Gyors, átlátható programindító Windowsra és WinPE-re: csoportosított indítólista és azonnali Ctrl+Q-s gyorskereső egyetlen ablakban. Elég behúznia a programokat, mappákat vagy parancsikonokat a felületre – amit itt összerendez, az rögtön elérhető egérrel és billentyűzetről is. Ugyanazzal a profillal fut mindkét környezetben, telepítés és külső függőségek nélkül.",
   "secondary": {
-    "label": "A Builder megtekintése",
-    "href": "/sfx-builder"
+    "label": "Dokumentáció",
+    "href": "/docs"
   },
   "heroShot": {
     "img": "launcher-main.png",
