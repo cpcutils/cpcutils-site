@@ -839,7 +839,7 @@
         },
         {
           "q": "Do I need an account or an email address?",
-          "a": "No account or email is required to download or run the free editions. There is no account, no newsletter and no telemetry. An email address is only needed when purchasing a paid licence, so the key and the receipt can be delivered."
+          "a": "No account or email is required to download or run the free editions. There is no account, no newsletter and no telemetry. An email address is only needed when purchasing a paid licence, so the licence key and the invoice can be delivered."
         },
         {
           "q": "Does it run on 32-bit Windows?",
@@ -847,7 +847,7 @@
         },
         {
           "q": "Which languages are supported?",
-          "a": "Twelve: German, English, Hungarian, Polish, French, Spanish, Portuguese, Italian, Czech, Romanian, Russian and Turkish. Each one is a single file, so new ones arrive with an update."
+          "a": "Twelve: German, English, Hungarian, Polish, French, Spanish, Portuguese, Italian, Czech, Romanian, Russian and Turkish. The languages are separate files, so new languages and translation fixes arrive with a program update."
         },
         {
           "q": "Where is the documentation?",
@@ -865,8 +865,8 @@
       ]
     },
     "cta": {
-      "h2": "Start with one tool, keep the whole set",
-      "p": "Both programs follow the same rule, and everything we add next will too: one portable exe, nothing to install, settings beside it.",
+      "h2": "Try it in your daily work",
+      "p": "The free editions are fully functional – you can switch to a Pro licence at any time if you need the extra features, or want to fund development.",
       "primary": "Free Download",
       "secondary": "See pricing"
     }
