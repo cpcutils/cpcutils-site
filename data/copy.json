@@ -136,7 +136,7 @@
       {
         "name": "CPC 7z SFX Builder",
         "sub": "Free builds and ships packages you can use without limits. Pro removes the splash screen from the builder and from the package, and unlocks installer mode.",
-        "note": "Activation happens on the License page inside the program: enter the key, confirm, and the instance switches to Pro. Activation needs an internet connection once, and the licence is bound to the workstation.",
+        "note": "Activation happens on the License page inside the program: enter the key, confirm, and the instance switches to Pro. Activation needs an internet connection once, and the licence is bound to the workstation. A Pro licence is linked to your Licence ID (shown on the License page and in the About window); support requests that quote it are handled first.",
         "plans": [
           {
             "name": "Free",
@@ -217,6 +217,10 @@
               },
               {
                 "t": "12 months of updates and technical support",
+                "on": true
+              },
+              {
+                "t": "Priority on GitHub issues by Licence ID",
                 "on": true
               },
               {

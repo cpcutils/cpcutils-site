@@ -7,7 +7,7 @@
     {
       "name": "CPC 7z SFX Builder",
       "sub": "Az ingyenes kiadással korlátlanul használható csomagokat készíthet és adhat ki. A Pro eltávolítja az indítóképernyőt a builderből és a csomagból, és feloldja a telepítő módot.",
-      "note": "Az aktiválás a programon belüli Licenc oldalon történik: adja meg a kulcsot, erősítse meg, és a program Pro módba vált. Az aktiváláshoz egyszeri internetkapcsolatra van szükség, és a licenc az adott munkaállomáshoz kötődik.",
+      "note": "Az aktiválás a programon belüli Licenc oldalon történik: adja meg a kulcsot, erősítse meg, és a program Pro módba vált. Az aktiváláshoz egyszeri internetkapcsolatra van szükség, és a licenc az adott munkaállomáshoz kötődik. A Pro licenc az Ön Licenc ID-jéhez (a Licenc lapon és a Névjegyen látható) kapcsolódik; az erre hivatkozó támogatási kéréseket kiemelten kezeljük.",
       "plans": [
         {
           "name": "Free",
@@ -88,6 +88,10 @@
             },
             {
               "t": "12 hónap frissítés és technikai támogatás",
+              "on": true
+            },
+            {
+              "t": "Prioritás a GitHub-hibajegyeknél Licenc ID alapján",
               "on": true
             },
             {
