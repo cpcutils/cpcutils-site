@@ -667,44 +667,44 @@
         ]
       },
       "faq": {
-        "h": "Kérdések a launcherről",
+        "h": "Kérdések a Launcherről",
         "items": [
           {
             "q": "Tényleg ingyenes?",
-            "a": "Igen, és nem demóként: minden funkció az ingyenes kiadásban van, a WinPE-t is beleértve. A PRO licenc $9.90, egyszeri díjas, életre szóló licenc: automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
+            "a": "Igen, és nem demó: minden funkció elérhető az ingyenes kiadásban, a WinPE-támogatást is beleértve. A PRO licenc $9.90, egyszeri díjas, életre szóló – ez automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
           },
           {
             "q": "Mi a Beacon?",
-            "a": "A Ctrl+Q gyorskereső ablak. Nyomja meg a Ctrl+Q billentyűt bárhol: egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében, számológépként is működik, elérési utakat és Beállítások oldalakat nyit meg, és egy vezető > jellel 251 beépített parancssablont listáz. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat.",
-            "aHtml": "<p>A Beacon gyorskereső bármikor előhívható a Ctrl+Q billentyűkombinációval, akármelyik ablak felett. A találatok között ott van a saját gyűjteménye – a profilja, illetve egy behúzott mappa a kedvenc parancsikonjaival –, valamint a Windows Start menüje is. Képes alkalmazások, webkeresés, Windows-beállítások vagy rendszerparancsok azonnali elérésére, és számológépként is használható. Különösen hasznos fejlesztőknek és haladó felhasználóknak: támogatja a parancssori (PowerShell, batch) és rendszerparancsokat.</p><p>Nyomja meg a Ctrl+Q billentyűt bárhol: egyszerre keres az eszközlistában, a virtuális mappákban és a Windows Start menüjében, számológépként is működik, elérési utakat és Beállítások oldalakat nyit meg, és egy vezető &gt; jellel 251 beépített parancssablont listáz. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a mappát, a Ctrl+Shift+C kimásolja a cél elérési utat.</p>"
+            "a": "A Beacon a Launcher beépített gyorskeresője, amely bármelyik ablak felett előhívható a Ctrl+Q-val. Egyszerre keres a saját profiljában, a virtuális mappákban és a Windows Start menüjében, emellett számológépként is működik, elérési utakat és Windows Beállítások-oldalakat nyit meg, a > jellel pedig 251 beépített parancssablont (PowerShell, batch, rendszerparancsok) érhet el. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a tartalmazó mappát, a Ctrl+Shift+C pedig vágólapra másolja az elérési utat.",
+            "aHtml": "<p>A Beacon a Launcher beépített gyorskeresője, amely bármelyik ablak felett előhívható a Ctrl+Q-val. Egyszerre keres a saját profiljában, a virtuális mappákban és a Windows Start menüjében, emellett számológépként is működik, elérési utakat és Windows Beállítások-oldalakat nyit meg, a &gt; jellel pedig 251 beépített parancssablont (PowerShell, batch, rendszerparancsok) érhet el. A Shift+Enter rendszergazdaként futtat, a Ctrl+Enter megnyitja a tartalmazó mappát, a Ctrl+Shift+C pedig vágólapra másolja az elérési utat.</p>"
           },
           {
             "q": "Miben más, mint más gyorsindítók?",
-            "a": "Nem pluginokból áll össze, és nincs benne semmi, amit külön be kellene állítani: egyetlen EXE, egyetlen profil (.ini), minden elem kézzel szerkeszthető – és ugyanaz a profil fut Windowsban és WinPE-ben. Aki gyorsan, gépeléssel akar indítani, annak ott a Beacon (Ctrl+Q)."
+            "a": "Nem bővítményekből áll össze, és nincs benne semmi, amit külön kellene konfigurálni: egyetlen EXE, egyetlen kézzel is szerkeszthető .ini profil, amely ugyanúgy fut Windowsban és WinPE-ben. Aki pedig billentyűzetről, gépeléssel akar indítani, annak ott a Beacon (Ctrl+Q)."
           },
           {
             "q": "Kiváltja a MInstAllt?",
-            "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye úgy nyílik meg, ahogy van. Önálló program, launcher, nem telepítő."
+            "a": "Ugyanazt a profilformátumot olvassa és írja, így a meglévő gyűjteménye változatlanul megnyílik. Önálló programindító (Launcher), nem telepítő."
           },
           {
             "q": "Fut WinPE-ben?",
-            "a": "Igen, ugyanazzal a profillal. Az automatikusan induló elemek a shell-lel indulnak; a csak Windowsban értelmes beállítások, például a rendszerrel való indítás, PE-ben le vannak tiltva."
+            "a": "Igen, ugyanazzal a profillal. Az automatikusan induló elemek a shell-lel együtt indulnak; a csak Windowsban értelmes beállítások – például a rendszerrel való indítás – WinPE-ben le vannak tiltva."
           },
           {
             "q": "Újra kell építenem az eszközgyűjteményemet?",
-            "a": "Nem. Töltse be a meglévő profilt, és az a korábbiakhoz hasonlóan csoportosítva jelenik meg. A launcher által nem használt mezők mentéskor megmaradnak."
+            "a": "Nem. Elég betöltenie a meglévő profilt, és az a korábbiakhoz hasonlóan csoportosítva jelenik meg. A Launcher által nem használt mezők mentéskor érintetlenül megmaradnak."
           },
           {
             "q": "Mi történik, ha egy eszköz eltűnik?",
-            "a": "Az elem „nem található” jelöléssel a listában marad, az elérési útjával az infósávban. A hibás külső meghajtó már azelőtt látható, hogy az ügyfél leülne."
+            "a": "Az elem „nem található” jelöléssel a listában marad, a várt elérési útja pedig megjelenik az infósávban. Így azonnal látszik, ha egy külső meghajtó nincs csatlakoztatva vagy hibás."
           },
           {
             "q": "Hogyan szerezhetem be?",
-            "a": "Töltse le a letöltési oldalról – az ingyenes kiadás minden funkciót tartalmaz. A PRO licenc automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
+            "a": "Töltse le közvetlenül a letöltési oldalról – az ingyenes kiadás regisztráció nélkül, teljes funkcionalitással használható. Ha később PRO licencre váltana, a kulcs bármikor megadható benne."
           },
           {
             "q": "Mivel tud többet a PRO licenc?",
-            "a": "Automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad. Minden funkció az ingyenes kiadásban is elérhető; a PRO licenc $9.90, egyszeri díjas, életre szóló."
+            "a": "Automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad. A program minden funkciója az ingyenes kiadásban is elérhető; a PRO licenc $9.90, egyszeri díjas és életre szóló."
           }
         ]
       },
