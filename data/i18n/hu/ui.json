@@ -49,9 +49,9 @@
     "They are shared with the community as they become ready: each one gets a page here and an entry in the": "A közösséggel akkor osztjuk meg őket, amikor elkészülnek: mindegyik kap itt egy oldalt és egy bejegyzést a",
     "changelog": "változásnaplóban",
     "Company details": "Cégadatok",
-    "Registered seat: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary": "Székhely: 7632 Pécs, Anikó utca 12. 9. em. 28., Magyarország",
-    "Shop and service site: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)": "Műhely és szervizhelyszín: 7632 Pécs, Nagy Imre út 32., Magyarország (bejárat a Melinda utca felől)",
-    "Shop website:": "A műhely weboldala:",
+    "Registered office: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary": "Székhely: 7632 Pécs, Anikó utca 12. 9. em. 28., Magyarország",
+    "Service center: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)": "Telephely és szerviz: 7632 Pécs, Nagy Imre út 32., Magyarország (bejárat a Melinda utca felől)",
+    "Service center website:": "A szerviz weboldala:",
     "Product support:": "Terméktámogatás:",
     "· General:": "· Általános:",
     "Questions or feedback": "Kérdések vagy visszajelzés",
@@ -127,6 +127,6 @@
     "Certificate issued by: Microsoft (Microsoft Trusted Signing)": "A tanúsítvány kiállítója: Microsoft (Microsoft Trusted Signing)",
     "right-click the .exe → Properties → Digital Signatures — the signature should be valid.": "jobb klikk az .exe-re → Tulajdonságok → Digitális aláírások – az aláírásnak érvényesnek kell lennie.",
     "Windows SmartScreen may still warn on a brand-new release: that is download reputation, not a missing signature. If it does, choose \"More info\" and continue.": "A Windows SmartScreen még figyelmeztethet egy vadonatúj kiadásnál: ez a letöltés hírneve, nem hiányzó aláírás. Ha így tesz, válassza a „További információ” lehetőséget, majd folytassa.",
-    "Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934": "Cégjegyzékszám: 02-06-074448 · Adószám: 25504934-1-02 · EU-s adószám: HU25504934"
+    "Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934": "Cégjegyzékszám: 02-06-074448 · Adószám: 25504934-1-02 · Közösségi adószám: HU25504934"
   }
 }

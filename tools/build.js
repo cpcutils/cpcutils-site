@@ -555,6 +555,11 @@ function localizePage(html, f) {
         return tr ? a + '="' + tr + '"' : m;
       });
     }
+    if (f === 'about.html') {
+      /* HU: csak a Company details blokk linkje mutasson a magyar oldalra (a Who we are link marad /english) */
+      html = html.replace(/<a href="https:\/\/www\.centralpc\.hu\/english\/"([^>]*)>centralpc\.hu\/english<\/a><\/li>/g,
+        '<a href="https://centralpc.hu/"$1>centralpc.hu</a></li>');
+    }
   }
   const sw = HU
     ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
@@ -597,15 +602,15 @@ ${p.releases.map(r => `<tr><td class="mono">${esc(r.version)}</td><td>${esc(r.da
 
 write('changelog.html', page({
   title: 'Changelog — CPC Utils',
-  description: 'Release history for CPC 7z SFX Builder and CPC MInst Launcher: version, date, size and SHA-256 of every recorded build.',
+  description: 'Release history for CPC 7z SFX Builder and CPC MInst Launcher: published versions and development milestones with date, size and SHA-256.',
   canonical: SITE + '/changelog',
-  content: `<section class="page-head"><div class="wrap"><h1>Changelog</h1><p class="lead">Every build is recorded with its version, date, size and SHA-256. The download page always shows the current one.</p></div></section>
+  content: `<section class="page-head"><div class="wrap"><h1>Changelog</h1><p class="lead">Published releases and development milestones are listed with date, size and SHA-256. Several builds from the same day are grouped under the final build of that day. The download page always shows the current one.</p></div></section>
   ${chlog ? chlog.products.map(p => `<section class="section"><div class="wrap">
     <div class="section-head"><h2 class="reveal with-ico">${appImg(appOf(p.name))}<span>${esc(p.name)}</span></h2></div>
     ${highlightsOf(p.id).map(h => `<article class="card hl-card"><div class="hl-head"><h3>${esc(h.title)}</h3><span class="hl-range mono">${esc(h.range)} · ${esc(h.date)}</span></div><ul>${h.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul></article>`).join('\n    ')}
     ${relTable(p)}
   </div></section>`).join('\n  ') : `<section class="section"><div class="wrap"><p class="hint">Release history is being assembled. <a href="/download">Current version and checksum</a></p></div></section>`}
-  <section class="section section-alt"><div class="wrap"><p class="hint">The table lists every recorded build with its exact size and SHA-256. The summaries above group the changes by theme, not by build number.</p></div></section>`
+  <section class="section section-alt"><div class="wrap"><p class="hint">The table lists published milestones; several builds from the same day are grouped under the final build of that day. The summaries above group the changes by theme, not by build number.</p></div></section>`
 }));
 
 write('about.html', page({
@@ -636,10 +641,10 @@ write('about.html', page({
     <article class="card prose-card"><h2>Company details</h2>
       <ul>
         <li><strong>Central PC Service Bt.</strong> (Central PC Service Szolgáltató Betéti Társaság)</li>
-        <li>Registered seat: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary</li>
-        <li>Shop and service site: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
+        <li>Registered office: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary</li>
+        <li>Service center: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
         <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934</li>
-        <li>Shop website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
+        <li>Service center website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
         <li>Product support: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>
       </ul>
     </article>
