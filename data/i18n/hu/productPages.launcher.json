@@ -17,7 +17,7 @@
     },
     {
       "h": "Azonnali listaszűrés (Ctrl+F)",
-      "p": "A hagyományos nézetben a Ctrl+F-fel (vagy egyszerű gépeléssel) Enter nélkül szűkíthető a lista, a Backspace pedig visszaállítja. A csoportok automatikusan a találatokra szűkülnek, így 200 program között is elég két billentyűleütés."
+      "p": "A hagyományos nézetben a Ctrl+F-fel (vagy egyszerű gépeléssel) Enter nélkül szűkíthető a lista, a Backspace pedig az utolsó karaktert törli. A csoportok automatikusan a találatokra szűkülnek, így 200 program között is elég két billentyűleütés."
     },
     {
       "h": "Profilok",
@@ -33,7 +33,7 @@
     },
     {
       "h": "Egyedi ikonok és parancsikonok",
-      "p": "Minden egyes programhoz és saját mappához szabadon rendelhet egyedi ikont – magából a programból, a beépített ikonkönyvtárból vagy bármilyen saját fájlból. Az asztali és Start menübeli parancsikonok automatikusan létrejönnek, az elem törlésekor pedig eltűnnek."
+      "p": "Minden egyes programhoz és virtuális mappához szabadon rendelhet egyedi ikont – magából a programból, a beépített ikonkönyvtárból vagy bármely saját .ico fájlból. Az asztali és Start menübeli parancsikonok automatikusan létrejönnek, az elem törlésekor pedig eltűnnek."
     }
   ],
   "spotlight": {

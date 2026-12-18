@@ -554,7 +554,7 @@
         },
         {
           "h": "Instant list filtering (Ctrl+F)",
-          "p": "In the classic view, Ctrl+F (or simply typing) narrows the list without pressing Enter, and Backspace resets it. Groups automatically collapse to the matches, so two keystrokes are enough even among 200 programs."
+          "p": "In the classic view, Ctrl+F (or simply typing) narrows the list without pressing Enter, and Backspace deletes the last character. Groups automatically collapse to the matches, so two keystrokes are enough even among 200 programs."
         },
         {
           "h": "Profiles",
@@ -570,7 +570,7 @@
         },
         {
           "h": "Custom icons and shortcuts",
-          "p": "Every single program and virtual folder can be given its own icon – from the program itself, from the built-in icon library, or from any file of your own. Desktop and Start-menu shortcuts are created automatically and disappear when the item is deleted."
+          "p": "Every single program and virtual folder can be given its own icon – from the program itself, from the built-in icon library, or from any .ico file of your own. Desktop and Start-menu shortcuts are created automatically and disappear when the item is deleted."
         }
       ],
       "spotlight": {
