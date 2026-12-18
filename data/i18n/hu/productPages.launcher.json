@@ -183,7 +183,7 @@
   },
   "langs": {
     "h": "A felület nyelvei",
-    "sub": "Tizenkét felületnyelv, mindegyik a saját nevén szerepel. A felület neve magából a nyelvi fájlból kerül beolvasásra.",
+    "sub": "Tizenkét választható nyelv, mindegyik a saját nevén – a megjelenített nevet a program közvetlenül a nyelvi fájlból olvassa be.",
     "items": [
       "Deutsch",
       "English",
@@ -201,7 +201,7 @@
   },
   "spotlight2": {
     "h": "Egy elem, minden mező",
-    "p": "Név, célútvonal, argumentumok, csoport és indítási mappa egyetlen ablakban. Az ikon a rákattintással módosítható, a jelölőnégyzet-sor pedig eldönti, hogy az elem rejtett, csak 64 bites, az asztalon van vagy automatikusan induló elem.",
+    "p": "Név, célútvonal, paraméterek, csoport és indítási mappa egyetlen ablakban. Az ikon egyetlen kattintással cserélhető, az alsó kapcsolókkal pedig beállítható a rejtett futtatás, a 64 bites szűrés, az asztali parancsikon vagy az automatikus indítás.",
     "img": "launcher-editor-purple.webp",
     "alt": "Az elemszerkesztő az asztal felett: ikon, megjelenített név, célútvonal, argumentumok és az elemenkénti kapcsolók, mögötte a launcher listája",
     "reverse": true,
@@ -211,13 +211,13 @@
     }
   },
   "gallery": {
-    "h": "Két ablak, amelyet gyakran megnyit majd",
-    "sub": "Profilok és csoportok: a teljes listastruktúra, néhány kattintással szerkeszthető – nincs rendszerleíró adatbázis, nincs telepítendő elem.",
+    "h": "Két ablak, amelyet gyakran használ majd",
+    "sub": "Profilok és csoportok: a teljes struktúra néhány kattintással szerkeszthető – Registry-módosítás és telepítés nélkül.",
     "items": [
       {
         "img": "launcher-profiles-window.webp",
         "alt": "A CPC MInst Launcher profilablaka: a profilok listája és alatta a műveletek",
-        "caption": "Profilok – betöltés, duplikálás, átnevezés, törlés"
+        "caption": "Profilok – betöltés, másolás, átnevezés, törlés"
       },
       {
         "img": "launcher-groups.webp",
