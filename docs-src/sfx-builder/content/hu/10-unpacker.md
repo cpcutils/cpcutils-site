@@ -2,7 +2,7 @@
 
 A **Kicsomagolás** lap a kész csomag tartalmát bontja ki anélkül, hogy a csomag végrehajtódna. Célja a tartalom ellenőrzése, illetve fájlok visszanyerése olyan csomagból, amelyet nem szabad futtatni.
 
-![A Kicsomagolás lap](../assets/img/hu/10-unpacker.png)
+![A CPC 7z SFX Builder Kicsomagoló lapja önkicsomagoló EXE telepítés nélküli megnyitásához](../assets/img/hu/10-unpacker.png)
 
 | Mező | Funkció |
 |---|---|
@@ -28,7 +28,7 @@ A **Kicsomagolás** nem csak a saját csomagokat nyitja meg. Bármely önkicsoma
 
 A fejléc ilyenkor a **nem CPC csomag** jelzést mutatja: ez csak tájékoztatás, a bontást nem akadályozza. Jelszóval védett SFX esetén a jelszót a **Jelszó** mezőbe kell beírni, ugyanúgy, mint a saját csomagoknál. Az **Ellenőrzés** lap az ilyen fájlról csak a méretet és a SHA256 lenyomatot mutatja, mert a CPC-re jellemző konfigurációt nem tartalmazza.
 
-## Üzenetek
+## Kicsomagolási eredményüzenetek és hibák
 
 - **Kicsomagolás kész.** A tartalom a célmappában van.
 - **Kicsomagolás sikertelen.** Az állapotsor mutatja az okot; jelszavas csomagnál általában a jelszó hiányzik.

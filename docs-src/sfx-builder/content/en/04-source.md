@@ -48,7 +48,7 @@ An empty folder is also listed (0 KB, 0 items). It can be entered, renamed and d
 
 The path of the selected item can be copied to the clipboard with `Ctrl + C`.
 
-## Navigation
+## File list navigation and keyboard shortcuts
 
 | Action | Effect |
 |---|---|
@@ -61,7 +61,7 @@ The path of the selected item can be copied to the clipboard with `Ctrl + C`.
 
 The scrollbar is draggable and clicking its track pages through the list, so long lists stay manageable.
 
-## Selection
+## Selecting multiple files in the file list
 
 The list supports selecting several items at once, following the pattern of standard file managers.
 

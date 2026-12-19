@@ -64,4 +64,4 @@ The license allocation is cryptographically bound to a locally generated machine
 
 Importing the `.cpckey` file restores the original cryptographic identity of the client. This preserves the activation state and prevents the allocation of redundant license seats, since the import does not create a new key pair.
 
-![The License tab](../assets/img/en/12-license.png)
+![CPC 7z SFX Builder License tab with Pro licence activation and licence ID](../assets/img/en/12-license.png)

@@ -2,7 +2,7 @@
 
 The **Unpacker** tab extracts the contents of a finished package without executing it. It is intended for inspecting what a package carries and for recovering files from a package that must not be run.
 
-![The Unpacker tab](../assets/img/en/10-unpacker.png)
+![CPC 7z SFX Builder Unpacker tab opening a self-extracting EXE without installation](../assets/img/en/10-unpacker.png)
 
 | Field | Function |
 |---|---|
@@ -28,7 +28,7 @@ The **Unpacker** opens more than its own packages. Any self-extracting `.exe` ca
 
 The header then shows **not a CPC package**: this is informational only and does not block extraction. For a password-protected SFX, enter the password in the **Password** field, exactly as with your own packages. The **Verify** page shows only the size and the SHA256 digest for such a file, because it carries no CPC-specific configuration.
 
-## Messages
+## Extraction result messages and errors
 
 - **Extraction finished.** The contents are in the target folder.
 - **Extraction failed.** The status line shows the reason; for a password-protected package the password is usually missing.

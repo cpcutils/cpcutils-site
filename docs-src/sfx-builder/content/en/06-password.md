@@ -2,7 +2,7 @@
 
 The **Password** tab sets the password of the finished package, and controls how the package presents itself when it runs. This is not the password of the source archive: the **Source** tab handles that separately, and the two serve different purposes.
 
-![The Password tab](../assets/img/en/06-password.png)
+![CPC 7z SFX Builder Password tab with package encryption and appearance options](../assets/img/en/06-password.png)
 
 | Field | Function |
 |---|---|
@@ -22,6 +22,6 @@ The password applies AES-256 encryption to the payload; the package asks for it 
 
 The password cannot contain a double quote character. If the source was an existing archive, the field has no effect, because that archive is not re-compressed with a new password; a warning is shown instead.
 
-## Common Error
+## Common error: package does not ask for the password
 
 **The package does not ask for the password.** The field was left empty, or the source was an existing archive. Check the Summary section of the **Build** tab: the **Password** row shows whether the configuration includes a password.

@@ -6,7 +6,7 @@ An ideal solution for creating self-extracting (SFX) packages for software and d
 
 No external archive software is required on the target machine, minimizing the need for technical support.
 
-![The main window](../assets/img/en/main-window.png)
+![7-Zip SFX GUI of CPC 7z SFX Builder showing the main window, page tabs and build log](../assets/img/en/main-window.png)
 
 ## Common Use Cases
 

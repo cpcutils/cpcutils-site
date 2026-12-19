@@ -72,7 +72,7 @@ const websiteNode = {
   inLanguage: LANG,
   publisher: { '@id': ORG_ID }
 };
-const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="" loading="lazy">` : '';
+const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.appIcon)}?v=${BUILDV}" alt="${esc(p.name)} ${HU ? 'ikon' : 'icon'}" loading="lazy">` : '';
 const appOf = (name) => products.products.find(x => x.name === name) || null;
 // 2026-12-16: a help-oldalakon nincs navigáció a webre (a help fejlécben üres a hely)
 const docNav = (html) => {
@@ -338,7 +338,7 @@ const home = page({
       const first = items[0];
       const cover = copy.home.gallery[k + 'Cover'] || first.src;
       return `<figure class="gallery-item reveal">
-        <button type="button" class="gallery-box" data-gallery="${k}" aria-label="Open the ${esc(nm)} screenshot gallery"><img src="${esc(cover)}?v=${BUILDV}" alt="${esc(nm)} screenshot" loading="lazy"><span class="gallery-pill">${items.length} screenshots</span></button>
+        <button type="button" class="gallery-box" data-gallery="${k}" aria-label="Open the ${esc(nm)} screenshot gallery"><img src="${esc(cover)}?v=${BUILDV}" alt="${esc(copy.home.gallery[k + 'Alt'] || (nm + ' screenshot'))}" loading="lazy"><span class="gallery-pill">${items.length} screenshots</span></button>
         <figcaption class="gallery-cap"><span class="gallery-title with-ico">${appImg(appOf(nm))}<span>${esc(nm)}</span></span><span class="gallery-desc">${esc(copy.home.gallery[k + 'Desc'])}</span><span class="gallery-sub">${esc(copy.home.gallery.click)}</span></figcaption>
       </figure>`;
     }).join('')}

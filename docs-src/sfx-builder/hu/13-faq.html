@@ -428,7 +428,7 @@ html:has(a.lb:target) { overflow: hidden; }
   </aside>
   <main>
     <h1>Hibaelhárítás és GYIK</h1>
-    <h2>Általános specifikációk</h2>
+    <h2>Önálló csomagok: archiváló eszközök és futtatókörnyezet</h2>
 <p><strong>Szükséges külső archiváló szoftver (pl. 7-Zip) a célgépen?</strong></p>
 <p>Nem. A generált futtatható állomány teljesen független, és tartalmazza a kicsomagoláshoz szükséges összetevőket.</p>
 <p><strong>Szükséges a szoftver telepítése?</strong></p>
@@ -448,7 +448,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <p><strong>Időtúllépés (10 perc) – az összeállítás folyamata leállítva</strong> Megoldás: Ellenőrizze a háttértár I/O teljesítményét és a forrásfájlok zárolási állapotát.</p>
 <p><strong>Fájlok hiányoznak vagy sérültek a kicsomagolás után</strong> Megoldás: végpontvédelmi beavatkozás gyanúja. Adja hozzá a forráskönyvtárat és a <code>%TEMP%</code> kibontási könyvtárat a kivételekhez.</p>
 <p><strong>A jelszó nem tartalmazhat idézőjelet</strong> Megoldás: szintaktikai hiba. Távolítsa el a <code>&quot;</code> karaktert a titkosítási kulcsból.</p>
-<figure id="fig-hu-13-faq-1"><a class="zoom" href="#z-hu-13-faq-1" title="Enlarge"><img src="../assets/img/hu/13-faq.png" alt="Hibaelhárítási referencia"></a><figcaption>Hibaelhárítási referencia</figcaption></figure><a class="lb" id="z-hu-13-faq-1" href="#fig-hu-13-faq-1" title="Close"><img src="../assets/img/hu/13-faq.png" alt="Hibaelhárítási referencia"><span class="x">&times;</span></a>
+<figure id="fig-hu-13-faq-1"><a class="zoom" href="#z-hu-13-faq-1" title="Enlarge"><img src="../assets/img/hu/13-faq.png" alt="A CPC 7z SFX Builder hibaelhárítási referenciája SmartScreen-figyelmeztetésekhez és build hibakódokhoz"></a><figcaption>A CPC 7z SFX Builder hibaelhárítási referenciája SmartScreen-figyelmeztetésekhez és build hibakódokhoz</figcaption></figure><a class="lb" id="z-hu-13-faq-1" href="#fig-hu-13-faq-1" title="Close"><img src="../assets/img/hu/13-faq.png" alt="A CPC 7z SFX Builder hibaelhárítási referenciája SmartScreen-figyelmeztetésekhez és build hibakódokhoz"><span class="x">&times;</span></a>
 <h2>A Windows SmartScreen figyelmeztetése</h2>
 <p><strong>Az „Ismeretlen kiadó&quot; üzenet</strong></p>
 <p>A kész csomag nem rendelkezik hitelesítésszolgáltatói (Authenticode) aláírással, ezért a Windows futtatáskor jelzi, hogy a kiadó ismeretlen. Ez nem hibaüzenet, és nem vírusfertőzésre utal: a csomag a saját belső, Ed25519 alapú integritás-ellenőrzésével védi a tartalmát; ezt a mechanizmust a Windows nem ismeri, mert a SmartScreen kizárólag a szabványos PKI/Authenticode aláírásokat értékeli, ezért a fájlt „aláíratlannak&quot; látja.</p>

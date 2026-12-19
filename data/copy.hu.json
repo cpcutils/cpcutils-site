@@ -28,11 +28,11 @@
     "shots": [
       {
         "img": "launcher-main.png",
-        "alt": "A CPC MInst Launcher csoportosított eszközökkel, a keresőmezővel és egy csoport-előnézeti felugró ablakkal"
+        "alt": "A CPC MInst Launcher (hordozható Windows menü) csoportosított eszközlistával, keresőmezővel és csoport-előnézettel"
       },
       {
         "img": "hero-progress.png",
-        "alt": "A CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál"
+        "alt": "A CPC 7z SFX Builder – önkicsomagoló EXE készítése 59%-nál, forráslistával és build naplóval"
       }
     ]
   },
@@ -526,7 +526,7 @@
         "h": "Csomagoljon újra egy meglévő önkicsomagoló EXE-t",
         "p": "Húzzon be egy kész EXE-t, és a program futtatás nélkül listázza a tartalmát. Módosítsa, amit kell, majd csomagolja újra – nem kell a nulláról kezdenie.",
         "img": "shot-builder-94.png",
-        "alt": "Meglévő csomag újracsomagolása 94%-nál, forráslista és készítési napló",
+        "alt": "A CPC 7z SFX Builder meglévő önkicsomagoló EXE-t csomagol újra 94%-nál, forráslistával és build naplóval",
         "link": {
           "label": "Ingyenes letöltés",
           "href": "/download"
@@ -536,7 +536,7 @@
         "h": "Egy csomag, amely igazolni tudja magát",
         "p": "Az Ellenőrzés oldal külön mutatja a konfigurációt, a tartalmat és az integritást, és csak akkor jelez „Megfelelt” állapotot, ha minden sor zöld. Így nem az ügyfél gépén derül ki, ha valami hibás.",
         "img": "shot-builder-verify.png",
-        "alt": "Az Ellenőrzés oldal sikeres eredménnyel: Config Authentic, Payload Intact, Result Passed – minden sor zöld",
+        "alt": "A CPC 7z SFX Builder Ellenőrzés lapja sikeres integritás-ellenőrzés után: Config Authentic, Payload Intact, minden sor zöld",
         "reverse": false,
         "link": {
           "label": "Árak megtekintése",
@@ -549,17 +549,17 @@
         "items": [
           {
             "img": "gal-verify.png",
-            "alt": "Ellenőrzés eredménye: a konfiguráció hiteles, a tartalom sértetlen, az eredmény átment",
+            "alt": "A CPC 7z SFX Builder integritás-ellenőrzése: konfiguráció hiteles, tartalom sértetlen, eredmény megfelelt",
             "caption": "Minden sor zöld, mielőtt kiadja"
           },
           {
             "img": "builder-filelist.png",
-            "alt": "Forrásfájl-lista a fájlok aktuális számával és a teljes mérettel",
+            "alt": "A CPC 7z SFX Builder – forrásfájl-lista aktuális fájlszámmal és teljes mérettel",
             "caption": "Több ezer fájl – folyamatos számlálás beolvasás közben"
           },
           {
             "img": "builder-preinstall.png",
-            "alt": "Futtatás oldal a kitöltött előkészítő lépésekkel, balról jobbra",
+            "alt": "A CPC 7z SFX Builder Futtatás lapja kitöltött előkészítő lépésekkel, balról jobbra",
             "caption": "Az előkészítő lépések a megadott sorrendben futnak le"
           }
         ]
@@ -596,7 +596,7 @@
       },
       "heroShot": {
         "img": "launcher-main.png",
-        "alt": "A CPC MInst Launcher alapértelmezett ablakméretben: Windows PE profil, három eszközcsoport, keresőmező és a kiválasztott program infósávja"
+        "alt": "A CPC MInst Launcher alapértelmezett ablakméretben: Windows PE profil, három eszközcsoport, keresőmező és infósáv"
       },
       "sections": [
         {
@@ -626,7 +626,7 @@
       ],
       "spotlight": {
         "img": "launcher-dock.webp",
-        "alt": "A launcher az asztal jobb szélére dokkolva: csoportok és eszközök, az infósávban a kiválasztott elem mérete és elérési útja",
+        "alt": "A CPC MInst Launcher az asztal jobb szélén, csoportokkal és a kiválasztott elem infósávjával",
         "h": "Két billentyűleütés görgetés helyett",
         "p": "A szűrés közvetlenül a nyitott listán történik – nincs indexelés, nincs szükség Enterre. Elég begépelnie néhány betűt: a lista azonnal szűkül, az infósáv pedig mutatja a kiválasztott eszköz méretét, elérési útját és támogatott rendszerét.",
         "link": {
@@ -683,11 +683,11 @@
           }
         ],
         "img": "launcher-search-startmenu.webp",
-        "alt": "A Beacon az asztal felett: Start menü találatok, Beállítások oldalak, a webes sor és a billentyűk a lista alatt",
+        "alt": "A CPC MInst Launcher Ctrl+Q Beacon gyorskeresője az asztal felett: Start menü találatok, Beállítások oldalak, webes sor és billentyűk",
         "img2": "launcher-search-calc.webp",
-        "alt2": "Számítás a Beaconban: 150+80*3/2 = 270 az első sorban",
+        "alt2": "A CPC MInst Launcher Ctrl+Q Beacon számológépe: 150+80*3/2 = 270 az első sorban",
         "img3": "launcher-search-profile.webp",
-        "alt3": "A Beacon a profilból és a Start menüből érkező találatokkal – minden sor jelzi a forrását.",
+        "alt3": "A CPC MInst Launcher Ctrl+Q Beacon gyorskeresője profil- és Start menü találatokkal, minden sor mutatja a forrását",
         "cap3": "Minden sor mutatja, honnan származik: a profilelemnél a célútvonal, Windows programnál Start menü: …",
         "docs": {
           "label": "A Beacon a dokumentációban",
@@ -795,7 +795,7 @@
         "h": "Egy elem, minden mező",
         "p": "Név, célútvonal, paraméterek, csoport és indítási mappa egyetlen ablakban. Az ikon egyetlen kattintással cserélhető, az alsó kapcsolókkal pedig beállítható a rejtett futtatás, a 64 bites szűrés, az asztali parancsikon vagy az automatikus indítás.",
         "img": "launcher-editor-purple.webp",
-        "alt": "Az elemszerkesztő az asztal felett: ikon, megjelenített név, célútvonal, argumentumok és az elemenkénti kapcsolók, mögötte a launcher listája",
+        "alt": "A CPC MInst Launcher elemszerkesztője az asztal felett: ikon, megjelenített név, célútvonal, argumentumok és elemenkénti kapcsolók",
         "reverse": true,
         "link": {
           "label": "Ingyenes letöltés",
@@ -808,12 +808,12 @@
         "items": [
           {
             "img": "launcher-profiles-window.webp",
-            "alt": "A CPC MInst Launcher profilablaka: a profilok listája és alatta a műveletek",
+            "alt": "A CPC MInst Launcher profilablaka a profilok listájával és az alatti műveletekkel",
             "caption": "Profilok – betöltés, másolás, átnevezés, törlés"
           },
           {
             "img": "launcher-groups.webp",
-            "alt": "A csoportkezelő átrendezés gombokkal és a rejtett jelzővel",
+            "alt": "A CPC MInst Launcher csoportkezelője átrendezés gombokkal és rejtett jelzővel",
             "caption": "Csoportkezelő – átrendezés, átnevezés, elrejtés"
           }
         ]
@@ -853,59 +853,61 @@
       "click": "Galéria megnyitása",
       "builderCover": "/assets/img/hero-progress.png",
       "launcherCover": "/assets/img/launcher-main.png",
+      "builderAlt": "A CPC 7z SFX Builder – önkicsomagoló EXE készítése forrásmappából vagy archívumból",
+      "launcherAlt": "CPC MInst Launcher (hordozható Windows menü) csoportosított listával és Ctrl+Q Beacon gyorskeresővel",
       "builderDesc": "A forrástól a kész csomagig: Forrás fül, telepítő mód, élő készítési napló és a csomag sértetlenségét igazoló ellenőrzés.",
       "launcherDesc": "Csoportosított programlista, gyorskeresés, profilok és elemszerkesztő – a program mindennapi nézetei Windowstól WinPE-ig.",
       "builder": [
         {
           "src": "/assets/img/shot-builder-59.png",
-          "alt": "CPC 7z SFX Builder csomagot készít: forráslista, készítési napló és a folyamatjelző 59%-nál",
+          "alt": "A CPC 7z SFX Builder – önkicsomagoló EXE készítése 59%-nál, forráslistával és build naplóval",
           "caption": "Készítés folyamatban: forráslista, napló és a folyamatjelző 59%-nál"
         },
         {
           "src": "/assets/img/shot-builder-94.png",
-          "alt": "CPC 7z SFX Builder csomagot csomagol újra 94%-nál",
+          "alt": "CPC 7z SFX Builder meglévő önkicsomagoló EXE-t csomagol újra 94%-nál, forráslistával és build naplóval",
           "caption": "Újracsomagolás 94%-nál: az utolsó lépés, mielőtt az exe elkészül"
         },
         {
           "src": "/docs/assets/img/en/04-source.png",
-          "alt": "A Forrás fül egy kiválasztott archívummal és az ellenőrzési listával",
+          "alt": "A CPC 7z SFX Builder Forrás lapja kiválasztott archívummal és konfigurációs ellenőrző listával",
           "caption": "Forrás: archívum vagy mappa, a készítés előtt ellenőrizve"
         },
         {
           "src": "/docs/assets/img/en/08-installer.png",
-          "alt": "A Telepítő fül",
+          "alt": "CPC 7z SFX Builder telepítővarázsló: parancsikonok, eltávolítási bejegyzés és UAC beállításai",
           "caption": "Telepítő mód: parancsikonok, eltávolítási bejegyzés, UAC"
         },
         {
           "src": "/docs/assets/img/en/09-build.png",
-          "alt": "Készítés folyamatban: napló és folyamatjelző",
+          "alt": "A CPC 7z SFX Builder önkicsomagoló EXE-t készít élő build naplóval és folyamatjelzővel",
           "caption": "Készítési napló és haladás valós időben"
         },
         {
           "src": "/docs/assets/img/en/11-verify.png",
-          "alt": "Az Ellenőrzés fül sikeres ellenőrzés után (zöld Megfelelt állapot)",
+          "alt": "A CPC 7z SFX Builder Ellenőrzés lapja sikeres integritás-ellenőrzés után, minden sor zöld",
           "caption": "Ellenőrzés: minden sor zöld, mielőtt kiadja"
         },
         {
           "src": "/docs/assets/img/en/10-unpacker.png",
-          "alt": "A Kicsomagoló fül",
+          "alt": "A CPC 7z SFX Builder Kicsomagoló lapja önkicsomagoló EXE telepítés nélküli megnyitásához",
           "caption": "Kicsomagoló: csomag megnyitása telepítés nélkül"
         },
         {
           "src": "/docs/assets/img/en/12-license.png",
-          "alt": "A Licenc fül",
+          "alt": "A CPC 7z SFX Builder Licenc lapja Pro licenc aktiválással és licencazonosítóval",
           "caption": "Licenc: adja meg a kulcsot egyszer"
         }
       ],
       "launcher": [
         {
           "src": "/assets/img/shot-launcher.png",
-          "alt": "CPC MInst Launcher az asztalon, csoport-előnézettel",
+          "alt": "A CPC MInst Launcher (hordozható Windows menü) az asztalon, csoport-előnézettel",
           "caption": "Csoportosított eszközlista csoport-előnézettel az asztalon"
         },
         {
           "src": "/docs/launcher/assets/img/en/01-what-is-it.webp",
-          "alt": "A launcher ablak csoportosított eszközlistával és az infósávval.",
+          "alt": "A CPC MInst Launcher (hordozható Windows menü) csoportosított eszközlistával és infósávval",
           "caption": "Csoportosított eszközlista az infósávval"
         },
         {
@@ -920,7 +922,7 @@
         },
         {
           "src": "/docs/launcher/assets/img/en/04-search.webp",
-          "alt": "A gyorskeresés ablak találatokkal a profilból és a Start menüből.",
+          "alt": "A CPC MInst Launcher Ctrl+Q Beacon gyorskeresője profil- és Start menü találatokkal",
           "caption": "Gyorskeresés: profil és Start menü"
         },
         {
@@ -935,7 +937,7 @@
         },
         {
           "src": "/docs/launcher/assets/img/en/07-winpe.webp",
-          "alt": "A launcher WinPE-ben fut, a PE-profillal és asztali parancsikonokkal.",
+          "alt": "A CPC MInst Launcher WinPE alatt fut, a PE-profillal és asztali parancsikonokkal",
           "caption": "Ugyanaz a lista WinPE-ben"
         }
       ]

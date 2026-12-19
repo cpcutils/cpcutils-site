@@ -2,7 +2,7 @@
 
 A **Jelszó** lap a kész csomag jelszavát állítja be, és azt szabályozza, hogyan jelenjen meg a csomag futtatáskor. Ez nem a forrásarchívum jelszava: azt a **Forrás** lap kezeli, és a két jelszó más célt szolgál.
 
-![A Jelszó lap](../assets/img/hu/06-password.png)
+![A CPC 7z SFX Builder Jelszó lapja csomagtitkosítási és megjelenési beállításokkal](../assets/img/hu/06-password.png)
 
 | Mező | Funkció |
 |---|---|
@@ -22,6 +22,6 @@ A jelszó AES-256 titkosítással védi a tartalmat; a csomag futtáskor kéri b
 
 A jelszó nem tartalmazhat idézőjelet. A mező a kész csomag tartalmára vonatkozik; a forrásarchívum saját jelszavát a **Forrás** lap kezeli, a kettő független egymástól.
 
-## Gyakori hiba
+## Gyakori hiba: a csomag nem kéri a jelszót
 
 **A csomag nem kéri a jelszót.** A mező üresen maradt, vagy a forrás meglévő archívum volt. Ellenőrizze az **Összeállítás** lap összegzését: a **Jelszó** sor mutatja, hogy a beállítás része-e jelszó.

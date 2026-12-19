@@ -2,7 +2,7 @@
 
 Az **Összeállítás** lap összesíti a korábban konfigurált paramétereket. A felület végső validációs áttekintést nyújt a build megkezdése előtt, és jelzi az esetlegesen hiányzó beállításokat.
 
-![Az Összeállítás lap – sikeres build után](../assets/img/hu/09-build-done.png)
+![A CPC 7z SFX Builder Build lapja sikeres önkicsomagoló EXE készítés után](../assets/img/hu/09-build-done.png)
 
 ## Az összeállítás előtti összesítés
 
@@ -34,7 +34,7 @@ A lapon három további kapcsoló szabályozza a csomag tartalmát:
 
 A végrehajtási idő a forrás méretével nő, a tömörítési szint emelésével pedig meredeken ugrik.
 
-![Futó build: napló és folyamatjelző](../assets/img/hu/09-build.png)
+![A CPC 7z SFX Builder önkicsomagoló EXE-t készít élő build naplóval és folyamatjelzővel](../assets/img/hu/09-build.png)
 
 Ha egy ellenőrzés megállítja az összeállítást, a napló piros sorban mondja meg az okot:
 

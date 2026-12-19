@@ -29,7 +29,7 @@ A **Telepítő** mód a szabványos SFX archívumot teljes értékű Windows tel
 
 A **Varázsló indítása telepítéskor (3 lépés)** opció engedélyezése felülírja a csendes kicsomagolást, és egy háromlépéses interaktív felületet biztosít: **Üdvözöljük**, **Telepítési mappa kiválasztása**, **Készen áll a telepítésre**. Varázslóval a csomag mindenképp interaktív, ezért a **Jelszó** lapon a **Csomag megjelenése** nem szerkeszthető, és a **Kimenet** lapon a **Rákérdezés** is elérhetővé válik.
 
-![A Telepítő lap](../assets/img/hu/08-installer.png)
+![A CPC 7z SFX Builder Telepítő lapja telepítővarázslóval, parancsikonokkal, eltávolítási bejegyzéssel és UAC-val](../assets/img/hu/08-installer.png)
 
 ## Futásidejű végrehajtási folyamat
 

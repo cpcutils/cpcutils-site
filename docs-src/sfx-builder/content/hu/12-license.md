@@ -59,4 +59,4 @@ A licencallokáció egy lokálisan generált kriptográfiai gépkulcshoz van ren
 
 A `.cpckey` fájl importálása helyreállítja a kliens eredeti kriptográfiai identitását. Ez a folyamat megőrzi az aktiválási állapotot anélkül, hogy újabb licenchelyet foglalna le a szerveren, mivel az import nem hoz létre új gépkulcsot.
 
-![A Licenc lap](../assets/img/hu/12-license.png)
+![A CPC 7z SFX Builder Licenc lapja Pro licenc aktiválással és licencazonosítóval](../assets/img/hu/12-license.png)

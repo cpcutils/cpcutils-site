@@ -1,6 +1,6 @@
 # Troubleshooting and FAQ
 
-## General Specifications
+## Standalone packages: archive tools and runtime requirements
 
 **Are external archive utilities (e.g., 7-Zip) required on the target host?**
 
@@ -46,7 +46,7 @@ Resolution: potential endpoint security interference. Add the source directory a
 **The password must not contain a double quote**
 Resolution: syntax error. Remove the `"` character from the encryption key.
 
-![Troubleshooting reference](../assets/img/en/13-faq.png)
+![CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes](../assets/img/en/13-faq.png)
 
 ## The Windows SmartScreen Warning
 

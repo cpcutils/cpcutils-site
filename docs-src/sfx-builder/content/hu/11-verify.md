@@ -57,7 +57,7 @@ A builder korábbi verziójával készült csomag nem ellenőrizhető ugyanígy:
 
 A build utáni jogosulatlan módosítások érvénytelenítik a konfiguráció Ed25519 aláírását és a tartalom SHA256 lenyomatát, ami Hamis vagy Módosított komponensállapotot, illetve Hibás összesített eredményt von maga után. A részletes szabályokat az [Összeállítás](09-build.html) fejezet tartalmazza.
 
-![Az Ellenőrzés lap módosított csomaggal (piros hibaállapot)](../assets/img/hu/11-verify.png)
+![A CPC 7z SFX Builder Ellenőrzés lapja módosított csomaggal, piros hibaállapotban](../assets/img/hu/11-verify.png)
 
 ## Idegen csomag azonosítása
 

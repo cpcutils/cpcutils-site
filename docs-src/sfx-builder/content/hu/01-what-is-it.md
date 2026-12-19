@@ -8,7 +8,7 @@ Az elkészült .exe indításakor a kicsomagolás automatikusan megtörténik, m
 
 A célgépen nincs szükség előre telepített tömörítőprogramra (például 7-Zip), mert a csomag a kicsomagoláshoz szükséges modult is tartalmazza. Ez jelentősen leegyszerűsíti a fájlok átadását, mivel Önnek csak egyetlen állományt kell futtatnia, elkerülve a bonyolult kicsomagolási lépéseket.
 
-![A főablak](../assets/img/hu/main-window.png)
+![A CPC 7z SFX Builder 7-Zip SFX grafikus felülete: főablak lapfülekkel és build naplóval](../assets/img/hu/main-window.png)
 
 ## Gyakori felhasználási területek
 

@@ -57,9 +57,9 @@ A package built by an earlier version of the builder cannot be verified the same
 
 Unauthorised changes after the build invalidate the Ed25519 signature of the configuration and the SHA256 hash of the payload, producing a Tampered or Modified component state and a Failed overall result. The detailed rules are in the [Build](09-build.html) chapter.
 
-![The Check tab after a successful verification (green Passed state)](../assets/img/en/11-verify.png)
+![CPC 7z SFX Builder Check tab after successful integrity verification with green passed state](../assets/img/en/11-verify.png)
 
-![The Check tab with a modified package (red error state)](../assets/img/en/11-verify-error.png)
+![CPC 7z SFX Builder Check tab detecting a modified package with red error state](../assets/img/en/11-verify-error.png)
 
 ## Identifying a foreign package
 

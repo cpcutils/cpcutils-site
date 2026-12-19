@@ -428,7 +428,7 @@ html:has(a.lb:target) { overflow: hidden; }
   </aside>
   <main>
     <h1>Troubleshooting and FAQ</h1>
-    <h2>General Specifications</h2>
+    <h2>Standalone packages: archive tools and runtime requirements</h2>
 <p><strong>Are external archive utilities (e.g., 7-Zip) required on the target host?</strong></p>
 <p>No. The generated executable is fully standalone and bundles all necessary extraction components.</p>
 <p><strong>Does the application require system installation?</strong></p>
@@ -448,7 +448,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <p><strong>The build did not finish within 10 minutes</strong> Resolution: build timeout. Verify background I/O performance and source file accessibility.</p>
 <p><strong>Files missing or damaged after extraction</strong> Resolution: potential endpoint security interference. Add the source directory and the <code>%TEMP%</code> extraction path to the exclusions.</p>
 <p><strong>The password must not contain a double quote</strong> Resolution: syntax error. Remove the <code>&quot;</code> character from the encryption key.</p>
-<figure id="fig-en-13-faq-1"><a class="zoom" href="#z-en-13-faq-1" title="Enlarge"><img src="../assets/img/en/13-faq.png" alt="Troubleshooting reference"></a><figcaption>Troubleshooting reference</figcaption></figure><a class="lb" id="z-en-13-faq-1" href="#fig-en-13-faq-1" title="Close"><img src="../assets/img/en/13-faq.png" alt="Troubleshooting reference"><span class="x">&times;</span></a>
+<figure id="fig-en-13-faq-1"><a class="zoom" href="#z-en-13-faq-1" title="Enlarge"><img src="../assets/img/en/13-faq.png" alt="CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes"></a><figcaption>CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes</figcaption></figure><a class="lb" id="z-en-13-faq-1" href="#fig-en-13-faq-1" title="Close"><img src="../assets/img/en/13-faq.png" alt="CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes"><span class="x">&times;</span></a>
 <h2>The Windows SmartScreen Warning</h2>
 <p><strong>The &quot;Unknown publisher&quot; message</strong></p>
 <p>The finished package carries no certificate authority (Authenticode) signature, so Windows reports the publisher as unknown when the file is started. This is not an error message and does not indicate malware: the package protects its contents with an internal Ed25519-based integrity check; Windows does not know that mechanism, because SmartScreen evaluates only standard PKI/Authenticode signatures, and therefore treats the file as unsigned.</p>

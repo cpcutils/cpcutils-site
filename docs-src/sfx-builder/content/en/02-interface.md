@@ -43,7 +43,7 @@ The **BUILD LOG** panel at the bottom provides real-time, plain-text execution f
 
 **Navigation and focus:** to scroll with the keyboard, click inside the file list or the build log panel - the focused panel gets a thin frame. The arrow keys then move one line, Page Up / Page Down one page, and Home / End jump to the top and bottom. The mouse wheel works anywhere over the panel, and the scrollbar can be dragged. In the profile drop-down the arrow keys move the selection, Enter loads it, and Delete removes it after a confirmation.
 
-## Settings
+## Settings: font size, update checks and code signing
 
 The gear icon (Ctrl+Q or Ctrl+,) opens the **Settings** window. Changes take effect with **Save**; **Cancel** discards them.
 
@@ -58,7 +58,7 @@ The gear icon (Ctrl+Q or Ctrl+,) opens the **Settings** window. Changes take eff
 | **Signing certificate** | The certificate used to sign the output, taken from the Windows certificate store; in automatic mode the code-signing certificate with the latest expiry. The **Refresh** button re-reads the list (for example after inserting a token). |
 | **Timestamp server** | The address of the RFC 3161 timestamp server; empty means the DigiCert server. |
 
-## About
+## About: version, licence status and GitHub links
 
 The **About** page shows the application data: the name, the version and the copyright line, followed by the licence state - **FREE**, or **PRO** with the expiry date - and the end of the update and support period when the licence includes one.
 

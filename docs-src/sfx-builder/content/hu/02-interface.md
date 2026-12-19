@@ -43,7 +43,7 @@ Az alsó részen található **BUILD NAPLÓ** panel valós idejű, szöveges vis
 
 **Navigáció és fókusz:** a billentyűzetes görgetéshez kattintson a fájllista vagy a build napló paneljére – a fókuszált panel vékony keretet kap. Onnantól a ↑ / ↓ egy sort, a Page Up / Page Down egy oldalt, a Home / End az elejére, illetve a végére ugrik. Az egérgörgő a panel fölött bárhol működik, a görgetősáv pedig húzható. A profil legördülő listában a nyilak a kijelölést mozgatják, az Enter betölti, a Delete pedig megerősítés után törli.
 
-## Beállítások
+## Beállítások: betűméret, frissítések és kódaláírás
 
 A fogaskerék ikon (Ctrl+Q vagy Ctrl+,) a **Beállítások** ablakot nyitja. A módosítások a **Mentés** gombbal lépnek életbe, a **Mégse** elveti őket.
 
@@ -58,7 +58,7 @@ A fogaskerék ikon (Ctrl+Q vagy Ctrl+,) a **Beállítások** ablakot nyitja. A m
 | **Aláírás tanúsítvány** | A kimenet aláírásához használt tanúsítvány a Windows tanúsítványtárából; automatikus módban a legkésőbb lejáró kódaláíró tanúsítvány. A **Frissítés** gomb újraolvassa a listát (például token bedugása után). |
 | **Időbélyeg-szerver** | Az RFC 3161 időbélyeg-szerver címe; üresen a DigiCert szerver. |
 
-## Névjegy
+## Névjegy: verzió, licencállapot és GitHub linkek
 
 A **Névjegy** lap az alkalmazás adatait mutatja: a nevet, a verziót és a szerzői jogi sort, alatta a licenc állapotát - **FREE**, illetve **PRO** a lejárati dátummal -, valamint a frissítési és támogatási időszak végét, ha a licenchez tartozik ilyen.
 

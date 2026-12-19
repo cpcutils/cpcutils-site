@@ -2,7 +2,7 @@
 
 A **Kimenet** lap határozza meg a generált futtatható állomány (.exe) paramétereit, beleértve a célkönyvtárat, a kimeneti fájlnevet, a tömörítési szintet és a vizuális megjelenést (ikon).
 
-![A Kimenet lap](../assets/img/hu/05-output.png)
+![A CPC 7z SFX Builder Kimenet lapja kimeneti mappával, fájlnévvel és tömörítési beállításokkal](../assets/img/hu/05-output.png)
 
 ## Kimeneti paraméterek
 
@@ -18,7 +18,7 @@ A **Kimenet** lap határozza meg a generált futtatható állomány (.exe) param
 
 Az ikon beállítása globálisan szinkronizált a **Forrás** és a **Kimenet** lapokon. Bármelyik mező módosítása ugyanazt a konfigurációs értéket frissíti. Megadás hiányában a rendszer az alapértelmezett CPC ikont alkalmazza.
 
-## A build lépései
+## Build lépések: kimeneti mappa, fájlnév és tömörítés
 
 1. Válasszon kimeneti mappát.
 2. Adjon meg fájlnevet, például `Illesztoprogram_v3`.

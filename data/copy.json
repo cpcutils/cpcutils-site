@@ -28,11 +28,11 @@
     "shots": [
       {
         "img": "launcher-main.png",
-        "alt": "CPC MInst Launcher with grouped tools, the search field and a group preview popup"
+        "alt": "CPC MInst Launcher (portable Windows menu) with grouped tool list, search field and group preview popup"
       },
       {
         "img": "hero-progress.png",
-        "alt": "CPC 7z SFX Builder building a package: source list, build log and the progress bar at 59%"
+        "alt": "CPC 7z SFX Builder – building a self-extracting EXE at 59% with source list and build log"
       }
     ]
   },
@@ -525,7 +525,7 @@
         "h": "Repack an existing self-extracting exe",
         "p": "Drop in a finished exe and the program lists its contents without running it. Change what you need, then repack – you do not have to start from scratch.",
         "img": "shot-builder-94.png",
-        "alt": "Repacking an existing package at 94% with the source list and build log",
+        "alt": "CPC 7z SFX Builder repacking an existing self-extracting EXE at 94% with source list and build log",
         "link": {
           "label": "Free Download",
           "href": "/download"
@@ -535,7 +535,7 @@
         "h": "A package that can prove itself",
         "p": "The Check page reports the config, the payload and the integrity separately, and says Passed only when every line is green. A customer's machine is the wrong place to find out.",
         "img": "shot-builder-verify.png",
-        "alt": "The Check page with a successful result: Config Authentic, Payload Intact, Result Passed – every line green",
+        "alt": "CPC 7z SFX Builder Check page after integrity verification passed: Config Authentic, Payload Intact, every line green",
         "reverse": false,
         "link": {
           "label": "See the pricing",
@@ -548,17 +548,17 @@
         "items": [
           {
             "img": "gal-verify.png",
-            "alt": "Verification result: configuration authentic, payload intact, result passed",
+            "alt": "CPC 7z SFX Builder integrity verification: configuration authentic, payload intact, result passed",
             "caption": "Every line green before you ship"
           },
           {
             "img": "builder-filelist.png",
-            "alt": "Source file list with the running count of files and total size",
+            "alt": "CPC 7z SFX Builder – source file list with current file count and total size",
             "caption": "Thousands of files – counted continuously while scanning"
           },
           {
             "img": "builder-preinstall.png",
-            "alt": "Run page with the preparation steps filled in, left to right",
+            "alt": "CPC 7z SFX Builder Run page with pre-install steps configured from left to right",
             "caption": "Preparation steps run in the order you set"
           }
         ]
@@ -595,7 +595,7 @@
       },
       "heroShot": {
         "img": "launcher-main.png",
-        "alt": "CPC MInst Launcher at its default window size: Windows PE profile, three groups of tools, search field and the info bar of the selected program"
+        "alt": "CPC MInst Launcher at its default window size: Windows PE profile, three tool groups, search field and info bar"
       },
       "sections": [
         {
@@ -625,7 +625,7 @@
       ],
       "spotlight": {
         "img": "launcher-dock.webp",
-        "alt": "The launcher docked at the right edge of the desktop: groups and tools, with the selected item's size and path in the info bar",
+        "alt": "CPC MInst Launcher docked at the right edge with grouped tools and selected item info bar",
         "h": "Two keystrokes instead of a scroll",
         "p": "Filtering happens directly on the open list – no indexing, no need to press Enter. Just type a few letters: the list narrows instantly, and the info bar shows the selected tool's size, path and supported system.",
         "link": {
@@ -658,11 +658,11 @@
           { "h": "Private browsing and WinPE support", "p": "With Shift+Enter the web search row opens directly in a private browser window. In WinPE — with no Start menu — the search relies purely on the profile's items and folders, while the web row stays available." }
         ],
         "img": "launcher-search-startmenu.webp",
-        "alt": "The Beacon over the desktop: Start menu results, Settings pages, the web row and the keycaps under the list",
+        "alt": "CPC MInst Launcher Ctrl+Q Beacon quick search over the desktop: Start menu results, Settings pages, web row and keycaps",
         "img2": "launcher-search-calc.webp",
-        "alt2": "A calculation in the Beacon: 150+80*3/2 = 270 as the first row",
+        "alt2": "CPC MInst Launcher Ctrl+Q Beacon calculator: 150+80*3/2 = 270 as the first row",
         "img3": "launcher-search-profile.webp",
-        "alt3": "The Beacon with matches from the profile and the Start menu — every row shows its source.",
+        "alt3": "CPC MInst Launcher Ctrl+Q Beacon quick search with profile and Start menu matches, each row showing its source",
         "cap3": "Each row shows where it comes from: the target path for a profile item, Start menu: … for a Windows program.",
         "docs": { "label": "Beacon in the docs", "href": "/docs/launcher/en/04-search.html" }
       },
@@ -767,7 +767,7 @@
         "h": "One item, every field",
         "p": "Name, target path, parameters, group and start folder in a single window. The icon can be changed with a single click, and the switches at the bottom control hidden launch, 64-bit filtering, the desktop shortcut and autorun.",
         "img": "launcher-editor-purple.webp",
-        "alt": "The item editor over the desktop: icon, display name, target path, arguments and the per-item switches, with the launcher list behind it",
+        "alt": "CPC MInst Launcher item editor over the desktop: icon, display name, target path, arguments and per-item switches",
         "reverse": true,
         "link": {
           "label": "Free Download",
@@ -780,12 +780,12 @@
         "items": [
           {
             "img": "launcher-profiles-window.webp",
-            "alt": "Profiles window of CPC MInst Launcher: the profile list and the actions below it",
+            "alt": "CPC MInst Launcher Profiles window with the profile list and actions below it",
             "caption": "Profiles — load, copy, rename, delete"
           },
           {
             "img": "launcher-groups.webp",
-            "alt": "The group manager with reorder buttons and the hidden flag",
+            "alt": "CPC MInst Launcher group manager with reorder buttons and hidden flag",
             "caption": "Group manager — reorder, rename, hide"
           }
         ]
@@ -825,27 +825,29 @@
       "click": "Click to open the gallery",
       "builderCover": "/assets/img/hero-progress.png",
       "launcherCover": "/assets/img/launcher-main.png",
+      "builderAlt": "CPC 7z SFX Builder – building a self-extracting EXE from a source folder or archive",
+      "launcherAlt": "CPC MInst Launcher (portable Windows menu) with grouped tool list and Ctrl+Q Beacon quick search",
       "builderDesc": "From source to finished package: the source tab, installer mode, the live build log and the check that proves the package is intact.",
       "launcherDesc": "Grouped tools, quick search, profiles and the item editor - the launcher's everyday screens, from Windows to WinPE.",
       "builder": [
-        { "src": "/assets/img/shot-builder-59.png", "alt": "CPC 7z SFX Builder building a package: source list, build log and the progress bar at 59%", "caption": "Build in progress: source list, log and the progress bar at 59%" },
-        { "src": "/assets/img/shot-builder-94.png", "alt": "CPC 7z SFX Builder repacking a package at 94%", "caption": "Repacking at 94%: the last step before the exe is written" },
-        { "src": "/docs/assets/img/en/04-source.png", "alt": "The Source tab with a selected archive and the validation list", "caption": "Source: archive or folder, validated before the build" },
-        { "src": "/docs/assets/img/en/08-installer.png", "alt": "The Installer tab", "caption": "Installer mode: shortcuts, uninstall entry, UAC" },
-        { "src": "/docs/assets/img/en/09-build.png", "alt": "Build in progress: log and progress bar", "caption": "Build log and progress in real time" },
-        { "src": "/docs/assets/img/en/11-verify.png", "alt": "The Check tab after a successful verification (green Passed state)", "caption": "Check: every line green before you ship" },
-        { "src": "/docs/assets/img/en/10-unpacker.png", "alt": "The Unpacker tab", "caption": "Unpacker: open a package without installing" },
-        { "src": "/docs/assets/img/en/12-license.png", "alt": "The License tab", "caption": "License: enter the key once" }
+        { "src": "/assets/img/shot-builder-59.png", "alt": "CPC 7z SFX Builder building a self-extracting EXE: source list, build log and progress bar at 59%", "caption": "Build in progress: source list, log and the progress bar at 59%" },
+        { "src": "/assets/img/shot-builder-94.png", "alt": "CPC 7z SFX Builder repacking an existing self-extracting EXE at 94% with source list and build log", "caption": "Repacking at 94%: the last step before the exe is written" },
+        { "src": "/docs/assets/img/en/04-source.png", "alt": "CPC 7z SFX Builder Source tab with selected archive and configuration validation list", "caption": "Source: archive or folder, validated before the build" },
+        { "src": "/docs/assets/img/en/08-installer.png", "alt": "CPC 7z SFX Builder installer wizard options: shortcuts, uninstall entry and UAC", "caption": "Installer mode: shortcuts, uninstall entry, UAC" },
+        { "src": "/docs/assets/img/en/09-build.png", "alt": "CPC 7z SFX Builder building a self-extracting EXE with live build log and progress bar", "caption": "Build log and progress in real time" },
+        { "src": "/docs/assets/img/en/11-verify.png", "alt": "CPC 7z SFX Builder Check page after integrity verification passed, every line green", "caption": "Check: every line green before you ship" },
+        { "src": "/docs/assets/img/en/10-unpacker.png", "alt": "CPC 7z SFX Builder Unpacker tab opening a self-extracting EXE without installing it", "caption": "Unpacker: open a package without installing" },
+        { "src": "/docs/assets/img/en/12-license.png", "alt": "CPC 7z SFX Builder License tab with Pro licence activation and licence ID", "caption": "License: enter the key once" }
       ],
       "launcher": [
-        { "src": "/assets/img/shot-launcher.png", "alt": "CPC MInst Launcher on the desktop with a group preview popup", "caption": "Grouped tool list with a group preview on the desktop" },
-        { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "The launcher window with a grouped tool list and the info bar.", "caption": "Grouped tool list with the info bar" },
+        { "src": "/assets/img/shot-launcher.png", "alt": "CPC MInst Launcher (portable Windows menu) on the desktop with group preview popup", "caption": "Grouped tool list with a group preview on the desktop" },
+        { "src": "/docs/launcher/assets/img/en/01-what-is-it.webp", "alt": "CPC MInst Launcher (portable Windows menu) with grouped tool list and info bar", "caption": "Grouped tool list with the info bar" },
         { "src": "/docs/launcher/assets/img/en/02-interface-editor.webp", "alt": "The item editor: icon, display name, target path, arguments, group, start folder, desktop name and the per-item switches.", "caption": "Edit an item: icon, name, path, arguments" },
         { "src": "/docs/launcher/assets/img/en/03-groups.webp", "alt": "The group manager with reorder buttons and the hidden flag.", "caption": "Group manager: order, rename, hide" },
-        { "src": "/docs/launcher/assets/img/en/04-search.webp", "alt": "The quick search window with matches from the profile and from the Start menu.", "caption": "Quick search: profile and Start menu" },
+        { "src": "/docs/launcher/assets/img/en/04-search.webp", "alt": "CPC MInst Launcher Ctrl+Q Beacon quick search with matches from the profile and Start menu", "caption": "Quick search: profile and Start menu" },
         { "src": "/docs/launcher/assets/img/en/05-profiles.webp", "alt": "The profile switch in the top bar with the profile actions.", "caption": "Profiles: switch in the top bar" },
         { "src": "/docs/launcher/assets/img/en/06-icons.webp", "alt": "The icon picker: file icons and library icons in one grid.", "caption": "Icon picker: file icons and library icons" },
-        { "src": "/docs/launcher/assets/img/en/07-winpe.webp", "alt": "The launcher running in WinPE with the PE profile and desktop shortcuts.", "caption": "The same list in WinPE" }
+        { "src": "/docs/launcher/assets/img/en/07-winpe.webp", "alt": "CPC MInst Launcher running in WinPE with the PE profile and desktop shortcuts", "caption": "The same list in WinPE" }
       ]
     },
     "faq": {

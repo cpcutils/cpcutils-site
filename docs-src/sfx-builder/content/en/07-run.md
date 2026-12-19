@@ -2,7 +2,7 @@
 
 The **Run** tab configures the post-extraction execution sequence. This includes launching primary executables, deploying scripts, or displaying graphical completion notifications.
 
-![The Run tab](../assets/img/en/07-run.png)
+![CPC 7z SFX Builder Run tab for choosing the primary executable and post-unpack actions](../assets/img/en/07-run.png)
 
 ## Execution Parameters
 
@@ -33,7 +33,7 @@ With a Free license the splash screen and the progress bar cannot be turned off 
 
 The two windows follow each other: the **splash screen** finishes first (for the configured minimum time), and only then does the **progress bar** appear, when the extraction starts.
 
-![The progress bar during extraction](../assets/img/en/07-run-progress.png)
+![CPC 7z SFX Builder self-extracting EXE extraction progress bar during package launch](../assets/img/en/07-run-progress.png)
 
 ## Extraction folder
 
@@ -58,7 +58,7 @@ The extraction folder is always named after the **product**, so the user can fin
 3. Specify **Parameters** if the executable requires them.
 4. Enter a **Finish message** (installer mode only) if a completion notification is required.
 
-## Using the list
+## Program selector list
 
 The **Program to run**, **Run after install** and **Pre-install files** fields open the same selector, and the list contains the **complete** set of executable files in the source (there is no item limit).
 

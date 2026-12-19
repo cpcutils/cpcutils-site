@@ -48,7 +48,7 @@ A lista alján összesítő sor áll: hány fájl van a forrásban, mekkora az �
 
 A kijelölt elem útvonala `Ctrl + C`-vel a vágólapra másolható.
 
-## Navigáció
+## Fájllista navigációja és gyorsbillentyűk
 
 | Művelet | Hatás |
 |---|---|
@@ -61,7 +61,7 @@ A kijelölt elem útvonala `Ctrl + C`-vel a vágólapra másolható.
 
 A lista fölötti és alatti terület, valamint a görgetősáv a hosszú listáknál is stabilan kezelhető: a görgető húzható, a sávjára kattintva pedig oldalanként lép.
 
-## Kijelölés
+## Több fájl kijelölése a fájllistában
 
 A lista egyszerre több elem kijelölését is támogatja, a hagyományos fájlkezelők mintájára.
 

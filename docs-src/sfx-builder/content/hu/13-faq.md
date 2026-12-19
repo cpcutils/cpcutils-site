@@ -1,6 +1,6 @@
 # Hibaelhárítás és GYIK
 
-## Általános specifikációk
+## Önálló csomagok: archiváló eszközök és futtatókörnyezet
 
 **Szükséges külső archiváló szoftver (pl. 7-Zip) a célgépen?**
 
@@ -46,7 +46,7 @@ Megoldás: végpontvédelmi beavatkozás gyanúja. Adja hozzá a forráskönyvt�
 **A jelszó nem tartalmazhat idézőjelet**
 Megoldás: szintaktikai hiba. Távolítsa el a `"` karaktert a titkosítási kulcsból.
 
-![Hibaelhárítási referencia](../assets/img/hu/13-faq.png)
+![A CPC 7z SFX Builder hibaelhárítási referenciája SmartScreen-figyelmeztetésekhez és build hibakódokhoz](../assets/img/hu/13-faq.png)
 
 ## A Windows SmartScreen figyelmeztetése
 

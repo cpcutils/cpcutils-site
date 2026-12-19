@@ -29,7 +29,7 @@ Installer mode transforms a standard SFX payload into a fully featured Windows s
 
 Enabling **Start the wizard during install (3 steps)** overrides the silent extraction process with a three-step interactive UI: **Welcome**, **Choose the install folder**, and **Ready to install**. With the wizard the package is always interactive, so **Package appearance** on the **Password** page is not editable, and **Ask** becomes available in **If the file exists** on the **Output** page.
 
-![The Installer tab](../assets/img/en/08-installer.png)
+![CPC 7z SFX Builder Installer tab with installer wizard, shortcuts, uninstall entry and UAC](../assets/img/en/08-installer.png)
 
 ## Runtime Execution Flow
 

@@ -2,7 +2,7 @@
 
 A **Futtatás** lap a kicsomagolást követő végrehajtási szekvenciát konfigurálja, beleértve az elsődleges programok és szkriptek indítását, vagy a folyamat végét jelző értesítések megjelenítését.
 
-![A Futtatás lap](../assets/img/hu/07-run.png)
+![A CPC 7z SFX Builder Futtatás lapja az elsődleges program és a kicsomagolás utáni műveletek beállításához](../assets/img/hu/07-run.png)
 
 ## Futtatási paraméterek
 
@@ -33,7 +33,7 @@ Free licenccel az indítóképernyő és a folyamatjelző sáv nem kapcsolható 
 
 A két ablak sorban követi egymást: az indítóképernyő előbb lefut (a beállított minimum ideig), és csak utána jelenik meg a folyamatjelző sáv, amikor a kicsomagolás elkezdődik.
 
-![A folyamatjelző sáv kicsomagolás közben](../assets/img/hu/07-run-progress.png)
+![A CPC 7z SFX Builder önkicsomagoló EXE kicsomagolási folyamatjelzője csomagindításkor](../assets/img/hu/07-run-progress.png)
 
 ## Kicsomagolás helye
 
@@ -58,7 +58,7 @@ A kicsomagolási mappa neve mindig a terméknév, hogy a felhasználó könnyen 
 3. Adjon meg paramétereket, ha a futtatható állomány igényli.
 4. Adjon meg befejezési üzenetet (telepítő módban), ha befejezési értesítés szükséges.
 
-## A lista használata
+## Programválasztó lista
 
 A **Futtatandó program**, a **Futtatás telepítés után** és az **Előkészítő fájlok** mezőnél ugyanaz a választó nyílik meg, és a lista a forrás **teljes** futtatható állomány-készletét tartalmazza (nincs darabszám-korlát).
 

@@ -2,7 +2,7 @@
 
 The **Output** tab defines the final executable parameters, including the destination directory, filename, compression level, and graphical assets (icon).
 
-![The Output tab](../assets/img/en/05-output.png)
+![CPC 7z SFX Builder Output tab with output folder, file name and compression settings](../assets/img/en/05-output.png)
 
 ## Output Settings
 
@@ -18,7 +18,7 @@ The **Output** tab defines the final executable parameters, including the destin
 
 The executable icon setting is globally synchronized across the **Source** and **Output** tabs. Modifying either field updates the same underlying configuration value. If omitted, the default CPC icon is applied.
 
-## Build Steps
+## Build steps: output folder, file name and compression
 
 1. Select an **Output folder**.
 2. Specify a **File name**, for example `DriverPack_v3`.
