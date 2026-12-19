@@ -3,7 +3,8 @@
     "title": "Útmutatók",
     "links": [
       ["7z-ből EXE", "7zip-bol-exe"],
-      ["WinPE gyorsindító", "winpe-gyorsindito"]
+      ["WinPE gyorsindító", "winpe-gyorsindito"],
+      ["Könnyű gyorsindító", "konnyu-windows-gyorsindito"]
     ]
   },
   "builder": {
@@ -68,6 +69,32 @@
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy tekintse meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher megtekintése",
     "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a>."
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a> vagy a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows gyorsindító útmutatót</a>."
+  },
+  "lightweight": {
+    "breadcrumb": "Könnyű Windows gyorsindító",
+    "title": "Könnyű Windows gyorsindító (.NET nélkül) | CPC Utils",
+    "metaDescription": "Könnyű Windows gyorsindító, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
+    "h1": "Könnyű Windows gyorsindító – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
+    "definition": "A CPC MInst Launcher egy .NET nélküli, könnyű Windows gyorsindító, egyben a Flow Launcher, a PowerToys Run és a Biniware Run alternatívája: egyetlen natív Win64 EXE telepítő és háttérszolgáltatások nélkül. Csoportosított vizuális listát egyesít a Ctrl+Q Beacon gyorskeresővel és a Ctrl+F azonnali szűréssel, ugyanazzal az INI profillal Windows és WinPE alatt.",
+    "blockTitle": "Miért számít a könnyű gyorsindító",
+    "blockItems": [
+      "Egyetlen natív Win64 EXE: nincs .NET futtatókörnyezet, nincs telepítő és nincsenek háttérszolgáltatások.",
+      "A csoportosított vizuális lista láthatóvá teszi a ritkán használt eszközöket is; a Ctrl+Q Beacon és a Ctrl+F ugyanazt a listát szűri.",
+      "Ugyanaz az INI profil és eszközlista utazik pendrive-on Windowsból WinPE-be."
+    ],
+    "tableTitle": "Modern .NET-alapú indítók vs CPC MInst Launcher",
+    "tableHead": ["Szempont", "Modern .NET-alapú indítók (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Futtatókörnyezet és telepítés", ".NET-alapú alkalmazások; a PowerToys telepítővel és háttérszolgáltatásokkal fut.", "Egyetlen natív Win64 EXE; nincs .NET, nincs telepítő és nincsenek háttérszolgáltatások."],
+      ["Kezelőfelület", "Keresősávra épülő (Flow Launcher, PowerToys Run) vagy lebegő menüs (Biniware Run) működés", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
+      ["Hordozhatóság és WinPE", "A hordozhatóság változó; a .NET-alapú indítók .NET nélkül nem indulnak el WinPE-ben.", "Egyetlen INI profil pendrive-on, ugyanaz Windows és WinPE alatt; ott is fut, ahol nincs .NET."],
+      ["Mire való", "Plugin-ökoszisztéma és rendszereszközök (pl. Flow Launcher pluginok, PowerToys eszközök).", "Programok, mappák és szervizeszközök gyors, tiszta indítása; nem váltja ki a PowerToys teljes eszköztárát vagy a Flow Launcher plugin-ökoszisztémáját."]
+    ],
+    "tableNote": "Ez az összehasonlítás csak a programindításra vonatkozik. A CPC MInst Launcher nem váltja ki a PowerToys rendszereszközeit (FancyZones, Color Picker és mások) vagy a Flow Launcher plugin-ökoszisztémáját.",
+    "ctaTitle": "Próbáljon ki egy .NET nélküli, könnyű gyorsindítót",
+    "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
+    "productLabel": "CPC MInst Launcher megtekintése",
+    "downloadLabel": "Ingyenes letöltés"
   }
 }

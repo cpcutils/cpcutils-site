@@ -3,7 +3,8 @@
     "title": "Guides",
     "links": [
       ["7-Zip to EXE", "7zip-to-exe"],
-      ["WinPE Launcher", "winpe-launcher"]
+      ["WinPE Launcher", "winpe-launcher"],
+      ["Lightweight Launcher", "lightweight-windows-launcher"]
     ]
   },
   "builder": {
@@ -68,6 +69,32 @@
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "See CPC MInst Launcher",
     "downloadLabel": "Free download",
-    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>."
+    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a> or the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a>."
+  },
+  "lightweight": {
+    "breadcrumb": "Lightweight Windows Launcher",
+    "title": "Lightweight Windows Launcher (No .NET) | CPC Utils",
+    "metaDescription": "Lightweight Windows launcher and Flow Launcher, PowerToys Run, Biniware Run alternative: native Win64 EXE, no .NET, no installer.",
+    "h1": "Lightweight Windows launcher – a Flow Launcher and PowerToys Run alternative without .NET",
+    "definition": "CPC MInst Launcher is a lightweight Windows launcher and a Flow Launcher, PowerToys Run and Biniware Run alternative: one native Win64 EXE with no .NET, no installer and no background services. It combines a grouped visual tool list with the Ctrl+Q Beacon quick search and Ctrl+F instant filtering, using the same INI profile in Windows and WinPE.",
+    "blockTitle": "Why a lightweight launcher matters",
+    "blockItems": [
+      "One native Win64 EXE: no .NET runtime, no installer and no background services.",
+      "A grouped visual list keeps rarely used tools visible; Ctrl+Q Beacon and Ctrl+F filter the same list.",
+      "The same INI profile and tool list travel on a USB drive from Windows into WinPE."
+    ],
+    "tableTitle": "Modern .NET launchers vs CPC MInst Launcher",
+    "tableHead": ["Aspect", "Modern .NET launchers (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Runtime & installation", ".NET-based applications; PowerToys is installed and runs background services.", "Single native Win64 EXE; no .NET, no installer and no background services."],
+      ["Interface", "Search-bar focused (Flow Launcher, PowerToys Run) or floating menu (Biniware Run)", "Grouped visual list, Ctrl+Q Beacon quick search and Ctrl+F instant filtering in one window."],
+      ["Portability & WinPE", "Portable use varies; .NET-based launchers do not start in WinPE without .NET.", "One INI profile on a USB drive, the same in Windows and WinPE; runs where .NET is absent."],
+      ["What it is for", "Plugin ecosystems and system utilities (e.g. Flow Launcher plugins, PowerToys tools).", "Fast, clean launching of programs, folders and service tools; not a replacement for PowerToys' full toolkit or Flow Launcher's plugin ecosystem."]
+    ],
+    "tableNote": "This comparison covers program launching only. CPC MInst Launcher does not replace PowerToys' system utilities (FancyZones, Color Picker and others) or Flow Launcher's plugin ecosystem.",
+    "ctaTitle": "Try a lightweight launcher without .NET",
+    "ctaText": "See CPC MInst Launcher or download the portable EXE.",
+    "productLabel": "See CPC MInst Launcher",
+    "downloadLabel": "Free download"
   }
 }
