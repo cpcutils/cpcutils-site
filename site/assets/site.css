@@ -179,6 +179,7 @@ a:hover{color:var(--accent-text)}
 .cta-inner p{margin-bottom:26px}
 .cta-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .cta-inner .cta-links{margin:18px 0 0;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;font-size:.88rem;color:var(--text-dim)}
+.cta-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .cta-links a{color:var(--accent-link)}
 .cta-links a:hover{color:var(--text)}
 .dl-gh{margin-top:10px;font-size:.86rem}
