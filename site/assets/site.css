@@ -314,6 +314,7 @@ a:hover{color:var(--accent-text)}
 .cmp-table tbody th{color:var(--text);font-weight:600;white-space:nowrap}
 .cmp-table tbody td{color:var(--text-soft)}
 .cmp-table th:last-child,.cmp-table td:last-child{background:rgba(91,75,196,.07)}
+.table-date{margin:6px 0 0;font-size:.78rem;color:var(--text-dim)}
 .foot-guides{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:30px;padding-top:18px;border-top:1px solid var(--border);font-size:.86rem;color:var(--text-dim)}
 .foot-guides strong{color:var(--text-dim);font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
 .foot-guides a{color:var(--text-soft)}

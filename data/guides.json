@@ -60,11 +60,12 @@
     "tableHead": ["Aspect", "Legacy USB / WinPE launchers (e.g. MInstAll, PStart, ASuite)", "CPC MInst Launcher"],
     "tableRows": [
       ["Architecture & dependencies", "Legacy 32-bit builds", "Native Win64 EXE; no .NET or external runtime."],
-      ["Development status", "Discontinued or rarely updated projects", "Actively developed (current release: 1.0.8.48)."],
+      ["Development status", "Discontinued or rarely updated projects", "Active development (see Changelog)."],
       ["Navigation & search", "Traditional menu list", "Grouped visual list, Ctrl+Q Beacon quick search and Ctrl+F instant filtering in one window."],
       ["WinPE & compatibility", "WinPE support and profile format vary by tool", "Same INI profile in Windows and WinPE; reads and writes the MInstAll profile format."]
     ],
     "tableNote": "PortableApps, SyMenu and LiberKey are packaged ecosystems built on their own package format or an external runtime (.NET). CPC MInst Launcher works directly with any existing EXE or folder and also runs in WinPE, where .NET-based launchers cannot start.",
+    "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Take one tool list from Windows into WinPE",
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "See CPC MInst Launcher",
@@ -92,6 +93,7 @@
       ["What it is for", "Plugin ecosystems and system utilities (e.g. Flow Launcher plugins, PowerToys tools).", "Fast, clean launching of programs, folders and service tools; not a replacement for PowerToys' full toolkit or Flow Launcher's plugin ecosystem."]
     ],
     "tableNote": "This comparison covers program launching only. CPC MInst Launcher does not replace PowerToys' system utilities (FancyZones, Color Picker and others) or Flow Launcher's plugin ecosystem.",
+    "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Try a lightweight launcher without .NET",
     "ctaText": "See CPC MInst Launcher or download the portable EXE.",
     "productLabel": "See CPC MInst Launcher",

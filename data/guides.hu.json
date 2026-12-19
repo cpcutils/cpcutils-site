@@ -60,11 +60,12 @@
     "tableHead": ["Szempont", "Hagyományos USB / WinPE indítók (pl. MInstAll, PStart, ASuite)", "CPC MInst Launcher"],
     "tableRows": [
       ["Architektúra és függőségek", "Régi 32 bites felépítés", "Natív Win64 EXE, .NET és külső futtatókörnyezet nélkül."],
-      ["Fejlesztés állapota", "Leállt vagy ritkán frissített projektek", "Aktív fejlesztés (aktuális kiadás: 1.0.8.48)."],
+      ["Fejlesztés állapota", "Leállt vagy ritkán frissített projektek", "Aktív fejlesztés (lásd: Változásnapló)."],
       ["Navigáció és keresés", "Hagyományos menülista", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
       ["WinPE és kompatibilitás", "A WinPE-támogatás és a profilformátum eszközönként változik", "Azonos INI profil Windows és WinPE alatt, MInstAll profilformátum-kompatibilitás."]
     ],
     "tableNote": "A PortableApps, a SyMenu és a LiberKey saját csomagformátumra vagy külső futtatókörnyezetre (.NET) épülő ökoszisztéma. A CPC MInst Launcher bármilyen meglévő EXE-t és mappát közvetlenül kezel, és WinPE alatt is megbízhatóan fut, ahol a .NET-es indítók nem indulnak el.",
+    "tableDate": "Összehasonlítás állapota: 2026. december.",
     "ctaTitle": "Vigye ugyanazt az eszközlistát Windowsból WinPE-be",
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy tekintse meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher megtekintése",
@@ -92,6 +93,7 @@
       ["Mire való", "Plugin-ökoszisztéma és rendszereszközök (pl. Flow Launcher pluginok, PowerToys eszközök).", "Programok, mappák és szervizeszközök gyors, tiszta indítása; nem váltja ki a PowerToys teljes eszköztárát vagy a Flow Launcher plugin-ökoszisztémáját."]
     ],
     "tableNote": "Ez az összehasonlítás csak a programindításra vonatkozik. A CPC MInst Launcher nem váltja ki a PowerToys rendszereszközeit (FancyZones, Color Picker és mások) vagy a Flow Launcher plugin-ökoszisztémáját.",
+    "tableDate": "Összehasonlítás állapota: 2026. december.",
     "ctaTitle": "Próbáljon ki egy .NET nélküli, könnyű gyorsindítót",
     "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
     "productLabel": "CPC MInst Launcher megtekintése",

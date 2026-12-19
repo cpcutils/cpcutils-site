@@ -448,7 +448,7 @@
       "metaDescription": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t.",
       "h1": "CPC 7z SFX Builder",
       "featureList": ["Grafikus 7-Zip SFX készítő", "Önkicsomagoló EXE mappából vagy archívumból", "Választható telepítő mód parancsikonokkal, eltávolítási bejegyzéssel és UAC-val", "Beépített ellenőrzés a kész csomaghoz", "Hordozható 64 bites Windows EXE", "12 felületi nyelv"],
-      "softwareRequirements": "Windows 10 / 11 (64 bites), WinPE",
+      "softwareRequirements": "Windows 10 / 11 (64 bites)",
       "lead": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t. Az eredmény egyetlen hordozható EXE, választható telepítő móddal és beépített ellenőrzéssel.",
       "secondary": {
         "label": "Dokumentáció",

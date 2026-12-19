@@ -448,7 +448,7 @@
       "metaDescription": "CPC 7z SFX Builder: 7-Zip SFX GUI and SFX maker for Windows. Create a self-extracting 7-Zip EXE without command-line scripts or config.txt.",
       "h1": "CPC 7z SFX Builder",
       "featureList": ["Graphical 7-Zip SFX builder", "Self-extracting EXE from a folder or archive", "Optional installer mode with shortcuts, uninstall entry and UAC", "Built-in verification of the finished package", "Portable 64-bit Windows executable", "12 interface languages"],
-      "softwareRequirements": "Windows 10 / 11 (64-bit), WinPE",
+      "softwareRequirements": "Windows 10 / 11 (64-bit)",
       "lead": "CPC 7z SFX Builder is a 7-Zip SFX GUI and SFX maker for Windows: create a self-extracting 7-Zip EXE from a folder or archive without command-line scripts or config.txt. The result is one portable EXE with optional installer mode and built-in verification.",
       "secondary": {
         "label": "Docs",

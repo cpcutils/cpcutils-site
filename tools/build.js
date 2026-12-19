@@ -210,14 +210,19 @@ function productNode(p, c) {
   };
   const pricingProduct = (copy.pricing && copy.pricing.products || []).find(x => x.name === p.name);
   if (pricingProduct && pricingProduct.plans) {
-    data.offers = pricingProduct.plans.map(plan => ({
-      '@type': 'Offer',
-      name: plan.name,
-      price: String(plan.price).replace(/[^0-9.]/g, ''),
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      url: SITE + (HU ? '/hu' : '') + '/buy'
-    }));
+    data.offers = pricingProduct.plans.map(plan => {
+      const price = String(plan.price).replace(/[^0-9.]/g, '');
+      return {
+        '@type': 'Offer',
+        name: plan.name,
+        price,
+        priceCurrency: 'USD',
+        availability: price === '0' || price === '0.0' || price === '0.00'
+          ? 'https://schema.org/InStock'
+          : 'https://schema.org/PreOrder',
+        url: SITE + (HU ? '/hu' : '') + '/buy'
+      };
+    });
   }
   if (c.featureList) data.featureList = c.featureList;
   if (p.api) data.downloadUrl = SITE + (HU ? '/hu' : '') + '/download';
@@ -513,6 +518,7 @@ function guidePage(id) {
         <div class="section-head"><h2 class="reveal">${esc(g.tableTitle)}</h2></div>
         <div class="cmp-wrap"><table class="cmp-table"><thead><tr>${tableHead}</tr></thead><tbody>${tableRows}</tbody></table></div>
         <p class="hint" style="margin-top:14px">${esc(g.tableNote)}</p>
+        ${g.tableDate ? `<p class="table-date">${esc(g.tableDate)}</p>` : ''}
       </div></section>
       <section class="cta-band"><div class="wrap cta-inner">
         <h2>${esc(g.ctaTitle)}</h2><p>${esc(g.ctaText)}</p>
