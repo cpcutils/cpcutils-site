@@ -125,4 +125,4 @@ The editor writes through the bundled 7-Zip, so the writable formats follow what
 
 RAR, CAB and ISO are read-only: 7-Zip can list and extract them but cannot write into them (RAR is a closed format). In those formats the builder shows a message before it would start the operation, instead of failing with a 7-Zip error. gz/bz2/xz are single-stream compressions: only the stored name can be changed.
 
-![The Source tab with a selected archive and the validation list](../assets/img/en/04-source.png)
+![The Source tab with a selected archive and the validation list](../assets/img/en/04-source.webp)

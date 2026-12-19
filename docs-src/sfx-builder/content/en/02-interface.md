@@ -23,7 +23,7 @@ The interface consists of ten primary configuration pages: **Source**, **Output*
 
 The **BUILD LOG** panel at the bottom provides real-time, plain-text execution feedback. It uses a monospace font and color-coded lines to visually distinguish errors from standard operational messages. The status bar below indicates the current state.
 
-![The main builder window with the top bar, page tabs, and build log visible](../assets/img/en/02-interface.png)
+![The main builder window with the top bar, page tabs, and build log visible](../assets/img/en/02-interface.webp)
 
 ## Keyboard shortcuts
 

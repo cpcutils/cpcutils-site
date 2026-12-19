@@ -2,7 +2,7 @@
 
 The **Output** tab defines the final executable parameters, including the destination directory, filename, compression level, and graphical assets (icon).
 
-![CPC 7z SFX Builder Output tab with output folder, file name and compression settings](../assets/img/en/05-output.png)
+![CPC 7z SFX Builder Output tab with output folder, file name and compression settings](../assets/img/en/05-output.webp)
 
 ## Output Settings
 

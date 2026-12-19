@@ -46,7 +46,7 @@ Resolution: potential endpoint security interference. Add the source directory a
 **The password must not contain a double quote**
 Resolution: syntax error. Remove the `"` character from the encryption key.
 
-![CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes](../assets/img/en/13-faq.png)
+![CPC 7z SFX Builder troubleshooting reference for SmartScreen warnings and build error codes](../assets/img/en/13-faq.webp)
 
 ## The Windows SmartScreen Warning
 

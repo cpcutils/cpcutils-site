@@ -2,7 +2,7 @@
 
 The **Password** tab sets the password of the finished package, and controls how the package presents itself when it runs. This is not the password of the source archive: the **Source** tab handles that separately, and the two serve different purposes.
 
-![CPC 7z SFX Builder Password tab with package encryption and appearance options](../assets/img/en/06-password.png)
+![CPC 7z SFX Builder Password tab with package encryption and appearance options](../assets/img/en/06-password.webp)
 
 | Field | Function |
 |---|---|

@@ -25,4 +25,4 @@ The reset action (↺ icon, Ctrl+R) loads `_base.json`: every field returns to i
 
 Passwords stored within a profile are secured using Windows DPAPI encryption, preventing plain-text extraction from the JSON file.
 
-![The Profile drop-down menu and save controls in the top bar](../assets/img/en/03-profiles.png)
+![The Profile drop-down menu and save controls in the top bar](../assets/img/en/03-profiles.webp)

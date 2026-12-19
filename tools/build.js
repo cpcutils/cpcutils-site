@@ -31,6 +31,78 @@ const versionOf = (id) => { const r = latestRelease(id); return r ? r.version : 
 const fmtSize = b => (b === undefined || b === null) ? '\u2014' : (b >= 1048576 ? (b / 1048576).toFixed(1) + ' MB' : Math.round(b / 1024) + ' KB');
 
 const BUILDV = Date.now().toString(36);
+/* ---------- kep optimalizalas (2026-12-19): lossless WebP + width/height + loading/decoding ---------- */
+const IMG_DIMS = new Map();
+function imgDims(file) {
+  let v = IMG_DIMS.get(file); if (v) return v;
+  try {
+    const b = fs.readFileSync(file);
+    if (b[0] === 0x89 && b[1] === 0x50) {
+      v = { w: b.readUInt32BE(16), h: b.readUInt32BE(20) };
+    } else if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const c = b.toString('ascii', 12, 16);
+      if (c === 'VP8X') v = { w: 1 + b.readUIntLE(24, 3), h: 1 + b.readUIntLE(27, 3) };
+      else if (c === 'VP8L') { const bits = b.readUInt32LE(21); v = { w: 1 + (bits & 0x3FFF), h: 1 + ((bits >> 14) & 0x3FFF) }; }
+      else if (c === 'VP8 ') v = { w: b.readUInt16LE(26) & 0x3FFF, h: b.readUInt16LE(28) & 0x3FFF };
+    }
+  } catch {}
+  if (!v || !v.w || !v.h) { v = null; } else { IMG_DIMS.set(file, v); }
+  return v;
+}
+const WEBP_AVAILABLE = (() => {
+  const set = new Set();
+  const scan = (dir, prefix) => {
+    try { for (const n of fs.readdirSync(dir)) if (/\.webp$/i.test(n)) set.add(prefix + n); } catch {}
+  };
+  scan(path.join(ROOT, 'site', 'assets', 'img'), '/assets/img/');
+  scan(path.join(ROOT, 'docs-src', 'sfx-builder', 'assets', 'img', 'en'), '/docs/assets/img/en/');
+  scan(path.join(ROOT, 'site', 'docs', 'launcher', 'assets', 'img', 'en'), '/docs/launcher/assets/img/en/');
+  return set;
+})();
+function toWebpStr(s) {
+  if (typeof s !== 'string' || s.indexOf('.png') === -1) return s;
+  return s.replace(/[A-Za-z0-9_./-]+\.png/g, (m) => {
+    let cand;
+    if (m.startsWith('/')) cand = m.replace(/\.png$/, '.webp');
+    else if (m.includes('/')) cand = m.replace(/\.png$/, '.webp');
+    else cand = '/assets/img/' + m.replace(/\.png$/, '.webp');
+    return WEBP_AVAILABLE.has(cand) ? m.replace(/\.png$/, '.webp') : m;
+  });
+}
+function webpify(v) {
+  if (Array.isArray(v)) { for (let i = 0; i < v.length; i++) { if (typeof v[i] === 'string') v[i] = toWebpStr(v[i]); else webpify(v[i]); } }
+  else if (v && typeof v === 'object') { for (const k of Object.keys(v)) { if (typeof v[k] === 'string') v[k] = toWebpStr(v[k]); else webpify(v[k]); } }
+}
+webpify(copy); webpify(products); webpify(GUIDES);
+function enhanceImgs(html, outFile) {
+  return html.replace(/<img\b([^>]*)>/g, (full, attrs) => {
+    if (/\bid="lb-img"/.test(attrs)) return full;
+    const sm = attrs.match(/\bsrc="([^"]+)"/);
+    if (!sm) return full;
+    const raw = sm[1];
+    const qi = raw.indexOf('?');
+    const sp = qi === -1 ? raw : raw.slice(0, qi);
+    const q = qi === -1 ? '' : raw.slice(qi);
+    if (/^(https?:|data:)/i.test(sp)) return full;
+    const base = sp.startsWith('/') ? OUT : path.dirname(outFile);
+    let abs = path.join(base, sp.replace(/^\/+/, ''));
+    let nsp = sp;
+    if (/\.png$/i.test(sp)) {
+      const wp = abs.replace(/\.png$/i, '.webp');
+      if (fs.existsSync(wp)) { nsp = sp.replace(/\.png$/i, '.webp'); abs = wp; }
+    }
+    if (!fs.existsSync(abs)) return full;
+    let a = attrs.replace(/\bsrc="[^"]+"/, 'src="' + nsp + q + '"');
+    const d = imgDims(abs);
+    if (d) {
+      if (!/\bwidth="/.test(a)) a += ' width="' + d.w + '"';
+      if (!/\bheight="/.test(a)) a += ' height="' + d.h + '"';
+    }
+    if (!/\bdecoding="/.test(a)) a += ' decoding="async"';
+    if (!/\bloading="/.test(a) && !/fetchpriority="high"/.test(a)) a += ' loading="lazy"';
+    return '<img' + a + '>';
+  });
+}
 // Google Search Console / Bing Webmaster verification meta kódok (data/site-verification.json: { google, bing })
 const VERIFY = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'site-verification.json'), 'utf8')); } catch { return {}; } })();
 // IndexNow kulcs (data/indexnow-key.txt) -> a site gyokerében <kulcs>.txt
@@ -47,7 +119,7 @@ const orgNode = {
   legalName: 'Central PC Service Szolgáltató Betéti Társaság',
   url: SITE + '/',
   logo: SITE + '/assets/apple-touch-icon.png',
-  image: SITE + '/assets/img/hero-progress.png',
+  image: SITE + '/assets/img/hero-progress.webp',
   foundingDate: '2016',
   address: { '@type': 'PostalAddress', streetAddress: 'Anikó utca 12. 9. em. 28.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' },
   location: { '@type': 'Place', name: 'Central PC shop', address: { '@type': 'PostalAddress', streetAddress: 'Nagy Imre út 32.', postalCode: '7632', addressLocality: 'Pécs', addressCountry: 'HU' } },
@@ -295,8 +367,8 @@ const home = page({
       <a class="version-pill reveal" href="/download"><b id="version-text">${esc(versionOf('sfx-builder') || copy.hero.pillTop || '')}</b></a>
     </div>
     <div class="shots reveal">
-      <div class="shot shot-back"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[0].alt)}"></div></div>
-      <div class="shot shot-main"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[1].alt)}"></div></div>
+      <div class="shot shot-back"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[0].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[0].alt)}" loading="eager"></div></div>
+      <div class="shot shot-main"><div class="zoomwrap" data-zoom="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${copy.hero.shots[1].img}?v=${BUILDV}" alt="${esc(copy.hero.shots[1].alt)}" fetchpriority="high"></div></div>
       <div class="shot-card"><div class="k">${esc(copy.hero.shotCard.k)}</div><p>${esc(copy.hero.shotCard.p)}</p></div>
     </div>
   </div>
@@ -378,7 +450,7 @@ const home = page({
 function productPage(id) {
   const p = products.products.find(x => x.id === id);
   const c = copy.productPages[id];
-  const zoom = (s, lazy) => `<div class="zoomwrap reveal" data-zoom="/assets/img/${s.img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${s.img}?v=${BUILDV}" alt="${esc(s.alt)}"${lazy ? ' loading="lazy"' : ''}></div>`;
+  const zoom = (s, lazy, high) => `<div class="zoomwrap reveal" data-zoom="/assets/img/${s.img}?v=${BUILDV}" role="button" tabindex="0" aria-label="Enlarge screenshot"><img src="/assets/img/${s.img}?v=${BUILDV}" alt="${esc(s.alt)}"${high ? ' fetchpriority="high"' : ''}${lazy ? ' loading="lazy"' : ''}></div>`;
   const link = (l) => l ? `<a class="btn btn-ghost" href="${l.href}">${esc(l.label)} ${icon('arrow-right', 15)}</a>` : '';
 
   const actions = p.api
@@ -393,7 +465,7 @@ function productPage(id) {
       <div class="hero-actions">${actions}${secondary}</div>`;
 
   const hero = c.heroShot
-    ? `<section class="page-head hero"><div class="wrap hero-grid"><div>${head}</div>${zoom(c.heroShot)}</div></section>`
+    ? `<section class="page-head hero"><div class="wrap hero-grid"><div>${head}</div>${zoom(c.heroShot, false, true)}</div></section>`
     : `<section class="page-head hero"><div class="wrap">${head}</div></section>`;
 
   const sections = `<section class="section"><div class="wrap prose-grid">
@@ -687,6 +759,7 @@ const write = (f, s) => {
   // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
   if (/\.html$/.test(f)) s = s.split('\u2014').join('\u2013');
   const outF = HU ? path.join('hu', f) : f;
+  if (/\.html$/.test(f)) s = enhanceImgs(s, path.join(OUT, outF));
   fs.mkdirSync(path.dirname(path.join(OUT, outF)), { recursive: true });
   fs.writeFileSync(path.join(OUT, outF), s, 'utf8');
 };
@@ -695,12 +768,14 @@ function writeGuide(id) {
   const r = GUIDE_ROUTES[id];
   const enPath = '/' + r.en;
   const huPath = '/hu/' + r.hu;
-  const html = localizePage(guidePage(id), r.en + '.html', { enPath, huPath });
+  const outName = HU ? path.join('hu', r.hu + '.html') : r.en + '.html';
+  let html = localizePage(guidePage(id), r.en + '.html', { enPath, huPath });
+  html = enhanceImgs(html, path.join(OUT, outName));
   if (HU) {
     fs.mkdirSync(path.join(OUT, 'hu'), { recursive: true });
-    fs.writeFileSync(path.join(OUT, 'hu', r.hu + '.html'), html, 'utf8');
+    fs.writeFileSync(path.join(OUT, outName), html, 'utf8');
   } else {
-    fs.writeFileSync(path.join(OUT, r.en + '.html'), html, 'utf8');
+    fs.writeFileSync(path.join(OUT, outName), html, 'utf8');
   }
 }
 
@@ -891,15 +966,15 @@ function buildDocs() {
   const re = /<a href="(\d\d-[^"]+\.html)"><span class="n">(\d+)<\/span>([^<]+)<\/a>/g;
   let m;
   while ((m = re.exec(idx))) chapters.push({ href: m[1], n: m[2], title: m[3] });
+  fs.mkdirSync(path.join(OUT, 'docs/assets/img'), { recursive: true });
+  fs.copyFileSync(path.join(HELP_SRC, 'assets/help.css'), path.join(OUT, 'docs/assets/help.css'));
+  fs.cpSync(path.join(HELP_SRC, 'assets/img/en'), path.join(OUT, 'docs/assets/img/en'), { recursive: true });
   for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html'))) {
     let html = fs.readFileSync(path.join(en, f), 'utf8');
     html = docNav(html);
     if (!/rel="canonical"/.test(html)) html = html.replace('</head>', `<link rel="canonical" href="${SITE}/docs/en/${f.replace(/\.html$/, '')}">\n</head>`);
     write('docs/en/' + f, html);
   }
-  fs.mkdirSync(path.join(OUT, 'docs/assets/img'), { recursive: true });
-  fs.copyFileSync(path.join(HELP_SRC, 'assets/help.css'), path.join(OUT, 'docs/assets/help.css'));
-  fs.cpSync(path.join(HELP_SRC, 'assets/img/en'), path.join(OUT, 'docs/assets/img/en'), { recursive: true });
   return chapters;
 }
 
@@ -959,6 +1034,35 @@ const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'l
 const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher'].includes(u)).map(u => 'hu/' + u)
   .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito', 'hu/konnyu-windows-gyorsindito']);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('_headers', `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n`);
+write('_headers', `/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Cache-Control: public, max-age=0, must-revalidate
+/assets/img/*
+  Cache-Control: public, max-age=2592000
+/docs/assets/img/*
+  Cache-Control: public, max-age=2592000
+/docs/launcher/assets/img/*
+  Cache-Control: public, max-age=2592000
+/assets/fonts/*
+  Cache-Control: public, max-age=2592000
+/assets/brand-mark.svg
+  Cache-Control: public, max-age=2592000
+/assets/favicon-16.png
+  Cache-Control: public, max-age=2592000
+/assets/favicon-32.png
+  Cache-Control: public, max-age=2592000
+/assets/apple-touch-icon.png
+  Cache-Control: public, max-age=2592000
+/favicon.ico
+  Cache-Control: public, max-age=2592000
+/assets/site.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/app.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/download.js
+  Cache-Control: public, max-age=31536000, immutable
+`);
 
 console.log('Kesz:', fs.readdirSync(OUT).join(', '));

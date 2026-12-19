@@ -2,7 +2,7 @@
 
 The **Build** tab consolidates all active configurations. It provides a final validation summary before the build and flags any unconfigured or missing parameters.
 
-![CPC 7z SFX Builder Build tab after a successful self-extracting EXE build](../assets/img/en/09-build-done.png)
+![CPC 7z SFX Builder Build tab after a successful self-extracting EXE build](../assets/img/en/09-build-done.webp)
 
 ## Pre-Build Summary
 
@@ -34,11 +34,11 @@ Three further options on this tab control what the package itself contains:
 
 Build time grows with the payload size, and rises steeply with the compression level.
 
-![CPC 7z SFX Builder building a self-extracting EXE with live build log and progress bar](../assets/img/en/09-build.png)
+![CPC 7z SFX Builder building a self-extracting EXE with live build log and progress bar](../assets/img/en/09-build.webp)
 
 If a validation stops the build, the log states the reason in a red line:
 
-![Build stopped: the reason in the log](../assets/img/en/09-build-error.png)
+![Build stopped: the reason in the log](../assets/img/en/09-build-error.webp)
 
 ## Package Integrity Validation
 
