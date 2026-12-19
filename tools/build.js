@@ -11,6 +11,11 @@ const LANG = process.argv.includes('--hu') ? 'hu' : 'en';
 const HU = LANG === 'hu';
 const copy = JSON.parse(fs.readFileSync(path.join(DATA, HU ? 'copy.hu.json' : 'copy.json'), 'utf8'));
 const products = JSON.parse(fs.readFileSync(HU ? path.join(DATA, 'i18n', 'hu', 'products.json') : path.join(DATA, 'products.json'), 'utf8'));
+const GUIDES = JSON.parse(fs.readFileSync(path.join(DATA, HU ? 'guides.hu.json' : 'guides.json'), 'utf8'));
+const GUIDE_ROUTES = {
+  builder: { en: '7zip-to-exe', hu: '7zip-bol-exe' },
+  launcher: { en: 'winpe-launcher', hu: 'winpe-gyorsindito' }
+};
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
 const LUCIDE = JSON.parse(fs.readFileSync(path.join(DATA, 'icons.json'), 'utf8'));
 // --- egyetlen verzioforras: data/changelog.json (tools/changelog.js generalja) ---
@@ -143,6 +148,7 @@ function footer() {
     </div>
     ${cols}
   </div>
+  ${GUIDES && GUIDES.footer ? `<div class="wrap foot-guides"><strong>${esc(GUIDES.footer.title)}</strong>${GUIDES.footer.links.map(([label, href]) => `<a href="/${href}">${esc(label)}</a>`).join('<span>·</span>')}</div>` : ''}
   <div class="wrap foot-bottom">
     <span>${esc(copy.footer.copyright)}</span>
     <span class="foot-legal"><a href="/legal/terms">Terms</a> · <a href="/legal/privacy">Privacy</a> · <a href="/legal/refunds">Refund policy</a> · <a href="/legal/eula">EULA</a> · <a href="/legal/third-party">Licenses</a></span>
@@ -449,6 +455,10 @@ function productPage(id) {
       <div class="cta-actions">${c.cta.actions.map(a => `<a class="btn ${a.kind === 'primary' ? 'btn-primary' : 'btn-ghost'} btn-lg" href="${a.href}">${esc(a.label)}</a>`).join('')}</div>
       ${p.github && copy.github ? `<p class="cta-links"><a href="${p.github}/releases" target="_blank" rel="noopener">${esc(copy.github.releases)}</a><span>·</span><a href="${p.github}/issues/new/choose" target="_blank" rel="noopener">${esc(copy.github.issues)}</a></p>` : ''}
     </div></section>` : '';
+  const guideKey = id === 'sfx-builder' ? 'builder' : id;
+  const guideLink = (GUIDES[guideKey] && GUIDES[guideKey].productLinkHtml)
+    ? `<section class="section guide-link"><div class="wrap"><p class="hint">${GUIDES[guideKey].productLinkHtml}</p></div></section>`
+    : '';
 
   return page({
     title: c.title,
@@ -456,7 +466,60 @@ function productPage(id) {
     active: 'products',
     ld: ldProduct(p, c),
     canonical: SITE + '/' + p.id,
-    content: hero + sections + steps + features + spotlight + quicksearch + spotlight2 + gallery + langs + closing + faqBlock + ctaBlock
+    content: hero + sections + steps + features + spotlight + quicksearch + spotlight2 + gallery + langs + closing + faqBlock + ctaBlock + guideLink
+  });
+}
+
+function guideLd(id) {
+  const g = GUIDES[id];
+  const r = GUIDE_ROUTES[id];
+  const url = SITE + (HU ? '/hu' : '') + '/' + (HU ? r.hu : r.en);
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: HU ? 'Főoldal' : 'Home', item: SITE + (HU ? '/hu/' : '/') },
+      { '@type': 'ListItem', position: 2, name: g.breadcrumb, item: url }
+    ]
+  })}</script>`;
+}
+
+function guidePage(id) {
+  const g = GUIDES[id];
+  const r = GUIDE_ROUTES[id];
+  const productHref = id === 'builder' ? '/sfx-builder' : '/launcher';
+  const steps = g.steps ? `<section class="section"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(g.stepsTitle)}</h2></div>
+      <div class="prose-grid">${g.steps.map((s, i) =>
+        `<article class="card prose-card reveal"><span class="step-no">${i + 1}</span><h3>${esc(s.h)}</h3><p>${esc(s.p)}</p></article>`).join('')}</div>
+    </div></section>` : '';
+  const tableHead = g.tableHead.map(h => `<th>${esc(h)}</th>`).join('');
+  const tableRows = g.tableRows.map(row => `<tr>${row.map((cell, i) =>
+    i === 0 ? `<th scope="row">${esc(cell)}</th>` : `<td>${esc(cell)}</td>`).join('')}</tr>`).join('');
+  const block = g.blockItems ? `<section class="section section-alt"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(g.blockTitle)}</h2></div>
+      <ul class="ticks">${g.blockItems.map(item => `<li>${esc(item)}</li>`).join('')}</ul>
+    </div></section>` : '';
+  return page({
+    title: g.title,
+    description: g.metaDescription,
+    canonical: SITE + '/' + r.en,
+    ld: guideLd(id),
+    content: `<section class="page-head"><div class="wrap"><h1>${esc(g.h1)}</h1><p class="lead">${esc(g.definition)}</p></div></section>
+      ${steps}
+      ${block}
+      <section class="section"><div class="wrap">
+        <div class="section-head"><h2 class="reveal">${esc(g.tableTitle)}</h2></div>
+        <div class="cmp-wrap"><table class="cmp-table"><thead><tr>${tableHead}</tr></thead><tbody>${tableRows}</tbody></table></div>
+        <p class="hint" style="margin-top:14px">${esc(g.tableNote)}</p>
+      </div></section>
+      <section class="cta-band"><div class="wrap cta-inner">
+        <h2>${esc(g.ctaTitle)}</h2><p>${esc(g.ctaText)}</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="${esc(productHref)}">${esc(g.productLabel)} ${icon('arrow-right', 15)}</a>
+          <a class="btn btn-ghost btn-lg" href="/download">${icon('download', 18)} ${esc(g.downloadLabel)}</a>
+        </div>
+      </div></section>`
   });
 }
 
@@ -564,11 +627,11 @@ const stub = (title, h1, text) => page({
 /* ---------- write ---------- */
 fs.mkdirSync(OUT, { recursive: true });
 /* --- nyelvi lokalizalas (2026-12-17): link-prefix, hreflang, switcher, canonical --- */
-function localizePage(html, f) {
+function localizePage(html, f, explicitPaths) {
   const isDoc = f.startsWith('docs/') || f.startsWith('legal/');
-  const p = (f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, ''));
-  const enPath = p;
-  const huPath = p === '/' ? '/hu/' : '/hu' + p;
+  const p = explicitPaths ? explicitPaths.enPath : ((f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, '')));
+  const enPath = explicitPaths ? explicitPaths.enPath : p;
+  const huPath = explicitPaths ? explicitPaths.huPath : (p === '/' ? '/hu/' : '/hu' + p);
   if (HU) html = html.replace('<html lang="en">', '<html lang="hu">');
   if (!isDoc) {
     const alt = `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">\n<link rel="alternate" hreflang="hu" href="${SITE}${huPath}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`;
@@ -600,9 +663,11 @@ function localizePage(html, f) {
         '<a href="https://centralpc.hu/"$1>centralpc.hu</a></li>');
     }
   }
-  const sw = HU
-    ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
-    : `<div class="lang-switch" role="group" aria-label="Language"><a href="${enPath}" hreflang="en" aria-current="true" class="is-active">EN</a><a href="${huPath}" hreflang="hu">HU</a></div>`;
+  const sw = isDoc
+    ? ''
+    : (HU
+      ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
+      : `<div class="lang-switch" role="group" aria-label="Language"><a href="${enPath}" hreflang="en" aria-current="true" class="is-active">EN</a><a href="${huPath}" hreflang="hu">HU</a></div>`);
   html = html.replace('<div class="lang-switch" data-lang-switch></div>', sw);
   if (HU) html = html.split('\u2014').join('\u2013');   // HU szovegben ne maradjon angol em-dash
   return html;
@@ -619,12 +684,27 @@ const write = (f, s) => {
   fs.writeFileSync(path.join(OUT, outF), s, 'utf8');
 };
 
+function writeGuide(id) {
+  const r = GUIDE_ROUTES[id];
+  const enPath = '/' + r.en;
+  const huPath = '/hu/' + r.hu;
+  const html = localizePage(guidePage(id), r.en + '.html', { enPath, huPath });
+  if (HU) {
+    fs.mkdirSync(path.join(OUT, 'hu'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, 'hu', r.hu + '.html'), html, 'utf8');
+  } else {
+    fs.writeFileSync(path.join(OUT, r.en + '.html'), html, 'utf8');
+  }
+}
+
 write('index.html', home);
 write('sfx-builder.html', productPage('sfx-builder'));
 write('launcher.html', productPage('launcher'));
 write('download.html', download);
 write('buy.html', buy);
 write('faq.html', faq);
+writeGuide('builder');
+writeGuide('launcher');
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -864,11 +944,12 @@ if (!HU) write('docs/index.html', page({
   </div></section>`
 }));
 
-const urls = ['', 'sfx-builder', 'launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
     'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal')).map(u => 'hu/' + u);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher'].includes(u)).map(u => 'hu/' + u)
+  .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito']);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('_headers', `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n/assets/*\n  Cache-Control: public, max-age=86400\n`);
 

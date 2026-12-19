@@ -305,6 +305,20 @@ a:hover{color:var(--accent-text)}
 /* kiadastortenet tabla (2026-11-16) */
 .rel-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .rel-table{width:100%;border-collapse:collapse;font-size:.9rem}
+/* guide pages */
+.cmp-wrap{overflow-x:auto;margin:20px 0 0;border:1px solid var(--border);border-radius:12px}
+.cmp-table{width:100%;min-width:680px;border-collapse:collapse;font-size:.9rem;text-align:left}
+.cmp-table th,.cmp-table td{padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.55}
+.cmp-table thead th{background:var(--bar);color:var(--text-dim);font-size:.76rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.cmp-table tbody tr:last-child td,.cmp-table tbody tr:last-child th{border-bottom:0}
+.cmp-table tbody th{color:var(--text);font-weight:600;white-space:nowrap}
+.cmp-table tbody td{color:var(--text-soft)}
+.cmp-table th:last-child,.cmp-table td:last-child{background:rgba(91,75,196,.07)}
+.foot-guides{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:30px;padding-top:18px;border-top:1px solid var(--border);font-size:.86rem;color:var(--text-dim)}
+.foot-guides strong{color:var(--text-dim);font-size:.74rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
+.foot-guides a{color:var(--text-soft)}
+.foot-guides a:hover{color:var(--text)}
+.guide-link{padding-top:0;padding-bottom:44px}
 .rel-table thead th{text-align:left;font-weight:600;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--text-dim);padding:8px 12px;border-bottom:1px solid var(--border)}
 .rel-table tbody td{padding:10px 12px;border-bottom:1px solid var(--border);color:var(--text-soft);white-space:nowrap}
 .rel-table tbody tr:last-child td{border-bottom:0}

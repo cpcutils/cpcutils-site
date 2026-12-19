@@ -1,0 +1,74 @@
+{
+  "footer": {
+    "title": "Útmutatók",
+    "links": [
+      ["7z-ből EXE", "7zip-bol-exe"],
+      ["WinPE gyorsindító", "winpe-gyorsindito"]
+    ]
+  },
+  "builder": {
+    "breadcrumb": "7z-ből EXE",
+    "title": "7z-ből EXE – önkicsomagoló EXE készítő config.txt nélkül | CPC Utils",
+    "metaDescription": "7z-ből EXE készítés config.txt nélkül: a CPC 7z SFX Builder önkicsomagoló EXE készítő grafikus felülettel, parancssor nélkül.",
+    "h1": "7z-ből EXE: önkicsomagoló EXE készítő config.txt nélkül",
+    "definition": "A 7z-ből EXE készítés egy mappa vagy archívum önkicsomagoló EXE-be csomagolását jelenti; a CPC 7z SFX Builder egy grafikus 7-Zip SFX felület, amely ezt parancssor és kézzel írt config.txt nélkül végzi. Egyetlen hordozható EXE-t készít, amelyhez választható telepítővarázsló, kicsomagolás utáni műveletek és beépített ellenőrzés is adható.",
+    "stepsTitle": "Mappából vagy archívumból EXE-ig három lépésben",
+    "steps": [
+      {
+        "h": "Válassza ki a forrást",
+        "p": "Jelöljön ki egy mappát vagy archívumot (7z, zip, rar és más támogatott formátumok). A Builder közvetlenül olvassa, külön csomagoló szkript nélkül."
+      },
+      {
+        "h": "Állítsa be az indítást és a telepítőt",
+        "p": "Válassza ki az indítandó programot, adjon meg paramétereket vagy kicsomagolás utáni műveleteket, és kapcsolja be a telepítő módot, ha parancsikonokra, eltávolítási bejegyzésre vagy UAC-ra van szüksége."
+      },
+      {
+        "h": "Készítse el és ellenőrizze az EXE-t",
+        "p": "Készítse el az önkicsomagoló EXE-t, majd futtassa a beépített Ellenőrzés oldalt; a kész csomagot még kiadás előtt tesztelheti."
+      }
+    ],
+    "tableTitle": "Kézi 7zSD + config.txt vs CPC 7z SFX Builder",
+    "tableHead": ["Szempont", "Kézi 7zSD + config.txt (copy /b)", "CPC 7z SFX Builder"],
+    "tableRows": [
+      ["Konfiguráció", "Kézzel írt config.txt és külön letöltött 7-Zip SFX modul; parancssorból összeállítva.", "Grafikus mezők egyetlen ablakban; nincs config.txt és nincs parancssor."],
+      ["Kicsomagolás utáni műveletek", "A szöveges konfigurációban beállítva; a sorrendet kézzel kell szerkeszteni.", "Program, paraméterek, befejező üzenet és rendezett előkészítő lépések a grafikus felületen."],
+      ["Telepítővarázsló", "Nem része az alap 7-Zip SFX folyamatnak; külön kézi összeállítást igényel.", "Választható telepítő mód: varázsló, parancsikonok, eltávolítási bejegyzés és UAC."],
+      ["Integritás-ellenőrzés", "Külön kézi lépés az alapfolyamaton kívül.", "Beépített Ellenőrzés oldal és kötelező integritásvédelem a kész csomagban."],
+      ["Meglévő SFX újracsomagolása", "Kézi kibontás és újraépítés.", "Meglévő önkicsomagoló EXE újracsomagolása a Builderrel."]
+    ],
+    "tableNote": "A kézi oszlop a hagyományos 7zSD + config.txt folyamatot írja le; a pontos lépések a 7-Zip kiegészítő csomagjától és a választott SFX modultól függenek.",
+    "ctaTitle": "Készítsen önkicsomagoló EXE-t a mappájából",
+    "ctaText": "Próbálja ki a CPC 7z SFX Buildert, vagy tekintse meg a teljes funkciólistát.",
+    "productLabel": "CPC 7z SFX Builder megtekintése",
+    "downloadLabel": "Ingyenes letöltés",
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/7zip-bol-exe\">7z-ből EXE útmutatót</a>."
+  },
+  "launcher": {
+    "breadcrumb": "WinPE gyorsindító",
+    "title": "WinPE és hordozható Windows gyorsindító | CPC Utils",
+    "metaDescription": "WinPE és hordozható Windows gyorsindító: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB programindító.",
+    "h1": "WinPE gyorsindító hordozható Windows eszközkészletekhez",
+    "definition": "A CPC MInst Launcher WinPE és hordozható Windows gyorsindító: natív Win64 EXE, nincs .NET, nincs telepítő és nincsenek külső függőségei. Ugyanazt az INI profilt, csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt.",
+    "blockTitle": "Miért számít a WinPE és USB eszközkészlet gyorsindítója",
+    "blockItems": [
+      "A WinPE nem tartalmaz .NET-et vagy futtatókörnyezetet; a Launcher natív 64 bites futtatható fájl, így közvetlenül elindul WinPE-lemezképről vagy USB-meghajtóról.",
+      "Ugyanaz a profil mindkét környezetben működik: a Windowsban összeállított eszközlista változatlanul megnyílik WinPE-ben, csoportokkal, virtuális mappákkal és parancsikonokkal.",
+      "Semmit nem kell telepíteni: tegye az EXE-t, a beállításait és az eszközöket az USB-meghajtóra; a lista velük együtt utazik."
+    ],
+    "tableTitle": "Hagyományos USB / WinPE indítók vs CPC MInst Launcher",
+    "tableHead": ["Szempont", "Hagyományos USB / WinPE indítók (pl. MInstAll, PStart)", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Architektúra", "Régi, 32 bites felépítés", "Natív Win64, Windows és WinPE alatt."],
+      ["Fejlesztés állapota", "Régi projektek; a frissítések változóak", "Aktív kiadások (jelenlegi: 1.0.8.48)."],
+      ["Gyorskereső", "Hagyományos menünavigáció", "Ctrl+Q Beacon és Ctrl+F listaszűrés."],
+      ["Profilkompatibilitás", "MInstAll INI profilformátum", "Olvassa és írja a MInstAll profilformátumot."],
+      ["Hordozhatóság", "Hordozható USB menü", "Egyetlen hordozható EXE; a beállítások mellette."]
+    ],
+    "tableNote": "A PortableApps saját csomagformátumra épülő ökoszisztémát használ; a CPC MInst Launcher bármilyen meglévő EXE-t és mappát kezel.",
+    "ctaTitle": "Vigye ugyanazt az eszközlistát Windowsból WinPE-be",
+    "ctaText": "Próbálja ki a CPC MInst Launchert, vagy tekintse meg a teljes funkciólistát.",
+    "productLabel": "CPC MInst Launcher megtekintése",
+    "downloadLabel": "Ingyenes letöltés",
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a>."
+  }
+}
