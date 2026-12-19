@@ -56,15 +56,14 @@
       "Nothing needs to be installed: put the EXE, its settings and the tools on the USB drive; the list travels with them."
     ],
     "tableTitle": "Legacy USB / WinPE launchers vs CPC MInst Launcher",
-    "tableHead": ["Aspect", "Legacy USB / WinPE launchers (e.g. MInstAll, PStart)", "CPC MInst Launcher"],
+    "tableHead": ["Aspect", "Legacy USB / WinPE launchers (e.g. MInstAll, PStart, ASuite)", "CPC MInst Launcher"],
     "tableRows": [
-      ["Architecture", "Legacy 32-bit builds", "Native Win64, runs in Windows and WinPE."],
-      ["Development status", "Legacy projects; updates vary", "Active releases (current: 1.0.8.48)."],
-      ["Quick search", "Classic menu navigation", "Ctrl+Q Beacon and Ctrl+F list filtering."],
-      ["Profile compatibility", "MInstAll INI profile format", "Reads and writes the MInstAll profile format."],
-      ["Portability", "Portable USB menu", "Single portable EXE; settings next to it."]
+      ["Architecture & dependencies", "Legacy 32-bit builds", "Native Win64 EXE; no .NET or external runtime."],
+      ["Development status", "Discontinued or rarely updated projects", "Actively developed (current release: 1.0.8.48)."],
+      ["Navigation & search", "Traditional menu list", "Grouped visual list, Ctrl+Q Beacon quick search and Ctrl+F instant filtering in one window."],
+      ["WinPE & compatibility", "WinPE support and profile format vary by tool", "Same INI profile in Windows and WinPE; reads and writes the MInstAll profile format."]
     ],
-    "tableNote": "PortableApps follows its own package ecosystem; CPC MInst Launcher works with any existing EXE or folder.",
+    "tableNote": "PortableApps, SyMenu and LiberKey are packaged ecosystems built on their own package format or an external runtime (.NET). CPC MInst Launcher works directly with any existing EXE or folder and also runs in WinPE, where .NET-based launchers cannot start.",
     "ctaTitle": "Take one tool list from Windows into WinPE",
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "See CPC MInst Launcher",
