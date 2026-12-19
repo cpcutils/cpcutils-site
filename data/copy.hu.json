@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "CPC Utils – hordozható Windows-eszközök szerviztechnikusoknak",
-    "description": "A CPC Utils hordozható Windows-eszközöket készít: önkicsomagoló 7-Zip csomagok parancssor és szkriptek nélkül, és egy launcher Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
+    "description": "A CPC Utils hordozható Windows-eszközöket készít: önkicsomagoló 7-Zip csomagok parancssor és szkriptek nélkül, és egy hordozható gyorsindító Windows és WinPE rendszerhez. Nincs telepítő, nincs futtatókörnyezet, nincs fiók."
   },
   "hero": {
     "tag": "Két program",
@@ -444,9 +444,12 @@
   },
   "productPages": {
     "sfx-builder": {
-      "title": "CPC 7z SFX Builder – önkicsomagoló 7-Zip csomagkészítő",
+      "title": "CPC 7z SFX Builder – önkicsomagoló 7-Zip EXE készítő",
+      "metaDescription": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t.",
       "h1": "CPC 7z SFX Builder",
-      "lead": "Önkicsomagoló 7-Zip csomagok, parancssor és szkriptek nélkül. Mappából vagy archívumból egyetlen hordozható EXE, amely bármely Windows gépen azonnal elindul – választható telepítő móddal és beépített ellenőrzéssel.",
+      "featureList": ["Grafikus 7-Zip SFX készítő", "Önkicsomagoló EXE mappából vagy archívumból", "Választható telepítő mód parancsikonokkal, eltávolítási bejegyzéssel és UAC-val", "Beépített ellenőrzés a kész csomaghoz", "Hordozható 64 bites Windows EXE", "12 felületi nyelv"],
+      "softwareRequirements": "Windows 10 / 11 (64 bites), WinPE",
+      "lead": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t. Az eredmény egyetlen hordozható EXE, választható telepítő móddal és beépített ellenőrzéssel.",
       "secondary": {
         "label": "Dokumentáció",
         "href": "/docs"
@@ -581,9 +584,12 @@
       }
     },
     "launcher": {
-      "title": "CPC MInst Launcher – egyetlen eszközlista Windowsra és WinPE-re",
+      "title": "CPC MInst Launcher – hordozható Windows és WinPE gyorsindító",
+      "metaDescription": "A CPC MInst Launcher egy hordozható Windows és WinPE gyorsindító: natív Win64 alkalmazás, nincs telepítő, nincs .NET és nincsenek külső függőségei.",
       "h1": "CPC MInst Launcher",
-      "lead": "Gyors, átlátható programindító Windowsra és WinPE-re: csoportosított indítólista és bármikor előhívható Ctrl+Q-s gyorskereső egyetlen ablakban. Elég behúznia a programokat, mappákat vagy parancsikonokat a felületre – amit itt összerendez, az rögtön elérhető egérrel és billentyűzettel is. Ugyanazzal a profillal fut mindkét környezetben, telepítés és külső függőségek nélkül.",
+      "featureList": ["Hordozható gyorsindító Windowsra és WinPE-re", "Egyetlen INI profil Windows és WinPE alatt", "Ctrl+Q-s Beacon gyorskereső", "Csoportok és virtuális mappák", "MInstAll profilformátum támogatás", "Natív 64 bites Windows EXE"],
+      "softwareRequirements": "Windows 10 / 11 (64 bites), WinPE",
+      "lead": "A CPC MInst Launcher egy hordozható Windows és WinPE gyorsindító: natív Win64 alkalmazás, nincs telepítő, nincs .NET és nincsenek külső függőségei. Ugyanazt a csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt, egyetlen profillal.",
       "secondary": {
         "label": "Dokumentáció",
         "href": "/docs"

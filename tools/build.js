@@ -193,7 +193,7 @@ function productNode(p, c) {
     '@type': 'SoftwareApplication',
     '@id': SITE + '/' + p.id + '#software',
     name: p.name,
-    applicationCategory: 'DeveloperApplication',
+    applicationCategory: p.id === 'launcher' ? 'UtilitiesApplication' : 'DeveloperApplication',
     operatingSystem: p.platform,
     description: c.lead,
     url: SITE + (HU ? '/hu' : '') + '/' + p.id,
@@ -201,6 +201,20 @@ function productNode(p, c) {
     publisher: { '@id': ORG_ID },
     brand: { '@type': 'Brand', name: 'CPC Utils' }
   };
+  const pricingProduct = (copy.pricing && copy.pricing.products || []).find(x => x.name === p.name);
+  if (pricingProduct && pricingProduct.plans) {
+    data.offers = pricingProduct.plans.map(plan => ({
+      '@type': 'Offer',
+      name: plan.name,
+      price: String(plan.price).replace(/[^0-9.]/g, ''),
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+      url: SITE + (HU ? '/hu' : '') + '/buy'
+    }));
+  }
+  if (c.featureList) data.featureList = c.featureList;
+  if (p.api) data.downloadUrl = SITE + (HU ? '/hu' : '') + '/download';
+  if (c.softwareRequirements) data.softwareRequirements = c.softwareRequirements;
   if (p.github) {
     data.sameAs = [p.github];
     data.discussionUrl = p.github + '/issues';
@@ -212,7 +226,16 @@ function productNode(p, c) {
   return data;
 }
 function ldProduct(p, c) {
-  return `<script type="application/ld+json">${JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, productNode(p, c)))}</script>`;
+  const productLd = `<script type="application/ld+json">${JSON.stringify(Object.assign({ '@context': 'https://schema.org' }, productNode(p, c)))}</script>`;
+  const breadcrumbLd = `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: HU ? 'Főoldal' : 'Home', item: SITE + (HU ? '/hu/' : '/') },
+      { '@type': 'ListItem', position: 2, name: p.name, item: SITE + (HU ? '/hu' : '') + '/' + p.id }
+    ]
+  })}</script>`;
+  return productLd + '\n' + breadcrumbLd;
 }
 function homeLd() {
   const apps = products.products.filter(p => p.api).map(p => productNode(p, copy.productPages[p.id]));
@@ -429,7 +452,7 @@ function productPage(id) {
 
   return page({
     title: c.title,
-    description: c.lead,
+    description: c.metaDescription || c.lead,
     active: 'products',
     ld: ldProduct(p, c),
     canonical: SITE + '/' + p.id,
