@@ -54,7 +54,8 @@ const orgNode = {
     'https://www.facebook.com/CentralPCService/',
     'https://www.instagram.com/centralpc_hu',
     'https://twitter.com/CPC_Service',
-    'https://www.youtube.com/channel/UCJ_FVlTBEnnQcWSA_qRXQMg'
+    'https://www.youtube.com/channel/UCJ_FVlTBEnnQcWSA_qRXQMg',
+    'https://github.com/cpcutils'
   ]
 };
 const websiteNode = {
@@ -129,7 +130,10 @@ function footer() {
   const cols = copy.footer.columns.map(c => `
       <div class="foot-col">
         <h4>${esc(c.h)}</h4>
-        <ul>${c.links.map(([label, href]) => `<li><a href="/${href}">${esc(label)}</a></li>`).join('')}</ul>
+        <ul>${c.links.map(([label, href]) => {
+          const ext = /^https?:\/\//.test(href);
+          return `<li><a href="${ext ? href : '/' + href}"${ext ? ' target="_blank" rel="noopener"' : ''}>${esc(label)}</a></li>`;
+        }).join('')}</ul>
       </div>`).join('');
   return `<footer class="footer">
   <div class="wrap footer-inner">
@@ -197,6 +201,10 @@ function productNode(p, c) {
     publisher: { '@id': ORG_ID },
     brand: { '@type': 'Brand', name: 'CPC Utils' }
   };
+  if (p.github) {
+    data.sameAs = [p.github];
+    data.discussionUrl = p.github + '/issues';
+  }
   const shot = (c.gallery && c.gallery.items && c.gallery.items[0] && c.gallery.items[0].img) || (c.heroShot && c.heroShot.img);
   if (shot) data.screenshot = SITE + '/assets/img/' + shot;
   const rel = latestRelease(p.id);
@@ -416,6 +424,7 @@ function productPage(id) {
   const ctaBlock = c.cta ? `<section class="cta-band"><div class="wrap cta-inner">
       <h2>${esc(c.cta.h)}</h2><p>${esc(c.cta.p)}</p>
       <div class="cta-actions">${c.cta.actions.map(a => `<a class="btn ${a.kind === 'primary' ? 'btn-primary' : 'btn-ghost'} btn-lg" href="${a.href}">${esc(a.label)}</a>`).join('')}</div>
+      ${p.github && copy.github ? `<p class="cta-links"><a href="${p.github}/releases" target="_blank" rel="noopener">${esc(copy.github.releases)}</a><span>·</span><a href="${p.github}/issues/new/choose" target="_blank" rel="noopener">${esc(copy.github.issues)}</a></p>` : ''}
     </div></section>` : '';
 
   return page({
@@ -450,6 +459,7 @@ const download = page({
       </dl>
       <a class="btn btn-primary btn-lg dl-btn" href="#" rel="noopener">${icon('download', 18)} ${esc(copy.productCard.download)}</a>
       <p class="hint">No account, no email. Digitally signed — details below.</p>
+      ${p.github && copy.github ? `<p class="dl-gh"><a href="${p.github}/releases" target="_blank" rel="noopener">${esc(copy.github.downloadAlso)}</a></p>` : ''}
     </article>` : `
     <article class="card download-card" style="margin-top:18px">
       <div class="dl-head"><h2 class="with-ico">${appImg(p)}<span>${esc(p.name)}</span></h2><span class="badge">${esc(p.statusLabel)}</span></div>

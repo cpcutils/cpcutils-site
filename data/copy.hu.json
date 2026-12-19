@@ -119,6 +119,11 @@
       {
         "q": "Hogyan vásárolhatok licencet?",
         "a": "A fizetés előkészítés alatt áll. Amíg el nem indul, írjon a support@cpcutils.com címre a termék nevével és cége adataival; a kulcs és a számla e-mailben érkezik, általában még aznap."
+      },
+      {
+        "q": "Hol jelenthetek hibát vagy kérhetek új funkciót?",
+        "anchor": "report-bug",
+        "aHtml": "<p>Használja a program GitHub-hibajegyoldalát: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder hibajegyek</a> vagy <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher hibajegyek</a>. Ha nincs GitHub-fiókja, írjon inkább a <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> címre. Adja meg a program verzióját és a Windows verzióját; licenckulcsot soha ne tegyen közzé.</p>"
       }
     ]
   },
@@ -323,6 +328,12 @@
     "h2": "Két perc, és kész az első csomagja",
     "p": "Nincs fiók, nincs e-mail. A letöltés mindig az aktuális kiadásra mutat."
   },
+  "github": {
+    "releases": "Kiadások a GitHubon",
+    "issues": "Hibabejelentés (GitHub)",
+    "downloadAlso": "Elérhető a GitHub Releases oldalon is →",
+    "footer": "GitHub"
+  },
   "footer": {
     "columns": [
       {
@@ -356,6 +367,10 @@
           [
             "Változások",
             "changelog"
+          ],
+          [
+            "GitHub",
+            "https://github.com/cpcutils"
           ]
         ]
       },

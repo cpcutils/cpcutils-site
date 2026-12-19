@@ -119,6 +119,11 @@
       {
         "q": "How do I buy a licence?",
         "a": "Checkout is being prepared. Until it is live, write to support@cpcutils.com with the product name and your company details; the key and the invoice arrive by email, usually the same day."
+      },
+      {
+        "q": "Where can I report a bug or request a feature?",
+        "anchor": "report-bug",
+        "aHtml": "<p>Use the GitHub issue tracker for the program: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder issues</a> or <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher issues</a>. If you do not have a GitHub account, write to <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> instead. Include the program version and your Windows version; never post your licence key.</p>"
       }
     ]
   },
@@ -323,6 +328,12 @@
     "h2": "Your first package is about two minutes away",
     "p": "No account, no email. The download always points at the current release."
   },
+  "github": {
+    "releases": "Releases on GitHub",
+    "issues": "Report an issue (GitHub)",
+    "downloadAlso": "Also available on GitHub Releases →",
+    "footer": "GitHub"
+  },
   "footer": {
     "columns": [
       {
@@ -356,6 +367,10 @@
           [
             "Changelog",
             "changelog"
+          ],
+          [
+            "GitHub",
+            "https://github.com/cpcutils"
           ]
         ]
       },

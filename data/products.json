@@ -32,7 +32,8 @@
         "Check page tests the result before you ship",
         "Single 2 MB portable exe, 12 interface languages, no .NET or runtime"
       ],
-      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder"
+      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/sfx-builder",
+      "github": "https://github.com/cpcutils/cpc-7z-sfx-builder"
     },
     {
       "id": "launcher",
@@ -59,7 +60,8 @@
         "Desktop and Start menu shortcuts; can also start with Windows",
         "Single 1.3 MB portable exe, 12 interface languages, no .NET or runtime"
       ],
-      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher"
+      "api": "https://cpc-activate-dev.odd-wood-edb6.workers.dev/v1/latest/minst-launcher",
+      "github": "https://github.com/cpcutils/cpc-minst-launcher"
     },
     {
       "id": "next-slot",
