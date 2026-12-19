@@ -174,7 +174,7 @@ function nav(active = '') {
     `<a class="nav-link${active === id ? ' is-active' : ''}" href="${href}">${label}</a>`;
   const productItems = products.products
     .filter(p => p.id !== 'next-slot')
-    .map(p => `<a href="${p.id}">${esc(p.name)}<br><span class="menu-note" style="padding:0">${esc(p.tagline)}</span></a>`)
+    .map(p => `<a href="/${p.id}">${esc(p.name)}<br><span class="menu-note" style="padding:0">${esc(p.tagline)}</span></a>`)
     .join('');
   return `<header class="topbar">
   <div class="wrap topbar-inner">

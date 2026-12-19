@@ -11,7 +11,7 @@ The **Run** tab configures the post-extraction execution sequence. This includes
 | **Program to run** | The primary payload executable launched automatically after extraction. |
 | **Parameters** | Command-line arguments passed to the executable, for example `/S /L=1038`. |
 | **Finish message** | An optional dialog displayed when the process finishes, for example `Installation complete.` It is valid only when the stub can ask: installer with wizard. For portable packages and for a silent installer the field is not editable. |
-| **Extraction folder** | Where the package extracts its files: **Temporary folder (Temp)** (default), **LocalAppData**, **AppData (Roaming)**, **ProgramData**, or **Folder of the SFX package**. The field shows the resolved path. See [Extraction folder](#extraction-folder). |
+| **Extraction folder** | Where the package extracts its files: **Temporary folder (Temp)** (default), **LocalAppData**, **AppData (Roaming)**, **ProgramData**, or **Folder of the SFX package**. The field shows the resolved path. See the Extraction folder section below. |
 | **Delete temporary files after running** | Deletes the extracted files after the program finishes. It does not change where the package extracts to. |
 | **Delete temporary files and the launcher exe after running** | Deletes the extracted files and the parent launcher executable after the program finishes. The two switches are mutually exclusive. |
 
