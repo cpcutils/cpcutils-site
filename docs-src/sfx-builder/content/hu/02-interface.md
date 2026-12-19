@@ -62,7 +62,7 @@ A fogaskerék ikon (Ctrl+Q vagy Ctrl+,) a **Beállítások** ablakot nyitja. A m
 
 A **Névjegy** lap az alkalmazás adatait mutatja: a nevet, a verziót és a szerzői jogi sort, alatta a licenc állapotát - **FREE**, illetve **PRO** a lejárati dátummal -, valamint a frissítési és támogatási időszak végét, ha a licenchez tartozik ilyen.
 
-A **Frissítések keresése** sor jobb oldalán a jelenlegi verzió, illetve az ellenőrzés eredménye látható; kattintásra a program a frissítési szerverhez fordul, és újabb verzió esetén felajánlja a letöltést. Alatta a **Weboldal** (`cpcutils.com`) és az **E-mail** (`support@cpcutils.com`) hivatkozás áll.
+A **Frissítések keresése** sor jobb oldalán a jelenlegi verzió, illetve az ellenőrzés eredménye látható; kattintásra a program a frissítési szerverhez fordul, és újabb verzió esetén felajánlja a letöltést. Alatta a **Weboldal** sor a `cpcutils.com`-ot és a program GitHub-repóját mutatja, a **Hibabejelentés** sor a GitHub Issues oldalt nyitja meg, a **Licenc és kapcsolat** sor pedig a `support@cpcutils.com` címet tartalmazza licenc- és egyéb kapcsolati ügyekhez.
 
 A **Technikai részletek** hivatkozás lenyitja a telepítés adatait, két oszlopban: **Platform**, **Nyelv** és a **Napló** útvonala, illetve a **Program mappa**, a **7-Zip mappa** és a **Kimeneti mappa**. A hosszú útvonalak rövidítve jelennek meg; a **Másolás** gomb a teljes adatsort a vágólapra teszi (támogatási hibajegyhez). A blokk alján az SFX motor és a színpaletta azonosítója szerepel.
 

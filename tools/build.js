@@ -661,11 +661,11 @@ write('about.html', page({
         <li>Service center: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
         <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934</li>
         <li>Service center website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
-        <li>Product support: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>
+        ${copy.about.supportHtml}
       </ul>
     </article>
     <article class="card prose-card"><h2>Questions or feedback</h2>
-      <p>Write to us in English or Hungarian — see <a href="/contact">contact</a>. Bug reports with the program version, your Windows version and the build log are usually enough to reproduce a problem.</p>
+      ${copy.about.feedbackHtml}
       <p>Built and supported in Hungary — an independent Hungarian repair shop in Pécs.</p>
       <p><a class="btn btn-ghost" href="/contact">Contact ${icon('arrow-right', 15)}</a></p>
     </article>
@@ -673,15 +673,21 @@ write('about.html', page({
 }));
 
 write('contact.html', page({
-  title: 'Contact — CPC Utils',
-  description: 'Licences, purchasing, licence activation and bug reports: support@cpcutils.com. General questions: info@cpcutils.com.',
+  title: copy.contact.title,
+  description: copy.contact.description,
   canonical: SITE + '/contact',
-  content: `<section class="page-head"><div class="wrap"><h1>Contact</h1><p class="lead">Two addresses, so nothing gets lost.</p></div></section>
+  content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.contact.h1)}</h1><p class="lead">${esc(copy.contact.lead)}</p></div></section>
+  <section class="section" id="report"><div class="wrap">
+    <h2>${esc(copy.contact.reportTitle)}</h2>
+    <p>${esc(copy.contact.reportLead)}</p>
+    <p class="cta-links">${copy.contact.reportLinks.map(([label, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(label)}</a>`).join('<span>·</span>')}</p>
+    <p class="hint">${copy.contact.reportFallbackHtml}</p>
+  </div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>Licences and product support</h2><p><strong>support@cpcutils.com</strong></p><ul><li>Buying a licence, renewal, lost key</li><li>Licence activation help</li><li>Bug reports and package problems</li></ul></article>
-    <article class="card prose-card"><h2>Everything else</h2><p><strong>info@cpcutils.com</strong></p><ul><li>General questions about the company</li><li>Partnerships and volume licences</li><li>Anything that does not fit the first column</li></ul></article>
-  </div>
-  <section class="section"><div class="wrap"><h2>What to include in a bug report</h2><p>The program version, your Windows version, what you did and what happened. If a package misbehaves: the build log from the Build page saved to a text file, and the package size. That is usually enough to reproduce it. Write in English or Hungarian.</p></div></section></section>`
+    <article class="card prose-card"><h2>${esc(copy.contact.licenseTitle)}</h2><p><strong>${esc(copy.contact.licenseEmail)}</strong></p><ul>${copy.contact.licenseItems.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
+    <article class="card prose-card"><h2>${esc(copy.contact.generalTitle)}</h2><p><strong>${esc(copy.contact.generalEmail)}</strong></p><ul>${copy.contact.generalItems.map(x => `<li>${esc(x)}</li>`).join('')}</ul></article>
+  </div></section>
+  <section class="section"><div class="wrap"><h2>${esc(copy.contact.bugTitle)}</h2><p>${esc(copy.contact.bugBody)}</p></div></section>`
 }));
 write('404.html', page({
   title: 'Page not found — CPC Utils',

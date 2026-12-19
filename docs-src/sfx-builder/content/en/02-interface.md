@@ -62,7 +62,7 @@ The gear icon (Ctrl+Q or Ctrl+,) opens the **Settings** window. Changes take eff
 
 The **About** page shows the application data: the name, the version and the copyright line, followed by the licence state - **FREE**, or **PRO** with the expiry date - and the end of the update and support period when the licence includes one.
 
-The **Check for updates** row shows the current version, or the result of the last check, on the right; clicking it queries the update server and offers the download when a newer version exists. Below it are the **Website** (`cpcutils.com`) and **Email** (`support@cpcutils.com`) links.
+The **Check for updates** row shows the current version, or the result of the last check, on the right; clicking it queries the update server and offers the download when a newer version exists. Below it, the **Website** row shows `cpcutils.com` and the program's GitHub repository, the **Report an issue** row opens GitHub Issues, and the **Licence & contact** row shows `support@cpcutils.com` for licence and other contact matters.
 
 The **Technical details** link expands the installation data in two columns: **Platform**, **Language** and the **Log** path, and the **Program folder**, **7-Zip folder** and **Output folder**. Long paths are abbreviated; the **Copy** button puts the complete data on the clipboard for support tickets. The bottom of the block shows the SFX engine and the colour palette identifier.
 
