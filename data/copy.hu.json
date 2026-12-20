@@ -349,13 +349,13 @@
       ["CPC 7z SFX Builder – GitHub Issues", "https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose"],
       ["CPC MInst Launcher – GitHub Issues", "https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose"]
     ],
-    "reportFallbackHtml": "Nincs GitHub-fiókja? Írjon inkább a <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> címre.",
+    "reportFallbackHtml": "Nincs GitHub-fiókja? Írjon e-mailt: <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a>.",
     "licenseTitle": "Licencek és vásárlás",
     "licenseEmail": "support@cpcutils.com",
     "licenseItems": ["Licenc vásárlása, megújítás, elveszett kulcs", "Segítség a licenc aktiválásához"],
     "generalTitle": "Minden más",
     "generalEmail": "info@cpcutils.com",
-    "generalItems": ["Általános kérdések a cégről", "Partnerségek és nagyobb licencmennyiségek"],
+    "generalItems": ["Általános kérdések a cégről", "Partnerségek és mennyiségi szoftverlicencek"],
     "bugTitle": "Mit tartalmazzon a hibajelentés",
     "bugBody": "A program verziója, a Windows verziója, mit tett, és mi történt. Csomagprobléma esetén a Build oldal naplója szövegfájlba mentve és a csomag mérete. Írjon angolul vagy magyarul."
   },
