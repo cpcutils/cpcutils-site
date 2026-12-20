@@ -342,7 +342,7 @@
     "title": "Kapcsolat – CPC Utils",
     "description": "Hibabejelentés és funkciókérés: GitHub Issues. Licencek, vásárlás és licenc-aktiválás: support@cpcutils.com. Általános kérdések: info@cpcutils.com.",
     "h1": "Kapcsolat",
-    "lead": "A hibabejelentések a GitHubra mennek, a licencek és az általános kérdések e-mailben.",
+    "lead": "Hibákat a GitHubon jelezhet, licencek és általános kérdések esetén e-mailben kereshet minket.",
     "reportTitle": "Hibabejelentés",
     "reportLead": "Használja a program GitHub-hibajegyoldalát: a bejelentés, a verzió és a megbeszélés egy helyen marad.",
     "reportLinks": [
