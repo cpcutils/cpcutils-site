@@ -10,8 +10,8 @@
   },
   "builder": {
     "breadcrumb": "7z-ből EXE",
-    "title": "7z-ből EXE – önkicsomagoló EXE készítő config.txt nélkül | CPC Utils",
-    "metaDescription": "7z-ből EXE készítés config.txt nélkül: a CPC 7z SFX Builder önkicsomagoló EXE készítő grafikus felülettel, parancssor nélkül.",
+    "title": "7-Zip to EXE – SFX maker config.txt nélkül | CPC Utils",
+    "metaDescription": "Self-extracting 7-Zip EXE config.txt nélkül: a CPC 7z SFX Builder 7-Zip SFX GUI Windowsra, parancssor nélkül.",
     "h1": "7z-ből EXE: önkicsomagoló EXE készítése config.txt nélkül",
     "image": {
       "src": "/assets/img/shot-builder-94.webp",
@@ -52,8 +52,8 @@
   },
   "launcher": {
     "breadcrumb": "WinPE launcher",
-    "title": "WinPE launcher – USB eszközkészlet menü | CPC Utils",
-    "metaDescription": "WinPE launcher: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB eszközkészlet indító.",
+    "title": "WinPE Launcher – USB toolkit menü | CPC Utils",
+    "metaDescription": "WinPE Launcher: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB toolkit launcher.",
     "h1": "WinPE launcher USB eszközkészletekhez",
     "image": {
       "src": "/assets/img/launcher-profiles-window.webp",
@@ -86,7 +86,7 @@
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",
     "title": "Lightweight Windows Launcher (.NET nélkül) | CPC Utils",
-    "metaDescription": "Lightweight Windows Launcher, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
+    "metaDescription": "Lightweight Windows Launcher, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és installer nélkül.",
     "h1": "Lightweight Windows Launcher – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
     "image": {
       "src": "/assets/img/launcher-search-profile.webp",
@@ -118,7 +118,7 @@
   "portable": {
     "breadcrumb": "Portable Windows Launcher",
     "title": "Portable Windows Launcher – telepítés nélkül, pendrive-ról | CPC Utils",
-    "metaDescription": "Portable Windows Launcher: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
+    "metaDescription": "Portable Windows Launcher: egy natív Win64 EXE, installer és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
     "h1": "Portable Windows Launcher – egyetlen natív EXE, telepítés nélkül",
     "image": {
       "src": "/assets/img/launcher-main.webp",
