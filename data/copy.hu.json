@@ -123,7 +123,7 @@
       {
         "q": "Hol jelenthetek hibát vagy kérhetek új funkciót?",
         "anchor": "report-bug",
-      "aHtml": "<p>A hibákat a program GitHub Issues oldalán jelentse: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder – GitHub Issues</a> vagy <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher – GitHub Issues</a>. Ha nincs GitHub-fiókja, írjon inkább a <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> címre. Adja meg a program verzióját és a Windows verzióját; licenckulcsot soha ne tegyen közzé.</p>"
+      "aHtml": "<p>A hibákat a program GitHub Issues oldalán jelentse: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder – GitHub Issues</a> vagy <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher – GitHub Issues</a>. Nincs GitHub-fiókja? Írjon e-mailt: <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a>. Adja meg a program verzióját és a Windows verzióját; licenckulcsot soha ne tegyen közzé.</p>"
       }
     ]
   },
@@ -336,7 +336,7 @@
   },
   "about": {
     "supportHtml": "<li>Hibabejelentés és funkciókérés: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licencek: <strong>support@cpcutils.com</strong> · Általános: <strong>info@cpcutils.com</strong></li>",
-    "feedbackHtml": "<p>Írjon nekünk magyarul vagy angolul, az elérhetőségeinket a <a href=\"/contact\">Kapcsolat</a> oldalon találja. Hibabejelentéshez használja a program GitHub Issues oldalát. Ha nincs GitHub-fiókja, a Kapcsolat oldalon e-mailben is el tud érni minket.</p>"
+    "feedbackHtml": "<p>Írjon nekünk magyarul vagy angolul, az elérhetőségeinket a <a href=\"/contact\">Kapcsolat</a> oldalon találja. Hibabejelentéshez használja a program GitHub Issues oldalát. Nincs GitHub-fiókja? Írjon e-mailt: <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a>.</p>"
   },
   "contact": {
     "title": "Kapcsolat – CPC Utils",
@@ -355,7 +355,7 @@
     "licenseItems": ["Licenc vásárlása, megújítás, elveszett kulcs", "Segítség a licenc aktiválásához"],
     "generalTitle": "Minden más",
     "generalEmail": "info@cpcutils.com",
-    "generalItems": ["Általános kérdések a cégről", "Partnerségek és mennyiségi szoftverlicencek"],
+    "generalItems": ["Általános kérdések a cégről", "Partnerségek és mennyiségi licencelés"],
     "bugTitle": "Mit tartalmazzon a hibajelentés",
     "bugBody": "A program verziója, a Windows verziója, mit tett, és mi történt. Csomagprobléma esetén a Build oldal naplója szövegfájlba mentve és a csomag mérete. Írjon angolul vagy magyarul."
   },
