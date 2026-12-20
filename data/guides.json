@@ -31,22 +31,22 @@
       },
       {
         "h": "Build and verify the EXE",
-        "p": "Create the self-extracting EXE and run the built-in Check page; the finished package can be tested before you ship it."
+        "p": "Create the self-extracting EXE and run the built-in Verify tab; the finished package can be tested before you ship it."
       }
     ],
     "tableTitle": "Manual 7zSD + config.txt vs CPC 7z SFX Builder",
     "tableHead": ["Aspect", "Manual 7zSD + config.txt (copy /b)", "CPC 7z SFX Builder"],
     "tableRows": [
       ["Configuration", "Hand-written config.txt and a separately downloaded 7-Zip SFX module; assembled from the command line.", "Graphical fields in one window; no config.txt or command line required."],
-      ["Post-unpack actions", "Set in the text configuration; the order is edited by hand.", "Program, parameters, finish message and ordered preparation steps are set in the GUI."],
+      ["Post-unpack actions", "Set in the text configuration; the order is edited by hand.", "Program, parameters, finish message and pre-run steps are set in the GUI."],
       ["Installer wizard", "Not part of the basic 7-Zip SFX flow; requires extra manual setup.", "Optional installer mode: wizard, shortcuts, uninstall entry and UAC."],
-      ["Integrity check", "A separate manual step outside the basic flow.", "Built-in Check page and mandatory integrity protection in the generated package."],
+      ["Integrity check", "A separate manual step outside the basic flow.", "Built-in Verify tab and automatic integrity verification in the generated package."],
       ["Repacking an existing SFX", "Manual extraction and rebuilding.", "Repack an existing self-extracting EXE with the Builder."]
     ],
     "tableNote": "The manual column describes the traditional 7zSD + config.txt workflow; exact steps depend on the 7-Zip extras package and the chosen SFX module.",
-    "ctaTitle": "Build a self-extracting EXE from your folder",
+    "ctaTitle": "Build a self-extracting EXE in minutes",
     "ctaText": "Try CPC 7z SFX Builder or see the full feature list.",
-    "productLabel": "See CPC 7z SFX Builder",
+    "productLabel": "CPC 7z SFX Builder details",
     "downloadLabel": "Free download",
     "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/7zip-to-exe\">7-Zip to EXE guide</a>."
   },
@@ -61,7 +61,7 @@
       "caption": "One INI profile, the same on a USB drive, in Windows and in WinPE."
     },
     "definition": "CPC MInst Launcher is a WinPE launcher for Windows toolkits: a native Win64 EXE with no .NET, no installer and zero dependencies. It keeps one INI profile, grouped tool list and Ctrl+Q quick search across Windows and WinPE.",
-    "blockTitle": "Why a launcher for WinPE and USB toolkits matters",
+    "blockTitle": "Built for WinPE and USB toolkits",
     "blockItems": [
       "WinPE does not ship with .NET or a runtime; the Launcher is a native 64-bit executable, so it starts directly from a WinPE image or a USB drive.",
       "The same profile works in both environments: a tool list prepared in Windows opens unchanged in WinPE, with groups, virtual folders and shortcuts.",
@@ -79,7 +79,7 @@
     "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Take one tool list from Windows into WinPE",
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
-    "productLabel": "See CPC MInst Launcher",
+    "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download",
     "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>, the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a> or the <a href=\"/portable-windows-launcher\">portable Windows launcher guide</a>."
   },
@@ -94,7 +94,7 @@
       "caption": "Ctrl+Q Beacon: quick search over the profile, the Start menu and the web."
     },
     "definition": "CPC MInst Launcher is a lightweight Windows launcher and a Flow Launcher, PowerToys Run and Biniware Run alternative: one native Win64 EXE with no .NET, no installer and no background services. It combines a grouped visual tool list with the Ctrl+Q Beacon quick search and Ctrl+F instant filtering, using the same INI profile in Windows and WinPE.",
-    "blockTitle": "Why a lightweight launcher matters",
+    "blockTitle": "Why choose a native, lightweight launcher",
     "blockItems": [
       "One native Win64 EXE: no .NET runtime, no installer and no background services.",
       "A grouped visual list keeps rarely used tools visible; Ctrl+Q Beacon and Ctrl+F filter the same list.",
@@ -111,8 +111,8 @@
     "tableNote": "This comparison covers program launching only. CPC MInst Launcher does not replace PowerToys' system utilities (FancyZones, Color Picker and others) or Flow Launcher's plugin ecosystem.",
     "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Try a lightweight launcher without .NET",
-    "ctaText": "See CPC MInst Launcher or download the portable EXE.",
-    "productLabel": "See CPC MInst Launcher",
+    "ctaText": "Explore the full feature list or download the portable EXE.",
+    "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download"
   },
   "portable": {
@@ -129,7 +129,7 @@
     "blockTitle": "What makes a Windows launcher truly portable",
     "blockItems": [
       "No installation and no runtime: a single native Win64 EXE of about 1.3 MB; there is no .NET, no Visual C++ redistributable and no setup to run.",
-      "Settings next to the executable: ui.dat (window, language, launch behaviour) and the INI profiles live in the same folder; on read-only media the launcher falls back to %TEMP%\\MInst\\.",
+      "Settings next to the executable: ui.dat (window, language, launch behavior) and the INI profiles live in the same folder; on read-only media the launcher falls back to %TEMP%\\MInst\\.",
       "The whole folder travels: copy it to another drive, a USB stick, a network share or a WinPE image; the tool list, groups and shortcuts open unchanged."
     ],
     "tableTitle": "Installed launchers vs CPC MInst Launcher (portable use)",
@@ -143,8 +143,8 @@
     "tableNote": "Portable use depends on the launcher; the comparison describes the default desktop setup. CPC MInst Launcher is a launcher, not an installer: it does not install programs and does not replace PowerToys' system utilities or Flow Launcher's plugin ecosystem.",
     "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Try a portable Windows launcher without installation",
-    "ctaText": "See CPC MInst Launcher or download the portable EXE.",
-    "productLabel": "See CPC MInst Launcher",
+    "ctaText": "Explore the full feature list or download the portable EXE.",
+    "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download"
   }
 }
