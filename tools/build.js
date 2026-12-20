@@ -748,6 +748,8 @@ function localizePage(html, f, explicitPaths) {
         '<a href="https://centralpc.hu/"$1>centralpc.hu</a>');
       /* HU: „A Central PC 2013 óta…” nevelő a Kik vagyunk bekezdés elején */
       html = html.replace('<h2>Kik vagyunk</h2><p><strong>Central PC</strong>', '<h2>Kik vagyunk</h2><p>A <strong>Central PC</strong>');
+      /* HU: az új szöveg nem ismétli a céget — a cégismétlő mondat kivétele (2026-12-20, Viktor) */
+      html = html.replace(/\s*<strong>Central PC Service Bt\.<\/strong>\s*,?\s*áll\./g, '');
     }
   }
   const sw = isDoc

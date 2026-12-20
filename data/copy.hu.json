@@ -336,7 +336,7 @@
   },
   "about": {
     "supportHtml": "<li>Hibabejelentés és funkciókérés: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licencek: <strong>support@cpcutils.com</strong> · Általános: <strong>info@cpcutils.com</strong></li>",
-    "feedbackHtml": "<p>Írjon nekünk angolul vagy magyarul – a részleteket lásd a <a href=\"/contact\">Kapcsolat</a> oldalon. Hibabejelentéshez használja a program GitHub Issues oldalát; ha nincs GitHub-fiókja, a Kapcsolat oldalon az e-mailes lehetőség is megtalálható.</p>"
+    "feedbackHtml": "<p>Írjon nekünk magyarul vagy angolul, az elérhetőségeinket a <a href=\"/contact\">Kapcsolat</a> oldalon találja. Hibabejelentéshez használja a program GitHub Issues oldalát. Ha nincs GitHub-fiókja, a Kapcsolat oldalon e-mailben is el tud érni minket.</p>"
   },
   "contact": {
     "title": "Kapcsolat – CPC Utils",
