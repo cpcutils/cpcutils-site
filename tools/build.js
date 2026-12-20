@@ -750,13 +750,6 @@ function localizePage(html, f, explicitPaths) {
       html = html.replace('<h2>Kik vagyunk</h2><p><strong>Central PC</strong>', '<h2>Kik vagyunk</h2><p>A <strong>Central PC</strong>');
       /* HU: az új szöveg nem ismétli a céget — a cégismétlő mondat kivétele (2026-12-20, Viktor) */
       html = html.replace(/\s*<strong>Central PC Service Bt\.<\/strong>\s*,?\s*áll\./g, '');
-      /* HU: a 3 bekezdéses „Miért léteznek…” kártya ne tolja az utolsó bekezdést a kártya aljára */
-      html = html.replace('<article class="card prose-card"><h2>Miért léteznek ezek az eszközök</h2>', '<article class="card prose-card prose-flow"><h2>Miért léteznek ezek az eszközök</h2>');
-      /* HU: rövid szervizvideó a Kik vagyunk kártya üres terébe (facade: poszter + play, kattintásra nocookie modal) */
-      html = html.replace('<p>Bővebben a szervizről és szolgáltatásainkról:',
-        '<button class="about-short" type="button" data-yt="u4gNWQIrNX0" aria-label="Rövid videó megnyitása: Ezekkel a hibákkal keresnek minket – Central PC szerviz">' +
-        '<img src="/assets/img/about-short-poster.webp" alt="Central PC szerviz – rövid videó a szerviz munkájából">' +
-        '<span class="about-short-play" aria-hidden="true">&#9654;</span></button>\n    <p>Bővebben a szervizről és szolgáltatásainkról:');
     }
   }
   const sw = isDoc
@@ -842,35 +835,37 @@ write('about.html', page({
   <section class="section"><div class="wrap prose-grid">
     <article class="card prose-card"><h2>Who we are</h2><p><strong>Central PC</strong> has been repairing and building computers in Pécs since 2013, at the same shop: 7632 Pécs, Nagy Imre út 32. (entrance from Melinda utca). The company behind it, <strong>Central PC Service Bt.</strong>, is a Hungarian limited partnership registered in 2016; its registered seat is in Pécs. The shop was founded by senior IT specialists, and the workshop is still the centre of everything we do.</p>
     <p>Our background reaches beyond the shop: broadcast media and radio (Pécs TV &amp; Radio), server operations (InfoComplex ServerPark) and decades of practical IT infrastructure work. That mix — hardware repair, servers, imaging, networks — is where these tools come from.</p>
+    <button class="about-short" type="button" data-yt="u4gNWQIrNX0" aria-label="Play the short video about our repair shop: common faults customers bring to us"><img src="/assets/img/about-short-poster.webp" alt="Central PC repair shop – short video about the repairs we do"><span class="about-short-play" aria-hidden="true">&#9654;</span></button>
     <p>More about the shop and its services: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a>.</p></article>
-    <article class="card prose-card"><h2>Why these tools exist</h2><p>Every program here started as an internal utility. We needed a reliable way to turn a folder into a self-extracting package, and a launcher that carries the same tool list from Windows into WinPE. The first versions lived on our service drives; when partners and customers kept asking for them, we polished, packaged and released them.</p>
-    <p>We build them for ourselves first: every package on a customer machine, every service drive and every WinPE image here is made with the same programs we sell. When something is annoying in daily use, it gets fixed; when a feature only looks good in a screenshot, it does not get built.</p></article>
+    <article class="card prose-card prose-flow"><h2>Why these programs exist</h2><p>Good utilities don't come from office brainstorming; they come from having a broken machine on the bench that needs fixing. Software development started here as a hobby to make our own repair work faster and simpler. Our first major internal project was a custom mini ERP system (CPC StockGo) for managing partners, inventory, and delivery notes.</p>
+    <p>These two public programs are two halves of the same repair workflow. When a machine won't boot, we start WinPE from an external SSD and need our diagnostic and data recovery programs immediately, without installers or .NET, organized the exact same way as on our Windows shop PCs. That is why CPC MInst Launcher exists. Those portable packages also have to be built quickly without manual scripts or config.txt files. That is where CPC 7z SFX Builder comes in.</p>
+    <p>The first versions ran exclusively on our own shop PCs and external SSDs for diagnosing and repairing customer machines. Later, we realized these two programs had outgrown our own workshop and could be useful to other technicians and power users. Once they reached a state ready for public release, we published them. We still build them primarily for ourselves: every external service SSD and WinPE image we use is built with them. If something gets in the way of daily work, we fix it. We don't add unnecessary features.</p></article>
   </div>
   </section>
   <section class="section section-alt"><div class="wrap">
-    <div class="section-head"><h2 class="reveal">Built for real shop work</h2><p class="section-sub reveal">What the tools do on our own bench every week.</p></div>
+    <div class="section-head"><h2 class="reveal">Built for real repair work</h2><p class="section-sub reveal">What these programs do in our own repair shop every day.</p></div>
     <div class="prose-grid">
-      <article class="card prose-card"><h2>Packages that install themselves</h2><p>The 7z SFX Builder makes the self-extracting installers for customer machines. Installer mode, pre-install commands, the icon and version details, and the Check page that verifies the finished package — all of them exist because a real job needed them.</p></article>
-      <article class="card prose-card"><h2>One tool list, Windows and WinPE</h2><p>The MInst Launcher runs the same tool list on the bench and in WinPE. The profile file travels on the external drive, grouped folders open as previews, quick search finds a tool among hundreds, and the PE profile loads the same list inside the rescue image.</p></article>
-      <article class="card prose-card"><h2>Deployment that repeats</h2><p>Images, driver packs, backup jobs and service media are produced from the same definitions, so setting up a machine is a repeatable process instead of a folder full of notes. That is the workflow these tools grew out of.</p></article>
-      <article class="card prose-card"><h2>What that means for you</h2><ul><li>A single portable executable: nothing to install, no .NET, no runtime.</li><li>Settings next to the program, not in the registry.</li><li>No account, no telemetry, no email required to download.</li><li>Output you can check before it leaves your hands.</li><li>Code-signed releases with a Microsoft-trusted certificate.</li></ul></article>
+      <article class="card prose-card"><h2>Self-extracting packages and installers</h2><p>We use 7z SFX Builder to create portable program packages and self-extracting installers. Installer mode, pre-execution commands, icon and version metadata, and the Inspect tab for verifying finished packages are all there because daily repair work required them.</p></article>
+      <article class="card prose-card"><h2>One program list for Windows and WinPE</h2><p>MInst Launcher runs the same program list under both Windows and WinPE. The profile file can live anywhere, on a local drive or external media, and the single EXE next to it launches from anywhere. Grouped folders open cleanly, quick search finds any program out of hundreds instantly, and the PE profile loads the exact same list inside the recovery environment.</p></article>
+      <article class="card prose-card"><h2>Consistent, repeatable workflows</h2><p>System images, driver packs, backup tasks, and service media are all built within a unified workflow, making machine setup repeatable instead of relying on manual notes. These programs grew directly out of that practice.</p></article>
+      <article class="card prose-card"><h2>What this means for you</h2><ul><li>A single portable EXE file: no installation, no .NET, no external runtime.</li><li>Settings are stored next to the program, not in the Windows Registry.</li><li>No registration, no telemetry, and no email address required to download.</li><li>Finished packages can be inspected before release.</li><li>Digitally signed releases using Microsoft Trusted Signing.</li></ul></article>
     </div>
-    <article class="card prose-card" style="margin-top:18px"><h2>What comes next</h2><p>More tools are in the works — small, single-purpose utilities for technicians and power users, built the same way as the two programs here: portable, no installer, no runtime. Some will be free, some will carry a small licence fee.</p><p>They are shared with the community as they become ready: each one gets a page here and an entry in the <a href="/changelog">changelog</a>.</p></article>
+    <article class="card prose-card" style="margin-top:18px"><h2>What's next</h2><p>We are working on additional small, single-purpose utilities for technicians and power users, following the same principles: portable, with no installer and no external runtime. Some will be free, and some will require a license.</p><p>We only publish them once they run reliably in our daily repair work and we are confident releasing them. Each one gets its own page and an entry in the <a href="/changelog">changelog</a>.</p></article>
   </div></section>
   <section class="section"><div class="wrap prose-grid">
     <article class="card prose-card"><h2>Company details</h2>
       <ul>
         <li><strong>Central PC Service Bt.</strong> (Central PC Service Szolgáltató Betéti Társaság)</li>
         <li>Registered office: 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary</li>
-        <li>Service center: 7632 Pécs, Nagy Imre út 32., Hungary (entrance from Melinda utca)</li>
-        <li>Company registration no. 02-06-074448 · Tax no. 25504934-1-02 · EU VAT no. HU25504934</li>
-        <li>Service center website: <a href="https://www.centralpc.hu/english/" rel="noopener" target="_blank">centralpc.hu/english</a></li>
+        <li>Workshop: 7632 Pécs, Nagy Imre út 32., Hungary</li>
+        <li>Company registration number: 02-06-074448 · Tax ID: 25504934-1-02 · EU VAT ID: HU25504934</li>
+        <li>Repair shop: <a href="https://centralpc.hu/" rel="noopener" target="_blank">centralpc.hu</a></li>
         ${copy.about.supportHtml}
       </ul>
     </article>
     <article class="card prose-card"><h2>Questions or feedback</h2>
       ${copy.about.feedbackHtml}
-      <p>Built and supported in Hungary — an independent Hungarian repair shop in Pécs.</p>
+      <p>Developed in Hungary by an independent repair shop in Pécs.</p>
       <p><a class="btn btn-ghost" href="/contact">Contact ${icon('arrow-right', 15)}</a></p>
     </article>
   </div></section>`

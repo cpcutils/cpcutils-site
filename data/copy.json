@@ -335,8 +335,8 @@
     "footer": "GitHub"
   },
   "about": {
-    "supportHtml": "<li>Bug reports and feature requests: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licences: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>",
-    "feedbackHtml": "<p>Write to us in English or Hungarian – see <a href=\"/contact\">contact</a>. For a bug report, use the GitHub issue tracker of the program; if you do not have a GitHub account, the contact page shows the email fallback.</p>"
+    "supportHtml": "<li>Bug reports and feature requests: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licensing: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>",
+    "feedbackHtml": "<p>Write to us in English or Hungarian; you can find our contact details on the <a href=\"/contact\">Contact</a> page. For bug reports, please use the program's GitHub Issues page. If you don't have a GitHub account, you can also reach us by email via the Contact page.</p>"
   },
   "contact": {
     "title": "Contact – CPC Utils",
