@@ -579,12 +579,16 @@ function guidePage(id) {
       <div class="section-head"><h2 class="reveal">${esc(g.blockTitle)}</h2></div>
       <ul class="ticks">${g.blockItems.map(item => `<li>${esc(item)}</li>`).join('')}</ul>
     </div></section>` : '';
+  const fig = g.image ? `<section class="section"><div class="wrap">
+      <figure class="guide-fig"><img src="${esc(g.image.src)}" alt="${esc(g.image.alt)}">${g.image.caption ? `<figcaption>${esc(g.image.caption)}</figcaption>` : ''}</figure>
+    </div></section>` : '';
   return page({
     title: g.title,
     description: g.metaDescription,
     canonical: SITE + '/' + r.en,
     ld: guideLd(id),
     content: `<section class="page-head"><div class="wrap"><h1>${esc(g.h1)}</h1><p class="lead">${esc(g.definition)}</p></div></section>
+      ${fig}
       ${steps}
       ${block}
       <section class="section"><div class="wrap">

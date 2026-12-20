@@ -13,6 +13,11 @@
     "title": "7-Zip to EXE – SFX Maker without config.txt | CPC Utils",
     "metaDescription": "Create a self-extracting 7-Zip EXE without config.txt: CPC 7z SFX Builder is a 7-Zip SFX GUI for Windows. No command-line scripts.",
     "h1": "7-Zip to EXE: build a self-extracting EXE without config.txt",
+    "image": {
+      "src": "/assets/img/shot-builder-94.webp",
+      "alt": "7-Zip to EXE – CPC 7z SFX Builder main window with a source list and Build Now",
+      "caption": "CPC 7z SFX Builder – folder or archive in, one self-extracting EXE out."
+    },
     "definition": "Converting 7-Zip to EXE means wrapping a folder or archive in a self-extracting executable; CPC 7z SFX Builder is a 7-Zip SFX GUI that does this without command-line scripts or hand-written config.txt files. It creates a single portable EXE and can add an optional installer wizard, post-unpack actions and built-in verification.",
     "stepsTitle": "From folder or archive to EXE in three steps",
     "steps": [
@@ -50,6 +55,11 @@
     "title": "WinPE Launcher – USB Toolkit Menu | CPC Utils",
     "metaDescription": "WinPE launcher: native Win64 EXE, no .NET, same INI profile in Windows and WinPE. USB toolkit launcher.",
     "h1": "WinPE launcher for USB toolkits",
+    "image": {
+      "src": "/assets/img/launcher-profiles-window.webp",
+      "alt": "WinPE launcher – CPC MInst Launcher with the Profiles window and the active INI profile",
+      "caption": "One INI profile, the same on a USB drive, in Windows and in WinPE."
+    },
     "definition": "CPC MInst Launcher is a WinPE launcher for Windows toolkits: a native Win64 EXE with no .NET, no installer and zero dependencies. It keeps one INI profile, grouped tool list and Ctrl+Q quick search across Windows and WinPE.",
     "blockTitle": "Why a launcher for WinPE and USB toolkits matters",
     "blockItems": [
@@ -78,6 +88,11 @@
     "title": "Lightweight Windows Launcher (No .NET) | CPC Utils",
     "metaDescription": "Lightweight Windows launcher and Flow Launcher, PowerToys Run, Biniware Run alternative: native Win64 EXE, no .NET, no installer.",
     "h1": "Lightweight Windows launcher – a Flow Launcher and PowerToys Run alternative without .NET",
+    "image": {
+      "src": "/assets/img/launcher-search-profile.webp",
+      "alt": "Lightweight Windows launcher – Ctrl+Q Beacon quick search in CPC MInst Launcher",
+      "caption": "Ctrl+Q Beacon: quick search over the profile, the Start menu and the web."
+    },
     "definition": "CPC MInst Launcher is a lightweight Windows launcher and a Flow Launcher, PowerToys Run and Biniware Run alternative: one native Win64 EXE with no .NET, no installer and no background services. It combines a grouped visual tool list with the Ctrl+Q Beacon quick search and Ctrl+F instant filtering, using the same INI profile in Windows and WinPE.",
     "blockTitle": "Why a lightweight launcher matters",
     "blockItems": [
@@ -105,6 +120,11 @@
     "title": "Portable Windows Launcher – No Install, Runs From USB | CPC Utils",
     "metaDescription": "Portable Windows launcher: one native Win64 EXE, no installer, no .NET. Settings live in ui.dat beside the exe; the same folder runs from a USB drive or a WinPE image.",
     "h1": "Portable Windows launcher – one native EXE, no installation",
+    "image": {
+      "src": "/assets/img/launcher-main.webp",
+      "alt": "Portable Windows launcher – CPC MInst Launcher window with a grouped tool list",
+      "caption": "The whole folder travels: the executable, ui.dat and the INI profiles live together."
+    },
     "definition": "A portable Windows launcher is a program launcher that runs without installation: its executable, settings and tool list live in one folder, so the folder can be copied to a USB drive, a network share or a PE image and keeps working. CPC MInst Launcher is built that way: one native Win64 EXE with no .NET or runtime, settings in ui.dat beside the executable, and the same INI profile in Windows and WinPE.",
     "blockTitle": "What makes a Windows launcher truly portable",
     "blockItems": [

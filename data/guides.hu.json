@@ -13,6 +13,11 @@
     "title": "7z-ből EXE – önkicsomagoló EXE készítő config.txt nélkül | CPC Utils",
     "metaDescription": "7z-ből EXE készítés config.txt nélkül: a CPC 7z SFX Builder önkicsomagoló EXE készítő grafikus felülettel, parancssor nélkül.",
     "h1": "7z-ből EXE: önkicsomagoló EXE készítő config.txt nélkül",
+    "image": {
+      "src": "/assets/img/shot-builder-94.webp",
+      "alt": "7z-ből EXE – a CPC 7z SFX Builder főablaka forráslistával és Build Now gombbal",
+      "caption": "CPC 7z SFX Builder – mappa vagy archívum be, egy önkicsomagoló EXE ki."
+    },
     "definition": "A 7z-ből EXE készítés egy mappa vagy archívum önkicsomagoló EXE-be csomagolását jelenti; a CPC 7z SFX Builder egy grafikus 7-Zip SFX felület, amely ezt parancssor és kézzel írt config.txt nélkül végzi. Egyetlen hordozható EXE-t készít, amelyhez választható telepítővarázsló, kicsomagolás utáni műveletek és beépített ellenőrzés is adható.",
     "stepsTitle": "Mappából vagy archívumból EXE-ig három lépésben",
     "steps": [
@@ -50,6 +55,11 @@
     "title": "WinPE gyorsindító – USB eszközkészlet menü | CPC Utils",
     "metaDescription": "WinPE gyorsindító: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB eszközkészlet indító.",
     "h1": "WinPE gyorsindító USB eszközkészletekhez",
+    "image": {
+      "src": "/assets/img/launcher-profiles-window.webp",
+      "alt": "WinPE gyorsindító – a CPC MInst Launcher Profilok ablaka az aktív INI profillal",
+      "caption": "Egy INI profil, ugyanaz pendrive-on, Windowsban és WinPE-ben."
+    },
     "definition": "A CPC MInst Launcher WinPE gyorsindító Windows eszközkészletekhez: natív Win64 EXE, nincs .NET, nincs telepítő és nincsenek külső függőségei. Ugyanazt az INI profilt, csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt.",
     "blockTitle": "Miért számít a WinPE és USB eszközkészlet gyorsindítója",
     "blockItems": [
@@ -78,6 +88,11 @@
     "title": "Könnyű Windows gyorsindító (.NET nélkül) | CPC Utils",
     "metaDescription": "Könnyű Windows gyorsindító, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
     "h1": "Könnyű Windows gyorsindító – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
+    "image": {
+      "src": "/assets/img/launcher-search-profile.webp",
+      "alt": "Könnyű Windows gyorsindító – Ctrl+Q Beacon gyorskereső a CPC MInst Launcherben",
+      "caption": "Ctrl+Q Beacon: gyorskeresés a profilban, a Start menüben és a weben."
+    },
     "definition": "A CPC MInst Launcher egy .NET nélküli, könnyű Windows gyorsindító, egyben a Flow Launcher, a PowerToys Run és a Biniware Run alternatívája: egyetlen natív Win64 EXE telepítő és háttérszolgáltatások nélkül. Csoportosított vizuális listát egyesít a Ctrl+Q Beacon gyorskeresővel és a Ctrl+F azonnali szűréssel, ugyanazzal az INI profillal Windows és WinPE alatt.",
     "blockTitle": "Miért számít a könnyű gyorsindító",
     "blockItems": [
@@ -105,6 +120,11 @@
     "title": "Hordozható Windows gyorsindító – telepítés nélkül, pendrive-ról | CPC Utils",
     "metaDescription": "Hordozható Windows gyorsindító: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
     "h1": "Hordozható Windows gyorsindító – egy natív EXE, telepítés nélkül",
+    "image": {
+      "src": "/assets/img/launcher-main.webp",
+      "alt": "Hordozható Windows gyorsindító – a CPC MInst Launcher ablaka csoportosított eszközlistával",
+      "caption": "Az egész mappa utazik: a futtatható fájl, az ui.dat és az INI profilok együtt élnek."
+    },
     "definition": "A hordozható Windows gyorsindító olyan programindító, amely telepítés nélkül fut: a futtatható fájl, a beállítások és az eszközlista egy mappában él, így a mappa pendrive-ra, hálózati megosztásra vagy PE-lemezképre másolva is működik. A CPC MInst Launcher így épül: egyetlen natív Win64 EXE, .NET és futtatókörnyezet nélkül, a beállítások az exe melletti ui.dat-ban, és ugyanaz az INI profil Windows és WinPE alatt.",
     "blockTitle": "Mi tesz egy Windows gyorsindítót valóban hordozhatóvá",
     "blockItems": [
