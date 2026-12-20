@@ -134,7 +134,7 @@
   },
   "pricing": {
     "h1": "Árak",
-    "lead": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 12 hónap frissítéssel, a Launcher pedig ingyenes, életre szóló PRO licenccel $9.90-ért.",
+    "lead": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 (12 hónap frissítéssel), a MInst Launcherhez pedig opcionális, életre szóló PRO licenc vásárolható $9.90-ért.",
     "howto": "A fizetős kiadások még nem kaphatók. A fizetés és a számlázás a Paddle rendszerén keresztül történik majd (hivatalos értékesítő és számlázó partner), amint a fiókellenőrzés lezárul. A Vásárlás gombok ekkor válnak elérhetővé. Addig az ingyenes kiadások korlátlanul letölthetők és használhatók.",
     "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Paddle számolja fel. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Az időszak lejárta után a program továbbra is működik, csak nem kap több frissítést.",
     "products": [
@@ -978,7 +978,7 @@
     },
     "cta": {
       "h2": "Tegye próbára a napi munkában",
-      "p": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 (12 hónap frissítéssel), a MInst Launcherhez pedig opcionális, életre szóló PRO licenc vásárolható $9.90-ért.",
+      "p": "Két program, egyszerű licenceléssel.",
       "primary": "Ingyenes letöltés",
       "secondary": "Árak megtekintése"
     }
