@@ -344,7 +344,7 @@
     "h1": "Kapcsolat",
     "lead": "A hibákat kérjük a GitHubon jelentse, licencek és általános kérdések esetén e-mailben keressen minket.",
     "reportTitle": "Hibabejelentés",
-    "reportLead": "A hibákat a program GitHub Issues oldalán jelentse: a bejelentés, a verzió és a megbeszélés így egy helyen marad.",
+    "reportLead": "A hibákat a program GitHub Issues oldalán jelentse: így a bejelentés, a verzió és a válaszok is egy helyen vannak.",
     "reportLinks": [
       ["CPC 7z SFX Builder – GitHub Issues", "https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose"],
       ["CPC MInst Launcher – GitHub Issues", "https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose"]
