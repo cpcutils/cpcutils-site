@@ -63,6 +63,8 @@ try {
     } catch {
       Write-Host "   IndexNow figyelmeztetes: $($_.Exception.Message)" -ForegroundColor Yellow
     }
+    Write-Host '   letoltes ellenorzes (verify-downloads)...' -ForegroundColor DarkGray
+    RunNode @('tools/verify-downloads.js')
   }
   Write-Host '   weboldal changelog szinkron kesz.' -ForegroundColor Green
 } finally {

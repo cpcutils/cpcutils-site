@@ -32,6 +32,14 @@ node tools\serve.js      # http://127.0.0.1:8099
 
 Node 20+. No dependencies, no package.json, no framework.
 
+## Verify after release
+
+```powershell
+node tools\verify-downloads.js
+```
+
+Checks the public download path for every available product: Worker manifest (JWT), `download_url || exe_url`, HTTP 200, size and SHA-256 against the manifest, the same against `data/release-artifacts.json`, and that the live `download.js` prefers `download_url`. Exits non-zero on any mismatch. `tools/release-sync.ps1` runs it automatically after a Pages deploy.
+
 ## Rules for contributors
 
 1. **Never edit `site/*.html`** — it is overwritten by `tools/build.js`. Edit `data/copy.json` or `tools/build.js`.
