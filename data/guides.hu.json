@@ -4,7 +4,8 @@
     "links": [
       ["7z-ből EXE", "7zip-bol-exe"],
       ["WinPE gyorsindító", "winpe-gyorsindito"],
-      ["Könnyű gyorsindító", "konnyu-windows-gyorsindito"]
+      ["Könnyű gyorsindító", "konnyu-windows-gyorsindito"],
+      ["Hordozható gyorsindító", "hordozhato-windows-gyorsindito"]
     ]
   },
   "builder": {
@@ -46,10 +47,10 @@
   },
   "launcher": {
     "breadcrumb": "WinPE gyorsindító",
-    "title": "WinPE és hordozható Windows gyorsindító | CPC Utils",
-    "metaDescription": "WinPE és hordozható Windows gyorsindító: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB programindító.",
-    "h1": "WinPE gyorsindító hordozható Windows eszközkészletekhez",
-    "definition": "A CPC MInst Launcher WinPE és hordozható Windows gyorsindító: natív Win64 EXE, nincs .NET, nincs telepítő és nincsenek külső függőségei. Ugyanazt az INI profilt, csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt.",
+    "title": "WinPE gyorsindító – USB eszközkészlet menü | CPC Utils",
+    "metaDescription": "WinPE gyorsindító: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB eszközkészlet indító.",
+    "h1": "WinPE gyorsindító USB eszközkészletekhez",
+    "definition": "A CPC MInst Launcher WinPE gyorsindító Windows eszközkészletekhez: natív Win64 EXE, nincs .NET, nincs telepítő és nincsenek külső függőségei. Ugyanazt az INI profilt, csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt.",
     "blockTitle": "Miért számít a WinPE és USB eszközkészlet gyorsindítója",
     "blockItems": [
       "A WinPE nem tartalmaz .NET-et vagy futtatókörnyezetet; a Launcher natív 64 bites futtatható fájl, így közvetlenül elindul WinPE-lemezképről vagy USB-meghajtóról.",
@@ -70,7 +71,7 @@
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy tekintse meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher megtekintése",
     "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a> vagy a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows gyorsindító útmutatót</a>."
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows gyorsindító útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">hordozható Windows gyorsindító útmutatót</a>."
   },
   "lightweight": {
     "breadcrumb": "Könnyű Windows gyorsindító",
@@ -95,6 +96,33 @@
     "tableNote": "Ez az összehasonlítás csak a programindításra vonatkozik. A CPC MInst Launcher nem váltja ki a PowerToys rendszereszközeit (FancyZones, Color Picker és mások) vagy a Flow Launcher plugin-ökoszisztémáját.",
     "tableDate": "Összehasonlítás állapota: 2026. december.",
     "ctaTitle": "Próbáljon ki egy .NET nélküli, könnyű gyorsindítót",
+    "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
+    "productLabel": "CPC MInst Launcher megtekintése",
+    "downloadLabel": "Ingyenes letöltés"
+  },
+  "portable": {
+    "breadcrumb": "Hordozható Windows gyorsindító",
+    "title": "Hordozható Windows gyorsindító – telepítés nélkül, pendrive-ról | CPC Utils",
+    "metaDescription": "Hordozható Windows gyorsindító: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
+    "h1": "Hordozható Windows gyorsindító – egy natív EXE, telepítés nélkül",
+    "definition": "A hordozható Windows gyorsindító olyan programindító, amely telepítés nélkül fut: a futtatható fájl, a beállítások és az eszközlista egy mappában él, így a mappa pendrive-ra, hálózati megosztásra vagy PE-lemezképre másolva is működik. A CPC MInst Launcher így épül: egyetlen natív Win64 EXE, .NET és futtatókörnyezet nélkül, a beállítások az exe melletti ui.dat-ban, és ugyanaz az INI profil Windows és WinPE alatt.",
+    "blockTitle": "Mi tesz egy Windows gyorsindítót valóban hordozhatóvá",
+    "blockItems": [
+      "Telepítés és futtatókörnyezet nélkül: egyetlen natív Win64 EXE, körülbelül 1,3 MB; nincs .NET, nincs Visual C++ redistributable és nincs telepítő.",
+      "A beállítások az exe mellett: az ui.dat (ablak, nyelv, indítási viselkedés) és az INI profilok ugyanabban a mappában élnek; csak olvasható adathordozón a launcher a %TEMP%\\MInst\\ mappára vált.",
+      "Az egész mappa utazik: másold másik meghajtóra, pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre; az eszközlista, a csoportok és a parancsikonok változatlanul megnyílnak."
+    ],
+    "tableTitle": "Telepített gyorsindítók vs CPC MInst Launcher (hordozható használat)",
+    "tableHead": ["Szempont", "Jellemző gyorsindítók (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Telepítés", "Telepítővel (PowerToys, Flow Launcher) vagy .NET futtatókörnyezettel; a hordozható használat indítónként változik.", "Csomagold ki a mappát és indítsd az EXE-t: nincs telepítő, nincs .NET, semmit nem kell beállítani."],
+      ["Beállítások helye", "A telepített felhasználó profiljában vagy alkalmazásadataiban (indítónként változik).", "Az exe melletti ui.dat-ban és INI profilokban, így a mappával együtt utaznak."],
+      ["USB, hálózati megosztás és WinPE", "A hordozható használat változó; a .NET-alapú indítók .NET nélkül nem indulnak WinPE-ben.", "Pendrive-ról, hálózati megosztásról vagy WinPE-lemezképről is fut; csak olvasható adathordozón a beállítások a %TEMP%\\MInst\\ mappába kerülnek."],
+      ["Profil-kompatibilitás", "Saját profilformátum.", "A MInstAll .ini profilformátum olvasása és írása; a meglévő gyűjtemény változatlanul megnyílik."]
+    ],
+    "tableNote": "A hordozható használat indítónként függ; az összehasonlítás az alapértelmezett asztali telepítést írja le. A CPC MInst Launcher indító, nem telepítő: nem telepít programokat és nem váltja ki a PowerToys eszközeit vagy a Flow Launcher pluginjait.",
+    "tableDate": "Összehasonlítás állapota: 2026. december.",
+    "ctaTitle": "Próbáljon ki egy hordozható Windows gyorsindítót telepítés nélkül",
     "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
     "productLabel": "CPC MInst Launcher megtekintése",
     "downloadLabel": "Ingyenes letöltés"

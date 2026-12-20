@@ -15,7 +15,8 @@ const GUIDES = JSON.parse(fs.readFileSync(path.join(DATA, HU ? 'guides.hu.json' 
 const GUIDE_ROUTES = {
   builder: { en: '7zip-to-exe', hu: '7zip-bol-exe' },
   launcher: { en: 'winpe-launcher', hu: 'winpe-gyorsindito' },
-  lightweight: { en: 'lightweight-windows-launcher', hu: 'konnyu-windows-gyorsindito' }
+  lightweight: { en: 'lightweight-windows-launcher', hu: 'konnyu-windows-gyorsindito' },
+  portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' }
 };
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
 const LUCIDE = JSON.parse(fs.readFileSync(path.join(DATA, 'icons.json'), 'utf8'));
@@ -788,6 +789,7 @@ write('faq.html', faq);
 writeGuide('builder');
 writeGuide('launcher');
 writeGuide('lightweight');
+writeGuide('portable');
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1027,12 +1029,12 @@ if (!HU) write('docs/index.html', page({
   </div></section>`
 }));
 
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
     'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher'].includes(u)).map(u => 'hu/' + u)
-  .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito', 'hu/konnyu-windows-gyorsindito']);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher'].includes(u)).map(u => 'hu/' + u)
+  .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito', 'hu/konnyu-windows-gyorsindito', 'hu/hordozhato-windows-gyorsindito']);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('_headers', `/*
   X-Content-Type-Options: nosniff

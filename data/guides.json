@@ -4,7 +4,8 @@
     "links": [
       ["7-Zip to EXE", "7zip-to-exe"],
       ["WinPE Launcher", "winpe-launcher"],
-      ["Lightweight Launcher", "lightweight-windows-launcher"]
+      ["Lightweight Launcher", "lightweight-windows-launcher"],
+      ["Portable Launcher", "portable-windows-launcher"]
     ]
   },
   "builder": {
@@ -46,10 +47,10 @@
   },
   "launcher": {
     "breadcrumb": "WinPE Launcher",
-    "title": "WinPE & Portable Windows Launcher | CPC Utils",
-    "metaDescription": "WinPE and portable Windows launcher: native Win64 EXE, no .NET, same INI profile in Windows and WinPE. USB toolkit launcher.",
-    "h1": "WinPE launcher for portable Windows toolkits",
-    "definition": "CPC MInst Launcher is a WinPE and portable Windows launcher: a native Win64 EXE with no .NET, no installer and zero dependencies. It keeps one INI profile, grouped tool list and Ctrl+Q quick search across Windows and WinPE.",
+    "title": "WinPE Launcher – USB Toolkit Menu | CPC Utils",
+    "metaDescription": "WinPE launcher: native Win64 EXE, no .NET, same INI profile in Windows and WinPE. USB toolkit launcher.",
+    "h1": "WinPE launcher for USB toolkits",
+    "definition": "CPC MInst Launcher is a WinPE launcher for Windows toolkits: a native Win64 EXE with no .NET, no installer and zero dependencies. It keeps one INI profile, grouped tool list and Ctrl+Q quick search across Windows and WinPE.",
     "blockTitle": "Why a launcher for WinPE and USB toolkits matters",
     "blockItems": [
       "WinPE does not ship with .NET or a runtime; the Launcher is a native 64-bit executable, so it starts directly from a WinPE image or a USB drive.",
@@ -70,7 +71,7 @@
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "See CPC MInst Launcher",
     "downloadLabel": "Free download",
-    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a> or the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a>."
+    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>, the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a> or the <a href=\"/portable-windows-launcher\">portable Windows launcher guide</a>."
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",
@@ -95,6 +96,33 @@
     "tableNote": "This comparison covers program launching only. CPC MInst Launcher does not replace PowerToys' system utilities (FancyZones, Color Picker and others) or Flow Launcher's plugin ecosystem.",
     "tableDate": "Comparison as of December 2026.",
     "ctaTitle": "Try a lightweight launcher without .NET",
+    "ctaText": "See CPC MInst Launcher or download the portable EXE.",
+    "productLabel": "See CPC MInst Launcher",
+    "downloadLabel": "Free download"
+  },
+  "portable": {
+    "breadcrumb": "Portable Windows Launcher",
+    "title": "Portable Windows Launcher – No Install, Runs From USB | CPC Utils",
+    "metaDescription": "Portable Windows launcher: one native Win64 EXE, no installer, no .NET. Settings live in ui.dat beside the exe; the same folder runs from a USB drive or a WinPE image.",
+    "h1": "Portable Windows launcher – one native EXE, no installation",
+    "definition": "A portable Windows launcher is a program launcher that runs without installation: its executable, settings and tool list live in one folder, so the folder can be copied to a USB drive, a network share or a PE image and keeps working. CPC MInst Launcher is built that way: one native Win64 EXE with no .NET or runtime, settings in ui.dat beside the executable, and the same INI profile in Windows and WinPE.",
+    "blockTitle": "What makes a Windows launcher truly portable",
+    "blockItems": [
+      "No installation and no runtime: a single native Win64 EXE of about 1.3 MB; there is no .NET, no Visual C++ redistributable and no setup to run.",
+      "Settings next to the executable: ui.dat (window, language, launch behaviour) and the INI profiles live in the same folder; on read-only media the launcher falls back to %TEMP%\\MInst\\.",
+      "The whole folder travels: copy it to another drive, a USB stick, a network share or a WinPE image; the tool list, groups and shortcuts open unchanged."
+    ],
+    "tableTitle": "Installed launchers vs CPC MInst Launcher (portable use)",
+    "tableHead": ["Aspect", "Typical launchers (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Installation", "Installer-driven (PowerToys, Flow Launcher) or .NET-based; portable use varies by launcher.", "Unpack the folder and run the EXE: no installer, no .NET, nothing to set up."],
+      ["Where the settings live", "In the installed user's profile or application data (launcher-dependent).", "In ui.dat and the INI profiles next to the executable, so they travel with the folder."],
+      ["USB, network share and WinPE", "Portable use varies; .NET-based launchers do not start in WinPE without .NET.", "Runs from a USB drive, a network share or a WinPE image; on read-only media settings fall back to %TEMP%\\MInst\\."],
+      ["Profile compatibility", "Own profile format.", "Reads and writes the MInstAll .ini profile format, so an existing collection opens as it is."]
+    ],
+    "tableNote": "Portable use depends on the launcher; the comparison describes the default desktop setup. CPC MInst Launcher is a launcher, not an installer: it does not install programs and does not replace PowerToys' system utilities or Flow Launcher's plugin ecosystem.",
+    "tableDate": "Comparison as of December 2026.",
+    "ctaTitle": "Try a portable Windows launcher without installation",
     "ctaText": "See CPC MInst Launcher or download the portable EXE.",
     "productLabel": "See CPC MInst Launcher",
     "downloadLabel": "Free download"
