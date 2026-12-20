@@ -336,7 +336,7 @@
   },
   "about": {
     "supportHtml": "<li>Bug reports and feature requests: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licensing: <strong>support@cpcutils.com</strong> · General: <strong>info@cpcutils.com</strong></li>",
-    "feedbackHtml": "<p>Write to us in English or Hungarian; you can find our contact details on the <a href=\"/contact\">Contact</a> page. For bug reports, please use the program's GitHub Issues page. If you don't have a GitHub account, you can also reach us by email via the Contact page.</p>"
+    "feedbackHtml": "<p>You can find our contact details on the <a href=\"/contact\">Contact</a> page. For bug reports, please use the program's GitHub Issues page. If you don't have a GitHub account, you can also reach us by email via the Contact page.</p>"
   },
   "contact": {
     "title": "Contact – CPC Utils",
@@ -357,7 +357,7 @@
     "generalEmail": "info@cpcutils.com",
     "generalItems": ["General questions about the company", "Partnerships and volume licences"],
     "bugTitle": "What to include in a bug report",
-    "bugBody": "The program version, your Windows version, what you did and what happened. If a package misbehaves: the build log from the Build page saved to a text file, and the package size. Write in English or Hungarian."
+    "bugBody": "The program version, your Windows version, what you did and what happened. If a package misbehaves: the build log from the Build page saved to a text file, and the package size."
   },
   "footer": {
     "columns": [
