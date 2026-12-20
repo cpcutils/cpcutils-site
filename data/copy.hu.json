@@ -357,7 +357,7 @@
     "generalEmail": "info@cpcutils.com",
     "generalItems": ["Általános kérdések a cégről", "Partnerségek és mennyiségi licencelés"],
     "bugTitle": "Mit tartalmazzon a hibajelentés",
-    "bugBody": "Írja le, melyik programot és Windows-verziót használja, hogyan jutott el a hibáig, és mit tapasztalt. Ha egy csomaggal van gond, csatolja a Build oldal naplóját szövegfájlba mentve, és adja meg a csomag méretét. Írjon angolul vagy magyarul."
+    "bugBody": "Írja le, melyik programot és Windows-verziót használja, hogyan jutott el a hibáig, és mit tapasztalt. Ha egy csomaggal van gond, csatolja a Build oldal naplóját szövegfájlba mentve, és adja meg a csomag méretét."
   },
   "footer": {
     "columns": [
