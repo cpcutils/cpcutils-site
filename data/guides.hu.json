@@ -81,16 +81,16 @@
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy nézze meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher részletei",
     "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE launcher útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows launcher útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">hordozható Windows launcher útmutatót</a>."
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE Launcher útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">Lightweight Windows Launcher útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">Portable Windows Launcher útmutatót</a>."
   },
   "lightweight": {
-    "breadcrumb": "Könnyű Windows launcher",
-    "title": "Könnyű Windows launcher (.NET nélkül) | CPC Utils",
-    "metaDescription": "Könnyű Windows launcher, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
-    "h1": "Könnyű Windows launcher – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
+    "breadcrumb": "Lightweight Windows Launcher",
+    "title": "Lightweight Windows Launcher (.NET nélkül) | CPC Utils",
+    "metaDescription": "Lightweight Windows Launcher, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
+    "h1": "Lightweight Windows Launcher – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
     "image": {
       "src": "/assets/img/launcher-search-profile.webp",
-      "alt": "Könnyű Windows launcher – Ctrl+Q Beacon gyorskereső a CPC MInst Launcherben",
+      "alt": "Lightweight Windows Launcher – Ctrl+Q Beacon gyorskereső a CPC MInst Launcherben",
       "caption": "Ctrl+Q Beacon: azonnali gyorskeresés a profilban, a Start menüben és a weben."
     },
     "definition": "A CPC MInst Launcher egy könnyű, .NET nélküli Windows launcher – a Flow Launcher, a PowerToys Run és a Biniware Run natív 64 bites alternatívája. Egyetlen hordozható EXE, telepítő és háttérszolgáltatások nélkül. Egyetlen ablakban nyújt csoportosított programlistát, Ctrl+Q Beacon gyorskeresőt és Ctrl+F azonnali szűrést, ugyanazzal az INI profillal Windows és WinPE alatt.",
@@ -116,13 +116,13 @@
     "downloadLabel": "Ingyenes letöltés"
   },
   "portable": {
-    "breadcrumb": "Hordozható Windows launcher",
-    "title": "Hordozható Windows launcher – telepítés nélkül, pendrive-ról | CPC Utils",
-    "metaDescription": "Hordozható Windows launcher: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
-    "h1": "Hordozható Windows launcher – egyetlen natív EXE, telepítés nélkül",
+    "breadcrumb": "Portable Windows Launcher",
+    "title": "Portable Windows Launcher – telepítés nélkül, pendrive-ról | CPC Utils",
+    "metaDescription": "Portable Windows Launcher: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
+    "h1": "Portable Windows Launcher – egyetlen natív EXE, telepítés nélkül",
     "image": {
       "src": "/assets/img/launcher-main.webp",
-      "alt": "Hordozható Windows launcher – a CPC MInst Launcher ablaka csoportosított eszközlistával",
+      "alt": "Portable Windows Launcher – a CPC MInst Launcher ablaka csoportosított eszközlistával",
       "caption": "Minden egy mappában: a futtatható fájl, az ui.dat és az INI profilok együtt hordozhatók."
     },
     "definition": "A valóban hordozható Windows launcher telepítés nélkül fut: a programfájl, a beállítások és az eszközlista egyetlen mappában marad, így pendrive-ról, hálózati megosztásról vagy WinPE-lemezképről is azonnal használható. A CPC MInst Launcher pontosan így működik: egyetlen natív Win64 EXE .NET és külső futtatókörnyezet nélkül, a beállítások az EXE melletti ui.dat fájlban, azonos INI profillal Windows és WinPE alatt.",
