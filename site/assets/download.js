@@ -24,11 +24,11 @@
         var m = decodeJwt(j.token);
         setText(card, '.dl-version', m.version || '—');
         setText(card, '.dl-date', m.released || '—');
-        var useExe = !!(m.exe_url && m.exe_size);
-        setText(card, '.dl-size', fmtSize(useExe ? m.exe_size : (m.size || m.exe_size)));
-        setText(card, '.dl-sha', useExe ? (m.exe_sha256 || '') : (m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package')));
+        /* 2026-12-20: a letöltés mindig a teljes kiadott csomag (download_url), az exe_url csak az automatikus frissítésé */
+        setText(card, '.dl-size', fmtSize(m.size || m.exe_size));
+        setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
         var btn = card.querySelector('.dl-btn');
-        var url = m.exe_url || m.download_url;
+        var url = m.download_url || m.exe_url;
         if (btn && url) { btn.href = url; btn.textContent = 'Download ' + m.version; }
         if (card.getAttribute('data-product') === 'sfx-builder') {
           var badge = document.getElementById('version-badge');

@@ -29,6 +29,8 @@ try {
   if (-not $DryRun) {
     RunNode @('tools/mark-released.js', $Product, $Version)
   }
+  Write-Host '   release artifact adat...' -ForegroundColor DarkGray
+  RunNode @('tools/record-release.js', $Product, $Version)
   Write-Host '   changelog generalas...' -ForegroundColor DarkGray
   RunNode @('tools/changelog.js')
   Write-Host '   site build EN...' -ForegroundColor DarkGray
@@ -36,13 +38,13 @@ try {
   Write-Host '   site build HU...' -ForegroundColor DarkGray
   RunNode @('tools/build.js', '--hu')
 
-  $dirty = (& git status --porcelain -- data/changelog.json data/released-builds.json 2>&1 | Out-String).Trim()
+  $dirty = (& git status --porcelain -- data/changelog.json data/released-builds.json data/release-artifacts.json 2>&1 | Out-String).Trim()
   if ($dirty -eq '') {
     Write-Host '   nincs valtozas a data/changelog.json-ben' -ForegroundColor DarkGray
   } elseif ($DryRun) {
     Write-Host '   [dry-run] data/changelog.json valtozott, commit/deploy kihagyva' -ForegroundColor Yellow
   } else {
-    & git add -- data/changelog.json data/released-builds.json
+    & git add -- data/changelog.json data/released-builds.json data/release-artifacts.json
     if ($LASTEXITCODE -ne 0) { throw "git add hiba ($LASTEXITCODE)" }
     & git commit -m "changelog: $Product $Version" | Out-Host
     if ($LASTEXITCODE -ne 0) { throw "git commit hiba ($LASTEXITCODE)" }

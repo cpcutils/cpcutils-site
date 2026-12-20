@@ -11,7 +11,14 @@ const BUILDER = process.argv[2] || 'G:\\7zip_project\\builder\\build-history.tsv
 const LAUNCHER = process.argv[3] || 'G:\\CPC_Soft\\launcher\\build-history.tsv';
 const OUT = path.join(__dirname, '..', 'data', 'changelog.json');
 const RELEASED = path.join(__dirname, '..', 'data', 'released-builds.json');
+const ARTIFACTS = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'release-artifacts.json'), 'utf8')); } catch (e) { return {}; } })();
 const LIMIT = 40;
+
+// 2026-12-20: a changelogban a tenylegesen kiadott csomag merete/hash-e legyen, ne a nyers build artifacte
+const useArtifact = (key, list) => list.map(r => {
+  const a = ARTIFACTS[key] && ARTIFACTS[key][r.version];
+  return a ? Object.assign({}, r, { size: Number(a.size), sha: String(a.sha).toLowerCase() }) : r;
+});
 
 const released = (() => {
   try {
@@ -68,8 +75,8 @@ const take = list => list.slice(-LIMIT).reverse();
 const out = {
   generated: new Date().toISOString().slice(0, 19).replace('T', ' '),
   products: [
-    { id: 'sfx-builder', name: 'CPC 7z SFX Builder', releases: take(groupByDate(builder)) },
-    { id: 'launcher', name: 'CPC MInst Launcher', releases: take(groupByDate(launcher)) }
+    { id: 'sfx-builder', name: 'CPC 7z SFX Builder', releases: take(groupByDate(useArtifact('sfx-builder', builder))) },
+    { id: 'launcher', name: 'CPC MInst Launcher', releases: take(groupByDate(useArtifact('launcher', launcher))) }
   ]
 };
 
