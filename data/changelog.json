@@ -1,10 +1,17 @@
 {
-  "generated": "2026-12-20 01:13:36",
+  "generated": "2026-12-20 01:31:21",
   "products": [
     {
       "id": "sfx-builder",
       "name": "CPC 7z SFX Builder",
       "releases": [
+        {
+          "date": "2026-12-20",
+          "version": "1.0.8.50",
+          "build": 850,
+          "size": 2778224,
+          "sha": "ef9984d9f8735366e0f5a75e417bd73c95f5e0d6e5a9891a99e1ab720523f115"
+        },
         {
           "date": "2026-12-19",
           "version": "1.0.8.48",
@@ -200,6 +207,13 @@
       "id": "launcher",
       "name": "CPC MInst Launcher",
       "releases": [
+        {
+          "date": "2026-12-20",
+          "version": "1.0.8.50",
+          "build": 850,
+          "size": 1800000,
+          "sha": "c35fc00d129ba83c0e1913a29d802aba5a9ad99cf5b37c35416c6ed926af891b"
+        },
         {
           "date": "2026-12-19",
           "version": "1.0.8.48",
