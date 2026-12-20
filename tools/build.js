@@ -750,6 +750,13 @@ function localizePage(html, f, explicitPaths) {
       html = html.replace('<h2>Kik vagyunk</h2><p><strong>Central PC</strong>', '<h2>Kik vagyunk</h2><p>A <strong>Central PC</strong>');
       /* HU: az új szöveg nem ismétli a céget — a cégismétlő mondat kivétele (2026-12-20, Viktor) */
       html = html.replace(/\s*<strong>Central PC Service Bt\.<\/strong>\s*,?\s*áll\./g, '');
+      /* HU: a 3 bekezdéses „Miért léteznek…” kártya ne tolja az utolsó bekezdést a kártya aljára */
+      html = html.replace('<article class="card prose-card"><h2>Miért léteznek ezek az eszközök</h2>', '<article class="card prose-card prose-flow"><h2>Miért léteznek ezek az eszközök</h2>');
+      /* HU: rövid szervizvideó a Kik vagyunk kártya üres terébe (facade: poszter + play, kattintásra nocookie modal) */
+      html = html.replace('<p>Bővebben a szervizről és szolgáltatásainkról:',
+        '<button class="about-short" type="button" data-yt="u4gNWQIrNX0" aria-label="Rövid videó megnyitása: Ezekkel a hibákkal keresnek minket – Central PC szerviz">' +
+        '<img src="/assets/img/about-short-poster.webp" alt="Central PC szerviz – rövid videó a szerviz munkájából">' +
+        '<span class="about-short-play" aria-hidden="true">&#9654;</span></button>\n    <p>Bővebben a szervizről és szolgáltatásainkról:');
     }
   }
   const sw = isDoc

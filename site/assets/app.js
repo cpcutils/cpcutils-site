@@ -163,3 +163,34 @@
   /* ---- analytics: cookieless, only if a provider is configured later ---- */
   // window.__cpcAnalytics && loadAnalytics();
 })();
+
+/* ---- about short video modal (2026-12-20): poszter + kattintasra youtube-nocookie ---- */
+(function () {
+  var btns = document.querySelectorAll('.about-short[data-yt]');
+  if (!btns.length) return;
+  var modal = null, iframe = null;
+  function onKey(e) { if (e.key === 'Escape') closeYt(); }
+  function closeYt() {
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    if (iframe) iframe.remove();
+    iframe = null;
+    document.body.style.overflow = '';
+    document.removeEventListener('keydown', onKey);
+  }
+  function openYt(id) {
+    modal = document.createElement('div');
+    modal.className = 'yt-modal is-open';
+    modal.innerHTML = '<div class="yt-modal-box"><button class="yt-modal-close" type="button" aria-label="Bezárás">&times;</button><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0" title="Central PC szerviz videó" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
+    document.body.appendChild(modal);
+    iframe = modal.querySelector('iframe');
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal || e.target.closest('.yt-modal-close')) closeYt();
+    });
+    document.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+  }
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('click', function () { if (!modal) openYt(b.getAttribute('data-yt')); else closeYt(); });
+  });
+})();
