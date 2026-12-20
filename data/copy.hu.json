@@ -123,7 +123,7 @@
       {
         "q": "Hol jelenthetek hibát vagy kérhetek új funkciót?",
         "anchor": "report-bug",
-      "aHtml": "<p>Használja a program GitHub-hibajegyoldalát: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder – GitHub Issues</a> vagy <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher – GitHub Issues</a>. Ha nincs GitHub-fiókja, írjon inkább a <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> címre. Adja meg a program verzióját és a Windows verzióját; licenckulcsot soha ne tegyen közzé.</p>"
+      "aHtml": "<p>A hibákat a program GitHub Issues oldalán jelentse: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder – GitHub Issues</a> vagy <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher – GitHub Issues</a>. Ha nincs GitHub-fiókja, írjon inkább a <a href=\"mailto:support@cpcutils.com\">support@cpcutils.com</a> címre. Adja meg a program verzióját és a Windows verzióját; licenckulcsot soha ne tegyen közzé.</p>"
       }
     ]
   },
@@ -344,7 +344,7 @@
     "h1": "Kapcsolat",
     "lead": "A hibákat kérjük a GitHubon jelentse, licencek és általános kérdések esetén e-mailben keressen minket.",
     "reportTitle": "Hibabejelentés",
-    "reportLead": "Használja a program GitHub-hibajegyoldalát: a bejelentés, a verzió és a megbeszélés egy helyen marad.",
+    "reportLead": "A hibákat a program GitHub Issues oldalán jelentse: a bejelentés, a verzió és a megbeszélés így egy helyen marad.",
     "reportLinks": [
       ["CPC 7z SFX Builder – GitHub Issues", "https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose"],
       ["CPC MInst Launcher – GitHub Issues", "https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose"]
