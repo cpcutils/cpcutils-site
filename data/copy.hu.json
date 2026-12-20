@@ -336,7 +336,7 @@
   },
   "about": {
     "supportHtml": "<li>Hibabejelentés és funkciókérés: <a href=\"https://github.com/cpcutils/cpc-7z-sfx-builder/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC 7z SFX Builder</a> · <a href=\"https://github.com/cpcutils/cpc-minst-launcher/issues/new/choose\" target=\"_blank\" rel=\"noopener\">CPC MInst Launcher</a> (GitHub Issues)</li><li>Licencek: <strong>support@cpcutils.com</strong> · Általános: <strong>info@cpcutils.com</strong></li>",
-    "feedbackHtml": "<p>Írjon nekünk angolul vagy magyarul – lásd <a href=\"/contact\">kapcsolat</a>. Hibabejelentéshez használja a program GitHub-hibajegyoldalát; ha nincs GitHub-fiókja, a kapcsolat oldalon az e-mailes lehetőség is ott van.</p>"
+    "feedbackHtml": "<p>Írjon nekünk angolul vagy magyarul – a részleteket lásd a <a href=\"/contact\">Kapcsolat</a> oldalon. Hibabejelentéshez használja a program GitHub Issues oldalát; ha nincs GitHub-fiókja, a Kapcsolat oldalon az e-mailes lehetőség is megtalálható.</p>"
   },
   "contact": {
     "title": "Kapcsolat – CPC Utils",
@@ -963,7 +963,7 @@
         },
         {
           "q": "Hol található a dokumentáció?",
-          "a": "Mindkét program teljes felhasználói útmutatója elérhető itt a weboldalon, a Dokumentáció (/docs) menüpontban. Ugyanez a súgó (angolul és magyarul) a letöltött csomag súgómappájában is megtalálható."
+          "a": "Mindkét program teljes felhasználói útmutatója elérhető itt a weboldalon, a Dokumentáció (/hu/docs) menüpontban. Ugyanez a súgó (angolul és magyarul) a letöltött csomag súgómappájában is megtalálható."
         },
         {
           "q": "Mi számít hordozható programnak?",

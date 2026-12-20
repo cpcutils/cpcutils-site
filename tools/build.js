@@ -230,7 +230,7 @@ function footer() {
 </footer>`;
 }
 
-function page({ title, description, content, active = '', scripts = '', ld = '', canonical = SITE + '/' }) {
+function page({ title, description, content, active = '', scripts = '', ld = '', canonical = SITE + '/', robots = '' }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -238,6 +238,7 @@ function page({ title, description, content, active = '', scripts = '', ld = '',
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+${robots ? `<meta name="robots" content="${esc(robots)}">` : ''}
 ${VERIFY.google ? `<meta name="google-site-verification" content="${esc(VERIFY.google)}">` : ''}
 ${VERIFY.bing ? `<meta name="msvalidate.01" content="${esc(VERIFY.bing)}">` : ''}
 <link rel="canonical" href="${canonical}">
@@ -712,7 +713,7 @@ const stub = (title, h1, text) => page({
 fs.mkdirSync(OUT, { recursive: true });
 /* --- nyelvi lokalizalas (2026-12-17): link-prefix, hreflang, switcher, canonical --- */
 function localizePage(html, f, explicitPaths) {
-  const isDoc = f.startsWith('docs/') || f.startsWith('legal/');
+  const isDoc = (f.startsWith('docs/') && f !== 'docs/index.html') || f.startsWith('legal/');
   const p = explicitPaths ? explicitPaths.enPath : ((f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, '')));
   const enPath = explicitPaths ? explicitPaths.enPath : p;
   const huPath = explicitPaths ? explicitPaths.huPath : (p === '/' ? '/hu/' : '/hu' + p);
@@ -725,7 +726,7 @@ function localizePage(html, f, explicitPaths) {
     html = html.replace(`<link rel="canonical" href="${SITE}${enPath}">`, `<link rel="canonical" href="${SITE}${huPath}">`);
     html = html.replace(/href="(\/(?!\/)[^"]*)"/g, (m, pth) => {
       if (pth.startsWith('/hu/') || pth === '/hu') return m;
-      if (pth.startsWith('/assets/') || pth.startsWith('/docs') || pth.startsWith('/legal')) return m;
+      if (pth.startsWith('/assets/') || pth.startsWith('/legal') || pth.startsWith('/docs/assets/') || pth.startsWith('/docs/launcher/assets/')) return m;
       const out = pth === '/' ? '/hu/' : ('/hu' + pth);
       return 'href="' + out + '"';
     });
@@ -742,9 +743,11 @@ function localizePage(html, f, explicitPaths) {
       });
     }
     if (f === 'about.html') {
-      /* HU: csak a Company details blokk linkje mutasson a magyar oldalra (a Who we are link marad /english) */
-      html = html.replace(/<a href="https:\/\/www\.centralpc\.hu\/english\/"([^>]*)>centralpc\.hu\/english<\/a><\/li>/g,
-        '<a href="https://centralpc.hu/"$1>centralpc.hu</a></li>');
+      /* HU: a centralpc.hu/english linkek (Kik vagyunk + Cegadatok) a magyar oldalra mutatnak */
+      html = html.replace(/<a href="https:\/\/www\.centralpc\.hu\/english\/"([^>]*)>centralpc\.hu\/english<\/a>/g,
+        '<a href="https://centralpc.hu/"$1>centralpc.hu</a>');
+      /* HU: „A Central PC 2013 óta…” nevelő a Kik vagyunk bekezdés elején */
+      html = html.replace('<h2>Kik vagyunk</h2><p><strong>Central PC</strong>', '<h2>Kik vagyunk</h2><p>A <strong>Central PC</strong>');
     }
   }
   const sw = isDoc
@@ -984,7 +987,7 @@ function buildDocs() {
   return chapters;
 }
 
-const chapters = HU ? [] : buildDocs();
+const chapters = buildDocs();
 
 /* ---------- launcher docs ---------- */
 const HELP_LOCAL_LAUNCHER = path.join(__dirname, '..', 'docs-src', 'launcher');
@@ -1013,7 +1016,7 @@ function buildLauncherDocs() {
   if (fs.existsSync(imgSrc)) { fs.mkdirSync(imgOut, { recursive: true }); fs.cpSync(imgSrc, imgOut, { recursive: true }); }
   return list;
 }
-const launcherChapters = HU ? [] : buildLauncherDocs();
+const launcherChapters = buildLauncherDocs();
 
 if (!HU) write('docs/index.html', page({
   title: 'Documentation — CPC Utils',
@@ -1032,6 +1035,66 @@ if (!HU) write('docs/index.html', page({
     <p class="hint" style="margin-top:26px">The guide is English only on the web; the program itself ships with English and Hungarian help.</p>
   </div></section>`
 }));
+
+/* ---------- HU docs (2026-12-20): magyar keret, angol torzs ---------- */
+const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
+const HU_DOC_STYLE = '<style>/* hudoc */ .doc-note{margin:0 0 18px;padding:10px 14px;border:1px solid #333;border-left:3px solid #5B4BC4;border-radius:4px;background:#1C1C1C;color:#C8C8C8;font:inherit;font-size:.94em} .doc-lang a.is-active{color:#fff;background:#232323;border-color:#5B4BC4}</style>\n';
+function huDocPage(html, rel, assetRoot) {
+  // az angol asset-utak abszolutra (a HU tukor nem duplikalja a kepeket)
+  html = html.split('"../assets/').join('"' + assetRoot);
+  // fejlec: magyar linkek + nyelvkapcsolo (HU aktiv)
+  html = html.replace('<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs">Docs</a>',
+    '<a class="lang" href="/hu/">CPC Utils főoldal</a> <a class="lang" href="/hu/docs">Dokumentáció</a> <span class="doc-lang"><a class="lang is-active" href="/hu/docs/' + rel + '" aria-current="true">HU</a><a class="lang" href="/docs/' + rel + '" hreflang="en">EN</a></span>');
+  html = html.replace('<span>Help</span>', '<span>Súgó</span>');
+  html = html.replace('<footer>Help ', '<footer>Súgó ');
+  // tajekoztato sav a tartalom foje
+  html = html.replace('<main>', '<main>\n    <div class="doc-note" role="note">' + HU_DOC_NOTE + '</div>');
+  // canonical az angol docs URL-re + noindex, follow
+  html = html.replace(/<link rel="canonical"[^>]*>\s*/g, '');
+  html = html.replace('</head>', '<link rel="canonical" href="' + SITE + '/docs/' + rel + '">\n<meta name="robots" content="noindex, follow">\n' + HU_DOC_STYLE + '</head>');
+  return html;
+}
+if (HU) {
+  const docsGroups = [
+    [path.join(HELP_SRC, 'en'), path.join(OUT, 'hu', 'docs', 'en'), 'en', '/docs/assets/'],
+    [path.join(HELP_SRC_LAUNCHER, 'en'), path.join(OUT, 'hu', 'docs', 'launcher', 'en'), 'launcher/en', '/docs/launcher/assets/']
+  ];
+  for (const [srcDir, outDir, prefix, assetRoot] of docsGroups) {
+    if (!fs.existsSync(srcDir)) { console.warn('HU docs: forras nem talalhato ->', srcDir); continue; }
+    fs.mkdirSync(outDir, { recursive: true });
+    for (const f of fs.readdirSync(srcDir).filter(x => x.endsWith('.html'))) {
+      const rel = prefix + '/' + f.replace(/\.html$/, '');
+      const html = huDocPage(docNav(fs.readFileSync(path.join(srcDir, f), 'utf8')), rel, assetRoot);
+      const outF = path.join(outDir, f);
+      fs.writeFileSync(outF, enhanceImgs(html, outF), 'utf8');
+    }
+  }
+  // /hu/docs index: magyar keret, angol fejezetcimekkel
+  let huIdx = page({
+    title: 'Dokumentáció — CPC Utils',
+    description: 'Felhasználói útmutató a CPC 7z SFX Builderhez és a CPC MInst Launcherhez: felület, források, telepítő mód, profilok, WinPE és parancssor.',
+    active: 'docs',
+    canonical: SITE + '/docs',
+    robots: 'noindex, follow',
+    content: `<section class="page-head"><div class="wrap">
+    <div class="doc-note" role="note">${HU_DOC_NOTE}</div>
+    <h1>Dokumentáció</h1>
+    <p class="lead">Mindkét eszköz teljes felhasználói útmutatója egy helyen.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <h2 class="with-ico">${appImg(appOf('CPC 7z SFX Builder'))}<span>CPC 7z SFX Builder</span></h2>
+    <div class="doc-grid">${chapters.map(c => `<a class="card doc-card reveal" href="/hu/docs/en/${c.href.replace(/\.html$/, '')}"><span class="step-no">${c.n}</span><h3>${esc(c.title)}</h3></a>`).join('')}</div>
+    <h2 class="with-ico" style="margin-top:38px">${appImg(appOf('CPC MInst Launcher'))}<span>CPC MInst Launcher</span></h2>
+    <div class="doc-grid">${launcherChapters.map(c => `<a class="card doc-card reveal" href="/hu/docs/launcher/en/${c.href.replace(/\.html$/, '')}"><span class="step-no">${c.n}</span><h3>${esc(c.title)}</h3></a>`).join('')}</div>
+    <p class="hint" style="margin-top:26px">Az útmutató a weben angol nyelvű; a program saját súgója angolul és magyarul is elérhető.</p>
+  </div></section>`
+  });
+  huIdx = localizePage(huIdx, 'docs/index.html');
+  huIdx = huIdx.replace('<link rel="canonical" href="' + SITE + '/hu/docs">', '<link rel="canonical" href="' + SITE + '/docs">');
+  const huIdxPath = path.join(OUT, 'hu', 'docs', 'index.html');
+  fs.mkdirSync(path.dirname(huIdxPath), { recursive: true });
+  fs.writeFileSync(huIdxPath, enhanceImgs(huIdx, huIdxPath), 'utf8');
+}
 
 const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
     'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']

@@ -157,6 +157,7 @@ a:hover{color:var(--accent-text)}
 .guide-fig{margin:0 auto;max-width:820px}
 .guide-fig img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--border);box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .guide-fig figcaption{font-size:.86rem;color:var(--text-dim);padding:8px 4px 0;text-align:center}
+.doc-note{margin:0 0 18px;padding:10px 14px;border:1px solid #333;border-left:3px solid #5B4BC4;border-radius:4px;background:#1C1C1C;color:#C8C8C8;font:inherit;font-size:.94em}
 .qs-docs{margin-top:28px}
 
 /* tabs gallery */

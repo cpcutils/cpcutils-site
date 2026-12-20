@@ -29,7 +29,7 @@
         setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
         var btn = card.querySelector('.dl-btn');
         var url = m.download_url || m.exe_url;
-        if (btn && url) { btn.href = url; btn.textContent = 'Download ' + m.version; }
+        if (btn && url) { btn.href = url; btn.textContent = (HU_LANG ? 'Letöltés ' : 'Download ') + m.version; }
         if (card.getAttribute('data-product') === 'sfx-builder') {
           var badge = document.getElementById('version-badge');
           var badgeText = document.getElementById('version-text');
