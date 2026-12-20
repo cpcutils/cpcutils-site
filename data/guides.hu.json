@@ -2,10 +2,10 @@
   "footer": {
     "title": "Útmutatók",
     "links": [
-      ["7z-ből EXE", "7zip-bol-exe"],
-      ["WinPE launcher", "winpe-gyorsindito"],
-      ["Könnyű launcher", "konnyu-windows-gyorsindito"],
-      ["Hordozható launcher", "hordozhato-windows-gyorsindito"]
+      ["7-Zip to EXE", "7zip-bol-exe"],
+      ["WinPE Launcher", "winpe-gyorsindito"],
+      ["Lightweight Launcher", "konnyu-windows-gyorsindito"],
+      ["Portable Launcher", "hordozhato-windows-gyorsindito"]
     ]
   },
   "builder": {
