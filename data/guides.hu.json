@@ -3,148 +3,148 @@
     "title": "Útmutatók",
     "links": [
       ["7z-ből EXE", "7zip-bol-exe"],
-      ["WinPE gyorsindító", "winpe-gyorsindito"],
-      ["Könnyű gyorsindító", "konnyu-windows-gyorsindito"],
-      ["Hordozható gyorsindító", "hordozhato-windows-gyorsindito"]
+      ["WinPE launcher", "winpe-gyorsindito"],
+      ["Könnyű launcher", "konnyu-windows-gyorsindito"],
+      ["Hordozható launcher", "hordozhato-windows-gyorsindito"]
     ]
   },
   "builder": {
     "breadcrumb": "7z-ből EXE",
     "title": "7z-ből EXE – önkicsomagoló EXE készítő config.txt nélkül | CPC Utils",
     "metaDescription": "7z-ből EXE készítés config.txt nélkül: a CPC 7z SFX Builder önkicsomagoló EXE készítő grafikus felülettel, parancssor nélkül.",
-    "h1": "7z-ből EXE: önkicsomagoló EXE készítő config.txt nélkül",
+    "h1": "7z-ből EXE: önkicsomagoló EXE készítése config.txt nélkül",
     "image": {
       "src": "/assets/img/shot-builder-94.webp",
       "alt": "7z-ből EXE – a CPC 7z SFX Builder főablaka forráslistával és Build Now gombbal",
-      "caption": "CPC 7z SFX Builder – mappa vagy archívum be, egy önkicsomagoló EXE ki."
+      "caption": "CPC 7z SFX Builder – egyetlen hordozható, önkicsomagoló EXE mappából vagy archívumból."
     },
-    "definition": "A 7z-ből EXE készítés egy mappa vagy archívum önkicsomagoló EXE-be csomagolását jelenti; a CPC 7z SFX Builder egy grafikus 7-Zip SFX felület, amely ezt parancssor és kézzel írt config.txt nélkül végzi. Egyetlen hordozható EXE-t készít, amelyhez választható telepítővarázsló, kicsomagolás utáni műveletek és beépített ellenőrzés is adható.",
-    "stepsTitle": "Mappából vagy archívumból EXE-ig három lépésben",
+    "definition": "A CPC 7z SFX Builder egy grafikus 7-Zip SFX csomagoló, amellyel parancssor és kézzel szerkesztett config.txt nélkül készíthet önkicsomagoló EXE-t bármilyen mappából vagy archívumból. Az elkészült egyetlen, hordozható EXE-hez opcionális telepítővarázsló, kicsomagolás utáni parancsok és beépített integritás-ellenőrzés is beállítható.",
+    "stepsTitle": "Önkicsomagoló EXE készítése három lépésben",
     "steps": [
       {
-        "h": "Válassza ki a forrást",
-        "p": "Jelöljön ki egy mappát vagy archívumot (7z, zip, rar és más támogatott formátumok). A Builder közvetlenül olvassa, külön csomagoló szkript nélkül."
+        "h": "Forrás kiválasztása",
+        "p": "Válasszon ki egy mappát vagy meglévő archívumot (7z, zip, rar és más támogatott formátumok). A Builder közvetlenül feldolgozza, külső csomagoló szkript nélkül."
       },
       {
-        "h": "Állítsa be az indítást és a telepítőt",
-        "p": "Válassza ki az indítandó programot, adjon meg paramétereket vagy kicsomagolás utáni műveleteket, és kapcsolja be a telepítő módot, ha parancsikonokra, eltávolítási bejegyzésre vagy UAC-ra van szüksége."
+        "h": "Indítás és telepítő beállítása",
+        "p": "Adja meg a kicsomagolás után elindítandó programot, a parancssori paramétereket vagy előkészítő lépéseket. Ha parancsikonokra, eltávolítási bejegyzésre vagy UAC-jogosultságra van szükség, kapcsolja be a telepítő módot."
       },
       {
-        "h": "Készítse el és ellenőrizze az EXE-t",
-        "p": "Készítse el az önkicsomagoló EXE-t, majd futtassa a beépített Ellenőrzés oldalt; a kész csomagot még kiadás előtt tesztelheti."
+        "h": "Összeállítás és ellenőrzés",
+        "p": "Készítse el az önkicsomagoló EXE-t, majd ellenőrizze a beépített Ellenőrzés fülön még a kiadás előtt."
       }
     ],
-    "tableTitle": "Kézi 7zSD + config.txt vs CPC 7z SFX Builder",
+    "tableTitle": "Kézi 7zSD + config.txt vs. CPC 7z SFX Builder",
     "tableHead": ["Szempont", "Kézi 7zSD + config.txt (copy /b)", "CPC 7z SFX Builder"],
     "tableRows": [
-      ["Konfiguráció", "Kézzel írt config.txt és külön letöltött 7-Zip SFX modul; parancssorból összeállítva.", "Grafikus mezők egyetlen ablakban; nincs config.txt és nincs parancssor."],
-      ["Kicsomagolás utáni műveletek", "A szöveges konfigurációban beállítva; a sorrendet kézzel kell szerkeszteni.", "Program, paraméterek, befejező üzenet és rendezett előkészítő lépések a grafikus felületen."],
-      ["Telepítővarázsló", "Nem része az alap 7-Zip SFX folyamatnak; külön kézi összeállítást igényel.", "Választható telepítő mód: varázsló, parancsikonok, eltávolítási bejegyzés és UAC."],
-      ["Integritás-ellenőrzés", "Külön kézi lépés az alapfolyamaton kívül.", "Beépített Ellenőrzés oldal és kötelező integritásvédelem a kész csomagban."],
-      ["Meglévő SFX újracsomagolása", "Kézi kibontás és újraépítés.", "Meglévő önkicsomagoló EXE újracsomagolása a Builderrel."]
+      ["Konfiguráció", "Kézzel írt config.txt és külön letöltött 7-Zip SFX modul, parancssorból összefűzve.", "Átlátható grafikus felület egyetlen ablakban – nincs config.txt és nincs parancssor."],
+      ["Kicsomagolás utáni műveletek", "Szöveges konfigurációban megadva, a végrehajtási sorrendet kézzel kell karbantartani.", "Indítandó program, paraméterek, befejező üzenet és előkészítő lépések sorrendje grafikus felületen."],
+      ["Telepítővarázsló", "Nem része az alap 7-Zip SFX folyamatnak, külön kézi munkát igényel.", "Választható telepítő mód: varázsló, parancsikonok, eltávolítási bejegyzés és UAC-kezelés."],
+      ["Integritás-ellenőrzés", "Külön, kézi ellenőrzési lépés az alapfolyamaton kívül.", "Beépített Ellenőrzés fül és automatikus integritás-ellenőrzés a kész csomagban."],
+      ["Meglévő SFX újracsomagolása", "Kézi kibontás, módosítás és újraépítés.", "Meglévő önkicsomagoló EXE közvetlen újracsomagolása a Builderrel."]
     ],
-    "tableNote": "A kézi oszlop a hagyományos 7zSD + config.txt folyamatot írja le; a pontos lépések a 7-Zip kiegészítő csomagjától és a választott SFX modultól függenek.",
-    "ctaTitle": "Készítsen önkicsomagoló EXE-t a mappájából",
-    "ctaText": "Próbálja ki a CPC 7z SFX Buildert, vagy tekintse meg a teljes funkciólistát.",
-    "productLabel": "CPC 7z SFX Builder megtekintése",
+    "tableNote": "A bal oldali oszlop a hagyományos 7zSD + config.txt folyamatot mutatja; a pontos lépések a 7-Zip kiegészítő csomagjától és a választott SFX modultól függenek.",
+    "ctaTitle": "Készítsen önkicsomagoló EXE-t percek alatt",
+    "ctaText": "Próbálja ki a CPC 7z SFX Buildert, vagy nézze meg a teljes funkciólistát.",
+    "productLabel": "CPC 7z SFX Builder részletei",
     "downloadLabel": "Ingyenes letöltés",
     "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/7zip-bol-exe\">7z-ből EXE útmutatót</a>."
   },
   "launcher": {
-    "breadcrumb": "WinPE gyorsindító",
-    "title": "WinPE gyorsindító – USB eszközkészlet menü | CPC Utils",
-    "metaDescription": "WinPE gyorsindító: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB eszközkészlet indító.",
-    "h1": "WinPE gyorsindító USB eszközkészletekhez",
+    "breadcrumb": "WinPE launcher",
+    "title": "WinPE launcher – USB eszközkészlet menü | CPC Utils",
+    "metaDescription": "WinPE launcher: natív Win64 EXE, nincs .NET, azonos INI profil Windows és WinPE alatt. USB eszközkészlet indító.",
+    "h1": "WinPE launcher USB eszközkészletekhez",
     "image": {
       "src": "/assets/img/launcher-profiles-window.webp",
-      "alt": "WinPE gyorsindító – a CPC MInst Launcher Profilok ablaka az aktív INI profillal",
-      "caption": "Egy INI profil, ugyanaz pendrive-on, Windowsban és WinPE-ben."
+      "alt": "WinPE launcher – a CPC MInst Launcher Profilok ablaka az aktív INI profillal",
+      "caption": "Egyetlen INI profil – ugyanaz az eszközkészlet pendrive-ról, Windows és WinPE alatt."
     },
-    "definition": "A CPC MInst Launcher WinPE gyorsindító Windows eszközkészletekhez: natív Win64 EXE, nincs .NET, nincs telepítő és nincsenek külső függőségei. Ugyanazt az INI profilt, csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt.",
-    "blockTitle": "Miért számít a WinPE és USB eszközkészlet gyorsindítója",
+    "definition": "A CPC MInst Launcher egy natív 64 bites WinPE és Windows launcher szerviz- és USB eszközkészletekhez: nincs szükség .NET-re, telepítőre vagy külső futtatókörnyezetre. Ugyanazzal az INI profillal, csoportosított programlistával és Ctrl+Q gyorskeresővel működik Windows és WinPE alatt is.",
+    "blockTitle": "Miért ideális WinPE és USB eszközkészletekhez?",
     "blockItems": [
-      "A WinPE nem tartalmaz .NET-et vagy futtatókörnyezetet; a Launcher natív 64 bites futtatható fájl, így közvetlenül elindul WinPE-lemezképről vagy USB-meghajtóról.",
-      "Ugyanaz a profil mindkét környezetben működik: a Windowsban összeállított eszközlista változatlanul megnyílik WinPE-ben, csoportokkal, virtuális mappákkal és parancsikonokkal.",
-      "Semmit nem kell telepíteni: tegye az EXE-t, a beállításait és az eszközöket az USB-meghajtóra; a lista velük együtt utazik."
+      "Nincs .NET és külső függőség: a WinPE nem tartalmaz .NET-et vagy extra futtatókörnyezeteket. A Launcher natív 64 bites EXE, így közvetlenül elindul WinPE-lemezképről vagy USB-meghajtóról.",
+      "Azonos profil mindkét környezetben: a Windowsban összeállított programlista – a csoportokkal, virtuális mappákkal és parancsikonokkal együtt – változatlanul megnyílik WinPE alatt is.",
+      "Teljesen hordozható, telepítés nélkül: elég az EXE-t, a profilfájlt és a segédprogramokat az USB-meghajtóra másolni – a teljes eszközkészlet bármelyik gépen azonnal használható."
     ],
-    "tableTitle": "Hagyományos USB / WinPE indítók vs CPC MInst Launcher",
+    "tableTitle": "Hagyományos USB / WinPE indítók vs. CPC MInst Launcher",
     "tableHead": ["Szempont", "Hagyományos USB / WinPE indítók (pl. MInstAll, PStart, ASuite)", "CPC MInst Launcher"],
     "tableRows": [
-      ["Architektúra és függőségek", "Régi 32 bites felépítés", "Natív Win64 EXE, .NET és külső futtatókörnyezet nélkül."],
-      ["Fejlesztés állapota", "Leállt vagy ritkán frissített projektek", "Aktív fejlesztés (lásd: Változásnapló)."],
-      ["Navigáció és keresés", "Hagyományos menülista", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
-      ["WinPE és kompatibilitás", "A WinPE-támogatás és a profilformátum eszközönként változik", "Azonos INI profil Windows és WinPE alatt, MInstAll profilformátum-kompatibilitás."]
+      ["Architektúra és függőségek", "Elavult, 32 bites felépítés.", "Natív Win64 EXE, .NET és külső futtatókörnyezet nélkül."],
+      ["Fejlesztés állapota", "Leállt vagy ritkán frissített projektek.", "Aktív fejlesztés (lásd: Változásnapló)."],
+      ["Navigáció és keresés", "Egyszerű, hagyományos menülista.", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
+      ["WinPE és kompatibilitás", "A WinPE-támogatás és a profilformátum eszközönként eltérő.", "Azonos INI profil Windows és WinPE alatt, MInstAll profilformátum-kompatibilitás."]
     ],
-    "tableNote": "A PortableApps, a SyMenu és a LiberKey saját csomagformátumra vagy külső futtatókörnyezetre (.NET) épülő ökoszisztéma. A CPC MInst Launcher bármilyen meglévő EXE-t és mappát közvetlenül kezel, és WinPE alatt is megbízhatóan fut, ahol a .NET-es indítók nem indulnak el.",
+    "tableNote": "A PortableApps, a SyMenu és a LiberKey saját csomagformátumra vagy külső futtatókörnyezetre (.NET) épülő rendszerek. A CPC MInst Launcher bármilyen meglévő EXE-t és mappát közvetlenül kezel, és WinPE alatt is megbízhatóan fut, ahol a .NET-es indítók el sem indulnak.",
     "tableDate": "Összehasonlítás állapota: 2026. december.",
-    "ctaTitle": "Vigye ugyanazt az eszközlistát Windowsból WinPE-be",
-    "ctaText": "Próbálja ki a CPC MInst Launchert, vagy tekintse meg a teljes funkciólistát.",
-    "productLabel": "CPC MInst Launcher megtekintése",
+    "ctaTitle": "Használja ugyanazt az eszközkészletet Windows és WinPE alatt is",
+    "ctaText": "Próbálja ki a CPC MInst Launchert, vagy nézze meg a teljes funkciólistát.",
+    "productLabel": "CPC MInst Launcher részletei",
     "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE gyorsindító útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows gyorsindító útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">hordozható Windows gyorsindító útmutatót</a>."
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE launcher útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">könnyű Windows launcher útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">hordozható Windows launcher útmutatót</a>."
   },
   "lightweight": {
-    "breadcrumb": "Könnyű Windows gyorsindító",
-    "title": "Könnyű Windows gyorsindító (.NET nélkül) | CPC Utils",
-    "metaDescription": "Könnyű Windows gyorsindító, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
-    "h1": "Könnyű Windows gyorsindító – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
+    "breadcrumb": "Könnyű Windows launcher",
+    "title": "Könnyű Windows launcher (.NET nélkül) | CPC Utils",
+    "metaDescription": "Könnyű Windows launcher, a Flow Launcher, PowerToys Run és Biniware Run alternatívája: natív Win64 EXE, .NET és telepítő nélkül.",
+    "h1": "Könnyű Windows launcher – a Flow Launcher és a PowerToys Run alternatívája .NET nélkül",
     "image": {
       "src": "/assets/img/launcher-search-profile.webp",
-      "alt": "Könnyű Windows gyorsindító – Ctrl+Q Beacon gyorskereső a CPC MInst Launcherben",
-      "caption": "Ctrl+Q Beacon: gyorskeresés a profilban, a Start menüben és a weben."
+      "alt": "Könnyű Windows launcher – Ctrl+Q Beacon gyorskereső a CPC MInst Launcherben",
+      "caption": "Ctrl+Q Beacon: azonnali gyorskeresés a profilban, a Start menüben és a weben."
     },
-    "definition": "A CPC MInst Launcher egy .NET nélküli, könnyű Windows gyorsindító, egyben a Flow Launcher, a PowerToys Run és a Biniware Run alternatívája: egyetlen natív Win64 EXE telepítő és háttérszolgáltatások nélkül. Csoportosított vizuális listát egyesít a Ctrl+Q Beacon gyorskeresővel és a Ctrl+F azonnali szűréssel, ugyanazzal az INI profillal Windows és WinPE alatt.",
-    "blockTitle": "Miért számít a könnyű gyorsindító",
+    "definition": "A CPC MInst Launcher egy könnyű, .NET nélküli Windows launcher – a Flow Launcher, a PowerToys Run és a Biniware Run natív 64 bites alternatívája. Egyetlen hordozható EXE, telepítő és háttérszolgáltatások nélkül. Egyetlen ablakban nyújt csoportosított programlistát, Ctrl+Q Beacon gyorskeresőt és Ctrl+F azonnali szűrést, ugyanazzal az INI profillal Windows és WinPE alatt.",
+    "blockTitle": "Miért előnyös egy natív, könnyű launcher?",
     "blockItems": [
-      "Egyetlen natív Win64 EXE: nincs .NET futtatókörnyezet, nincs telepítő és nincsenek háttérszolgáltatások.",
-      "A csoportosított vizuális lista láthatóvá teszi a ritkán használt eszközöket is; a Ctrl+Q Beacon és a Ctrl+F ugyanazt a listát szűri.",
-      "Ugyanaz az INI profil és eszközlista utazik pendrive-on Windowsból WinPE-be."
+      "Nincs .NET és nincs háttérfolyamat: egyetlen natív Win64 EXE – nincs .NET futtatókörnyezet, nincs telepítő és nincsenek felesleges háttérszolgáltatások.",
+      "Vizuális áttekintés és gyorskeresés együtt: a csoportosított lista a ritkábban használt eszközöket is szem előtt tartja, miközben a Ctrl+Q Beacon és a Ctrl+F ugyanebben a listában keres.",
+      "Hordozható profil Windows és WinPE között: ugyanaz az INI profil és eszközkészlet gond nélkül használható pendrive-ról Windowsban és WinPE alatt is."
     ],
-    "tableTitle": "Modern .NET-alapú indítók vs CPC MInst Launcher",
+    "tableTitle": "Modern .NET-alapú indítók vs. CPC MInst Launcher",
     "tableHead": ["Szempont", "Modern .NET-alapú indítók (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
     "tableRows": [
-      ["Futtatókörnyezet és telepítés", ".NET-alapú alkalmazások; a PowerToys telepítővel és háttérszolgáltatásokkal fut.", "Egyetlen natív Win64 EXE; nincs .NET, nincs telepítő és nincsenek háttérszolgáltatások."],
-      ["Kezelőfelület", "Keresősávra épülő (Flow Launcher, PowerToys Run) vagy lebegő menüs (Biniware Run) működés", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
-      ["Hordozhatóság és WinPE", "A hordozhatóság változó; a .NET-alapú indítók .NET nélkül nem indulnak el WinPE-ben.", "Egyetlen INI profil pendrive-on, ugyanaz Windows és WinPE alatt; ott is fut, ahol nincs .NET."],
-      ["Mire való", "Plugin-ökoszisztéma és rendszereszközök (pl. Flow Launcher pluginok, PowerToys eszközök).", "Programok, mappák és szervizeszközök gyors, tiszta indítása; nem váltja ki a PowerToys teljes eszköztárát vagy a Flow Launcher plugin-ökoszisztémáját."]
+      ["Futtatókörnyezet és telepítés", ".NET-alapú alkalmazások; a PowerToys telepítőt és háttérszolgáltatásokat igényel.", "Egyetlen natív Win64 EXE – nincs .NET, nincs telepítő és nincsenek háttérszolgáltatások."],
+      ["Kezelőfelület", "Keresősávra épülő (Flow Launcher, PowerToys Run) vagy lebegő menüs (Biniware Run) felület.", "Csoportosított vizuális lista, Ctrl+Q Beacon gyorskereső és Ctrl+F azonnali szűrés egy ablakban."],
+      ["Hordozhatóság és WinPE", "A hordozhatóság változó; a .NET-alapú indítók .NET nélkül nem indulnak el WinPE alatt.", "Egyetlen INI profil pendrive-ról, azonos működés Windows és WinPE alatt – ott is fut, ahol nincs .NET."],
+      ["Mire való", "Plugin-ökoszisztéma és rendszereszközök (pl. Flow Launcher pluginok, PowerToys modulok).", "Programok, mappák és szervizeszközök gyors, tiszta indítása; nem váltja ki a PowerToys teljes eszköztárát vagy a Flow Launcher plugin-ökoszisztémáját."]
     ],
-    "tableNote": "Ez az összehasonlítás csak a programindításra vonatkozik. A CPC MInst Launcher nem váltja ki a PowerToys rendszereszközeit (FancyZones, Color Picker és mások) vagy a Flow Launcher plugin-ökoszisztémáját.",
+    "tableNote": "Ez az összehasonlítás kizárólag a programindításra vonatkozik. A CPC MInst Launcher nem váltja ki a PowerToys rendszereszközeit (pl. FancyZones, Color Picker) vagy a Flow Launcher plugin-ökoszisztémáját.",
     "tableDate": "Összehasonlítás állapota: 2026. december.",
-    "ctaTitle": "Próbáljon ki egy .NET nélküli, könnyű gyorsindítót",
-    "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
-    "productLabel": "CPC MInst Launcher megtekintése",
+    "ctaTitle": "Próbáljon ki egy könnyű, .NET nélküli launchert",
+    "ctaText": "Nézze meg a CPC MInst Launcher részleteit, vagy töltse le a hordozható EXE-t.",
+    "productLabel": "CPC MInst Launcher részletei",
     "downloadLabel": "Ingyenes letöltés"
   },
   "portable": {
-    "breadcrumb": "Hordozható Windows gyorsindító",
-    "title": "Hordozható Windows gyorsindító – telepítés nélkül, pendrive-ról | CPC Utils",
-    "metaDescription": "Hordozható Windows gyorsindító: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
-    "h1": "Hordozható Windows gyorsindító – egy natív EXE, telepítés nélkül",
+    "breadcrumb": "Hordozható Windows launcher",
+    "title": "Hordozható Windows launcher – telepítés nélkül, pendrive-ról | CPC Utils",
+    "metaDescription": "Hordozható Windows launcher: egy natív Win64 EXE, telepítő és .NET nélkül. A beállítások az exe melletti ui.dat-ban; ugyanaz a mappa fut pendrive-ról vagy WinPE-lemezképről.",
+    "h1": "Hordozható Windows launcher – egyetlen natív EXE, telepítés nélkül",
     "image": {
       "src": "/assets/img/launcher-main.webp",
-      "alt": "Hordozható Windows gyorsindító – a CPC MInst Launcher ablaka csoportosított eszközlistával",
-      "caption": "Az egész mappa utazik: a futtatható fájl, az ui.dat és az INI profilok együtt élnek."
+      "alt": "Hordozható Windows launcher – a CPC MInst Launcher ablaka csoportosított eszközlistával",
+      "caption": "Minden egy mappában: a futtatható fájl, az ui.dat és az INI profilok együtt hordozhatók."
     },
-    "definition": "A hordozható Windows gyorsindító olyan programindító, amely telepítés nélkül fut: a futtatható fájl, a beállítások és az eszközlista egy mappában él, így a mappa pendrive-ra, hálózati megosztásra vagy PE-lemezképre másolva is működik. A CPC MInst Launcher így épül: egyetlen natív Win64 EXE, .NET és futtatókörnyezet nélkül, a beállítások az exe melletti ui.dat-ban, és ugyanaz az INI profil Windows és WinPE alatt.",
-    "blockTitle": "Mi tesz egy Windows gyorsindítót valóban hordozhatóvá",
+    "definition": "A valóban hordozható Windows launcher telepítés nélkül fut: a programfájl, a beállítások és az eszközlista egyetlen mappában marad, így pendrive-ról, hálózati megosztásról vagy WinPE-lemezképről is azonnal használható. A CPC MInst Launcher pontosan így működik: egyetlen natív Win64 EXE .NET és külső futtatókörnyezet nélkül, a beállítások az EXE melletti ui.dat fájlban, azonos INI profillal Windows és WinPE alatt.",
+    "blockTitle": "Mitől valóban hordozható egy Windows launcher?",
     "blockItems": [
-      "Telepítés és futtatókörnyezet nélkül: egyetlen natív Win64 EXE, körülbelül 1,3 MB; nincs .NET, nincs Visual C++ redistributable és nincs telepítő.",
-      "A beállítások az exe mellett: az ui.dat (ablak, nyelv, indítási viselkedés) és az INI profilok ugyanabban a mappában élnek; csak olvasható adathordozón a launcher a %TEMP%\\MInst\\ mappára vált.",
-      "Az egész mappa utazik: másold másik meghajtóra, pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre; az eszközlista, a csoportok és a parancsikonok változatlanul megnyílnak."
+      "Telepítés és futtatókörnyezet nélkül: egyetlen, nagyjából 1,3 MB-os natív Win64 EXE – nincs .NET, nincs Visual C++ Redistributable és nincs telepítő.",
+      "Beállítások az EXE mellett: az ui.dat (ablakméret, nyelv, indítási viselkedés) és az INI profilok a program mappájában tárolódnak; csak olvasható adathordozón a launcher automatikusan a %TEMP%\\MInst\\ mappát használja.",
+      "Az egész mappa bárhová átmásolható: másolja át másik meghajtóra, pendrive-ra, hálózati megosztásra vagy WinPE-lemezképre – az eszközlista, a csoportok és a parancsikonok változatlanul megnyílnak."
     ],
-    "tableTitle": "Telepített gyorsindítók vs CPC MInst Launcher (hordozható használat)",
-    "tableHead": ["Szempont", "Jellemző gyorsindítók (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
+    "tableTitle": "Telepített indítók vs. CPC MInst Launcher (hordozható használat)",
+    "tableHead": ["Szempont", "Jellemző indítók (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
     "tableRows": [
-      ["Telepítés", "Telepítővel (PowerToys, Flow Launcher) vagy .NET futtatókörnyezettel; a hordozható használat indítónként változik.", "Csomagold ki a mappát és indítsd az EXE-t: nincs telepítő, nincs .NET, semmit nem kell beállítani."],
-      ["Beállítások helye", "A telepített felhasználó profiljában vagy alkalmazásadataiban (indítónként változik).", "Az exe melletti ui.dat-ban és INI profilokban, így a mappával együtt utaznak."],
-      ["USB, hálózati megosztás és WinPE", "A hordozható használat változó; a .NET-alapú indítók .NET nélkül nem indulnak WinPE-ben.", "Pendrive-ról, hálózati megosztásról vagy WinPE-lemezképről is fut; csak olvasható adathordozón a beállítások a %TEMP%\\MInst\\ mappába kerülnek."],
-      ["Profil-kompatibilitás", "Saját profilformátum.", "A MInstAll .ini profilformátum olvasása és írása; a meglévő gyűjtemény változatlanul megnyílik."]
+      ["Telepítés", "Telepítőt (PowerToys, Flow Launcher) vagy .NET futtatókörnyezetet igényelnek; a hordozható használat indítónként eltérő.", "Csak csomagolja ki a mappát és indítsa el az EXE-t – nincs telepítő, nincs .NET, nincs előzetes beállítás."],
+      ["Beállítások helye", "A felhasználói profilban vagy az alkalmazásadatok között (indítónként eltérő).", "Az EXE melletti ui.dat fájlban és INI profilokban, így a mappával együtt hordozhatók."],
+      ["USB, hálózati megosztás és WinPE", "A hordozható használat korlátozott; a .NET-alapú indítók .NET nélkül nem indulnak el WinPE alatt.", "Pendrive-ról, hálózati megosztásról és WinPE-lemezképről is fut; csak olvasható adathordozón a beállítások a %TEMP%\\MInst\\ mappába kerülnek."],
+      ["Profil-kompatibilitás", "Saját, zárt profilformátum.", "MInstAll .ini profilformátum olvasása és írása; a meglévő gyűjtemény változatlanul megnyílik."]
     ],
-    "tableNote": "A hordozható használat indítónként függ; az összehasonlítás az alapértelmezett asztali telepítést írja le. A CPC MInst Launcher indító, nem telepítő: nem telepít programokat és nem váltja ki a PowerToys eszközeit vagy a Flow Launcher pluginjait.",
+    "tableNote": "A hordozható használat lehetősége indítónként eltérő; a táblázat az alapértelmezett asztali telepítést veszi alapul. A CPC MInst Launcher programindító, nem telepítő: nem telepít szoftvereket, és nem váltja ki a PowerToys rendszereszközeit vagy a Flow Launcher pluginjait.",
     "tableDate": "Összehasonlítás állapota: 2026. december.",
-    "ctaTitle": "Próbáljon ki egy hordozható Windows gyorsindítót telepítés nélkül",
-    "ctaText": "Tekintse meg a CPC MInst Launchert, vagy töltse le a hordozható EXE-t.",
-    "productLabel": "CPC MInst Launcher megtekintése",
+    "ctaTitle": "Próbáljon ki egy valóban hordozható Windows launchert",
+    "ctaText": "Nézze meg a CPC MInst Launcher részleteit, vagy töltse le a hordozható EXE-t.",
+    "productLabel": "CPC MInst Launcher részletei",
     "downloadLabel": "Ingyenes letöltés"
   }
 }
