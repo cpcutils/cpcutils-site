@@ -912,7 +912,7 @@ write('legal/privacy.html', page({
   canonical: SITE + '/legal/privacy',
   content: `<section class="page-head"><div class="wrap"><h1>Privacy</h1><p class="lead">Short version: the website does not follow you, and the programs do not report on you.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>The website</h2><ul><li>No advertising trackers and no profiling cookies.</li><li>No account and no newsletter: downloading requires no email address.</li><li>The download page asks our release endpoint for the current version, which records the request like any web server does.</li><li>When you buy a licence, the order is handled by <strong>Paddle.com Market Ltd</strong> (Paddle.com), our Merchant of Record: your name, email address and payment details are processed by Paddle as described in Paddle's privacy policy. We receive the order confirmation (name, email, product, licence key) to deliver the key and support; we do not receive your card details.</li></ul></article>
+    <article class="card prose-card"><h2>The website</h2><ul><li>No advertising trackers and no profiling cookies.</li><li>No account and no newsletter: downloading requires no email address.</li><li>The download page asks our release endpoint for the current version, which records the request like any web server does.</li><li>When you buy a licence, the order is handled by <strong>Polar Software, Inc.</strong> (polar.sh), our Merchant of Record: your name, email address and payment details are processed by Polar as described in <a href="https://polar.sh/legal/privacy">Polar's privacy policy</a>. We receive the order confirmation (name, email, product, licence key) to deliver the key and support; we do not receive your card details.</li></ul></article>
     <article class="card prose-card"><h2>The programs</h2><ul><li>No telemetry, no usage statistics, no crash uploading.</li><li>Settings are stored next to the executable, not in the cloud.</li><li>Activation contacts our licence server once and sends the key plus a machine-bound identifier; nothing else.</li></ul></article>
   </div>
   <p class="hint" style="margin-top:26px">Data controller: <strong>Central PC Service Bt.</strong>, 7632 Pécs, Anikó utca 12. 9. em. 28., Hungary. Data requests, deletion, anything unclear: <a href="/contact">info@cpcutils.com</a>.</p></section>`
@@ -920,7 +920,7 @@ write('legal/privacy.html', page({
 
 write('legal/terms.html', page({
   title: 'Terms of service — CPC Utils',
-  description: 'Terms of service for CPC Utils software licences: who sells them, how payment works through Paddle, what the licence allows and how refunds work.',
+  description: 'Terms of service for CPC Utils software licences: who sells them, how payment works through Polar, what the licence allows and how refunds work.',
   canonical: SITE + '/legal/terms',
   content: `<section class="page-head"><div class="wrap"><h1>Terms of service</h1><p class="lead">Who sells what, under which terms, and where to ask if something is unclear.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
@@ -928,30 +928,30 @@ write('legal/terms.html', page({
     <article class="card prose-card"><h2>What we sell</h2><p>We sell licences to use our Windows desktop programs: <strong>CPC 7z SFX Builder</strong> (a self-extracting archive builder) and <strong>CPC MInst Launcher</strong> (an application launcher for Windows and WinPE). The free editions are free to use. The paid editions are software licences: not a physical product, and not a service.</p></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">
-    <article class="card prose-card"><h2>Orders and payment</h2><p>Our order process is conducted by our online reseller <strong>Paddle.com Market Ltd</strong> (Paddle.com). Paddle.com is the <strong>Merchant of Record</strong> for all our orders. Paddle provides all customer service inquiries and handles returns.</p><p>Prices are shown in US dollars. The currency and the applicable taxes are shown on the Paddle checkout before you confirm the order.</p></article>
+    <article class="card prose-card"><h2>Orders and payment</h2><p>Our order process is conducted by our online reseller <strong>Polar Software, Inc.</strong>, 3500 South DuPont Highway, Dover, DE 19901, United States (polar.sh). Polar is the <strong>Merchant of Record</strong> for all our orders: it takes the payment, issues the invoice and handles the applicable taxes. Polar also provides customer service inquiries and handles returns.</p><p>Prices are shown in US dollars. The currency and the applicable taxes are shown on the Polar checkout before you confirm the order.</p></article>
     <article class="card prose-card"><h2>The licence</h2><ul><li>Every paid licence is a <strong>perpetual, non-exclusive</strong> licence, delivered as a licence key.</li><li><strong>CPC 7z SFX Builder Pro</strong> covers one workstation and includes 12 months of updates and support. The optional renewal adds another 12 months; without it the program keeps working.</li><li><strong>CPC MInst Launcher PRO</strong> is a lifetime licence for the current and future versions of the launcher, and includes automatic updates, the Continuous channel and technical support. It is personal to the licensed user (one technician) and covers their primary workstation as well as the portable USB drives and WinPE rescue environments operated by that user on client machines. Simultaneous use by multiple technicians requires one licence per user. The PRO licence is a one-time $9.90 payment.</li><li>You may not resell, redistribute or share the licence key, or remove licence notices from the program.</li></ul></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">
     <article class="card prose-card"><h2>Changes, availability, liability</h2><p>We keep improving the programs and this website; features may change, and a release may be replaced by a newer one. The programs are provided as they are. Nothing in these terms limits the rights you have as a consumer under the law applicable in your country.</p><p>These terms are governed by Hungarian law.</p></article>
-    <article class="card prose-card"><h2>Refunds</h2><p>Every purchase is covered by our 14-day refund policy — see the <a href="/legal/refunds">refund policy</a>. A refund request can be sent to <strong>support@cpcutils.com</strong> or through Paddle.</p></article>
+    <article class="card prose-card"><h2>Refunds</h2><p>Every purchase is covered by our 14-day refund policy — see the <a href="/legal/refunds">refund policy</a>. A refund request can be sent to <strong>support@cpcutils.com</strong> or through Polar.</p></article>
   </div>
-  <p class="hint" style="margin-top:26px">Last updated: 16 December 2026.</p></section>`
+  <p class="hint" style="margin-top:26px">Last updated: 21 December 2026.</p></section>`
 }));
 
 write('legal/refunds.html', page({
   title: 'Refund policy — CPC Utils',
-  description: 'CPC Utils refund policy: 14 days from purchase, no argument needed. Refunds are paid back by Paddle, our Merchant of Record.',
+  description: 'CPC Utils refund policy: 14 days from purchase, no argument needed. Refunds are paid back by Polar, our Merchant of Record.',
   canonical: SITE + '/legal/refunds',
   content: `<section class="page-head"><div class="wrap"><h1>Refund policy</h1><p class="lead">14 days, no argument needed: if the licence does not work for you, or you bought it by mistake, we refund it.</p></div></section>
   <section class="section"><div class="wrap prose-grid">
-    <article class="card prose-card"><h2>The short version</h2><ul><li>You have <strong>14 days</strong> from the purchase to ask for a refund.</li><li>Write to <strong>support@cpcutils.com</strong> with the order number or the licence key, or open the request with Paddle.</li><li>Once approved, the refund goes back to the original payment method.</li></ul></article>
+    <article class="card prose-card"><h2>The short version</h2><ul><li>You have <strong>14 days</strong> from the purchase to ask for a refund.</li><li>Write to <strong>support@cpcutils.com</strong> with the order number or the licence key, or open the request with Polar.</li><li>Once approved, the refund goes back to the original payment method.</li></ul></article>
     <article class="card prose-card"><h2>Digital content and the 14-day right of withdrawal</h2><p>A licence key is delivered immediately after payment. By completing the purchase you ask us to start delivery at once and acknowledge that you lose the statutory 14-day right of withdrawal for digital content. Independently of that, we still offer the 14-day refund policy described here as our own commitment.</p></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">
     <article class="card prose-card"><h2>What happens to the licence</h2><p>When a purchase is refunded, the licence key is deactivated. If you bought a new licence instead of an upgrade, remove the key from the program before requesting the refund.</p></article>
-    <article class="card prose-card"><h2>Who processes the refund</h2><p>Every order is handled by our payment partner Paddle.com (the Merchant of Record), so the refund is paid back by Paddle. Paddle also handles returns and customer service inquiries for the transaction.</p></article>
+    <article class="card prose-card"><h2>Who processes the refund</h2><p>Every order is handled by our payment partner Polar Software, Inc. (the Merchant of Record), so the refund is paid back by Polar. Polar also handles returns and customer service inquiries for the transaction.</p></article>
   </div>
-  <p class="hint" style="margin-top:26px">If something looks wrong with a purchase, write to us first: <a href="/contact">support@cpcutils.com</a>. Last updated: 16 December 2026.</p></section>`
+  <p class="hint" style="margin-top:26px">If something looks wrong with a purchase, write to us first: <a href="/contact">support@cpcutils.com</a>. Last updated: 21 December 2026.</p></section>`
 }));
 
 write('legal/third-party.html', page({

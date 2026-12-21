@@ -118,7 +118,7 @@
       },
       {
         "q": "Hogyan vásárolhatok licencet?",
-        "a": "A fizetés előkészítés alatt áll. Amíg el nem indul, írjon a support@cpcutils.com címre a termék nevével és cége adataival; a kulcs és a számla e-mailben érkezik, általában még aznap."
+        "a": "A kívánt kiadás mellett kattintson a Vásárlás gombra: megnyílik a Polar fizetési oldala, ahol bankkártyával fizethet. A Polar a hivatalos értékesítő és számlázó partner, így a fizetés és a számla is tőle származik. Fizetés után a licenckulcsot e-mailben küldjük el. Ha valami nem működik, írjon a support@cpcutils.com címre."
       },
       {
         "q": "Hol jelenthetek hibát vagy kérhetek új funkciót?",
@@ -135,8 +135,8 @@
   "pricing": {
     "h1": "Árak",
     "lead": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 (12 hónap frissítéssel), a MInst Launcherhez pedig opcionális, életre szóló PRO licenc vásárolható $9.90-ért.",
-    "howto": "A fizetős kiadások még nem kaphatók. A fizetés és a számlázás a Paddle rendszerén keresztül történik majd (hivatalos értékesítő és számlázó partner), amint a fiókellenőrzés lezárul. A Vásárlás gombok ekkor válnak elérhetővé. Addig az ingyenes kiadások korlátlanul letölthetők és használhatók.",
-    "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Paddle számolja fel. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Az időszak lejárta után a program továbbra is működik, csak nem kap több frissítést.",
+    "howto": "A fizetős kiadások most már kaphatók, a Polar fizetési rendszerén keresztül – a Polar a hivatalos értékesítő és számlázó partner (Merchant of Record). A Vásárlás gombok a biztonságos Polar fizetési oldalt nyitják meg, ahol a fizetés, a számla és az áfa is intéződik. Az ingyenes kiadások továbbra is korlátlanul letölthetők és használhatók.",
+    "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Polar számolja fel. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Az időszak lejárta után a program továbbra is működik, csak nem kap több frissítést.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -233,8 +233,8 @@
                 "on": true
               }
             ],
-            "cta": "Hamarosan",
-            "ctaHref": ""
+            "cta": "Vásárlás",
+            "ctaHref": "https://buy.polar.sh/polar_cl_l6h0kBnP2BSIG6NCJdnTmfO0mjDJMjnmmig853exsmz"
           }
         ]
       },
@@ -317,8 +317,8 @@
                 "on": true
               }
             ],
-            "cta": "Hamarosan",
-            "ctaHref": ""
+            "cta": "Vásárlás",
+            "ctaHref": "https://buy.polar.sh/polar_cl_rS3TGfjXk8fP26bcXR7D1UvnB8ysQZnwIpCfu2IQHyd"
           }
         ]
       }

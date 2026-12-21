@@ -118,7 +118,7 @@
       },
       {
         "q": "How do I buy a licence?",
-        "a": "Checkout is being prepared. Until it is live, write to support@cpcutils.com with the product name and your company details; the key and the invoice arrive by email, usually the same day."
+        "a": "Click Buy next to the edition you want: it opens the Polar checkout page, where you can pay by card. Polar is our Merchant of Record, so the charge and the invoice come from Polar. After payment the licence key is sent to your email. If something does not work, write to support@cpcutils.com."
       },
       {
         "q": "Where can I report a bug or request a feature?",
@@ -135,8 +135,8 @@
   "pricing": {
     "h1": "Pricing",
     "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a one-time $9.90 lifetime PRO licence.",
-    "howto": "Paid editions are not on sale yet. The checkout will run through Paddle (our Merchant of Record) once the account review is complete; the Buy buttons switch on at that point. Until then the free editions can be downloaded and used without limits.",
-    "note": "All prices in USD. Applicable local VAT or sales tax is calculated at checkout by Paddle. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
+    "howto": "Paid editions are on sale now, through Polar, our Merchant of Record. The Buy buttons open the secure Polar checkout page, where payment, the invoice and the applicable taxes are handled. The free editions can still be downloaded and used without limits.",
+    "note": "All prices in USD. Applicable local VAT or sales tax is calculated at checkout by Polar. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -233,8 +233,8 @@
                 "on": true
               }
             ],
-            "cta": "Coming soon",
-            "ctaHref": ""
+            "cta": "Buy",
+            "ctaHref": "https://buy.polar.sh/polar_cl_l6h0kBnP2BSIG6NCJdnTmfO0mjDJMjnmmig853exsmz"
           }
         ]
       },
@@ -317,8 +317,8 @@
                 "on": true
               }
             ],
-            "cta": "Coming soon",
-            "ctaHref": ""
+            "cta": "Buy",
+            "ctaHref": "https://buy.polar.sh/polar_cl_rS3TGfjXk8fP26bcXR7D1UvnB8ysQZnwIpCfu2IQHyd"
           }
         ]
       }
