@@ -149,7 +149,7 @@ const appImg = (p) => (p && p.appIcon) ? `<img class="name-ico" src="${esc(p.app
 const appOf = (name) => products.products.find(x => x.name === name) || null;
 // 2026-12-16: a help-oldalakon nincs navigáció a webre (a help fejlécben üres a hely)
 const docNav = (html) => {
-  const links = '<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs">Docs</a>';
+  const links = '<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs/">Docs</a>';
   const style = '<style>/* docnav */header.top a.lang{border-color:#5B4BC4}header.top a.lang:hover{color:#fff;background:#232323}</style>\n';
   if (/<a class="lang"[^>]*>[^<]*<\/a>/.test(html)) html = html.replace(/<a class="lang"[^>]*>[^<]*<\/a>/, links);
   else html = html.replace('</header>', '  ' + links + '\n</header>');
@@ -186,7 +186,7 @@ function nav(active = '') {
         <div class="menu">${productItems}<div class="menu-note">More tools are on the way.</div></div>
       </div>
       ${link('/download', 'Download', 'download')}
-      ${link('/docs', 'Docs', 'docs')}
+      ${link('/docs/', 'Docs', 'docs')}
       ${link('/buy', 'Pricing', 'buy')}
       ${link('/about', 'About', 'about')}
       <div class="nav-item">
@@ -714,7 +714,8 @@ fs.mkdirSync(OUT, { recursive: true });
 /* --- nyelvi lokalizalas (2026-12-17): link-prefix, hreflang, switcher, canonical --- */
 function localizePage(html, f, explicitPaths) {
   const isDoc = (f.startsWith('docs/') && f !== 'docs/index.html') || f.startsWith('legal/');
-  const p = explicitPaths ? explicitPaths.enPath : ((f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, '')));
+  let p = explicitPaths ? explicitPaths.enPath : ((f === 'index.html') ? '/' : ('/' + f.replace(/\.html$/, '').replace(/\/index$/, '')));
+  if (!explicitPaths && !HU && f.endsWith('/index.html')) p += '/';
   const enPath = explicitPaths ? explicitPaths.enPath : p;
   const huPath = explicitPaths ? explicitPaths.huPath : (p === '/' ? '/hu/' : '/hu' + p);
   if (HU) html = html.replace('<html lang="en">', '<html lang="hu">');
@@ -902,7 +903,7 @@ write('legal/eula.html', page({
     <article class="card prose-card"><h2>What you get</h2><ul><li>The licence is <strong>perpetual</strong>: the version you buy keeps working.</li><li><strong>CPC 7z SFX Builder Pro:</strong> one workstation, includes 12 months of updates and support. When that period ends the program still works; it simply stops receiving updates.</li><li><strong>CPC MInst Launcher PRO:</strong> a lifetime licence, personal to the licensed user (one technician); it covers their primary workstation and the portable USB drives and WinPE rescue environments operated by that user on client machines. Simultaneous use by multiple technicians requires one licence per user.</li><li>Activation needs an internet connection once.</li></ul></article>
     <article class="card prose-card"><h2>What you may not do</h2><ul><li>Redistribute or resell the licensed edition as your own product.</li><li>Share one key between users or use it outside the scope of the licence.</li><li>Remove the licence or branding notices from the program itself.</li></ul></article>
   </div>
-  <p class="hint" style="margin-top:26px">Moving to another machine? The program exports the licence to a password-protected key file — <a href="/docs">see the documentation</a>. Questions about a specific case: <a href="/contact">contact</a>.</p></section>`
+  <p class="hint" style="margin-top:26px">Moving to another machine? The program exports the licence to a password-protected key file - <a href="/docs/">see the documentation</a>. Questions about a specific case: <a href="/contact">contact</a>.</p></section>`
 }));
 
 write('legal/privacy.html', page({
@@ -982,7 +983,7 @@ function buildDocs() {
   fs.mkdirSync(path.join(OUT, 'docs/assets/img'), { recursive: true });
   fs.copyFileSync(path.join(HELP_SRC, 'assets/help.css'), path.join(OUT, 'docs/assets/help.css'));
   fs.cpSync(path.join(HELP_SRC, 'assets/img/en'), path.join(OUT, 'docs/assets/img/en'), { recursive: true });
-  for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html'))) {
+  for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html') && x !== 'index.html')) {
     let html = fs.readFileSync(path.join(en, f), 'utf8');
     html = docNav(html);
     if (!/rel="canonical"/.test(html)) html = html.replace('</head>', `<link rel="canonical" href="${SITE}/docs/en/${f.replace(/\.html$/, '')}">\n</head>`);
@@ -1009,7 +1010,7 @@ function buildLauncherDocs() {
   const re = /<a href="(\d\d-[^"]+\.html)"><span class="n">(\d+)<\/span>([^<]+)<\/a>/g;
   let mm;
   while ((mm = re.exec(idx))) list.push({ href: mm[1], n: mm[2], title: mm[3] });
-  for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html'))) {
+  for (const f of fs.readdirSync(en).filter(x => x.endsWith('.html') && x !== 'index.html')) {
     let html = fs.readFileSync(path.join(en, f), 'utf8');
     html = docNav(html);
     if (!/rel="canonical"/.test(html)) html = html.replace('</head>', '<link rel="canonical" href="' + SITE + '/docs/launcher/en/' + f.replace(/\.html$/, '') + '">\n</head>');
@@ -1026,7 +1027,7 @@ if (!HU) write('docs/index.html', page({
   title: 'Documentation — CPC Utils',
   description: 'User guides for CPC 7z SFX Builder and CPC MInst Launcher: interface, sources, installer mode, profiles, WinPE and command line.',
   active: 'docs',
-  canonical: SITE + '/docs',
+  canonical: SITE + '/docs/',
   content: `<section class="page-head"><div class="wrap">
     <h1>Documentation</h1>
     <p class="lead">The complete user guide for both tools. English only on the web; the programs ship with their own interface languages.</p>
@@ -1047,8 +1048,8 @@ function huDocPage(html, rel, assetRoot) {
   // az angol asset-utak abszolutra (a HU tukor nem duplikalja a kepeket)
   html = html.split('"../assets/').join('"' + assetRoot);
   // fejlec: magyar linkek + nyelvkapcsolo (HU aktiv)
-  html = html.replace('<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs">Docs</a>',
-    '<a class="lang" href="/hu/">CPC Utils főoldal</a> <a class="lang" href="/hu/docs">Dokumentáció</a> <span class="doc-lang"><a class="lang is-active" href="/hu/docs/' + rel + '" aria-current="true">HU</a><a class="lang" href="/docs/' + rel + '" hreflang="en">EN</a></span>');
+  html = html.replace('<a class="lang" href="/">CPC Utils home</a> <a class="lang" href="/docs/">Docs</a>',
+    '<a class="lang" href="/hu/">CPC Utils főoldal</a> <a class="lang" href="/hu/docs/">Dokumentáció</a> <span class="doc-lang"><a class="lang is-active" href="/hu/docs/' + rel + '" aria-current="true">HU</a><a class="lang" href="/docs/' + rel + '" hreflang="en">EN</a></span>');
   html = html.replace('<span>Help</span>', '<span>Súgó</span>');
   html = html.replace('<footer>Help ', '<footer>Súgó ');
   // tajekoztato sav a tartalom foje
@@ -1066,7 +1067,7 @@ if (HU) {
   for (const [srcDir, outDir, prefix, assetRoot] of docsGroups) {
     if (!fs.existsSync(srcDir)) { console.warn('HU docs: forras nem talalhato ->', srcDir); continue; }
     fs.mkdirSync(outDir, { recursive: true });
-    for (const f of fs.readdirSync(srcDir).filter(x => x.endsWith('.html'))) {
+    for (const f of fs.readdirSync(srcDir).filter(x => x.endsWith('.html') && x !== 'index.html')) {
       const rel = prefix + '/' + f.replace(/\.html$/, '');
       const html = huDocPage(docNav(fs.readFileSync(path.join(srcDir, f), 'utf8')), rel, assetRoot);
       const outF = path.join(outDir, f);
@@ -1078,7 +1079,7 @@ if (HU) {
     title: 'Dokumentáció — CPC Utils',
     description: 'Felhasználói útmutató a CPC 7z SFX Builderhez és a CPC MInst Launcherhez: felület, források, telepítő mód, profilok, WinPE és parancssor.',
     active: 'docs',
-    canonical: SITE + '/docs',
+    canonical: SITE + '/docs/',
     robots: 'noindex, follow',
     content: `<section class="page-head"><div class="wrap">
     <div class="doc-note" role="note">${HU_DOC_NOTE}</div>
@@ -1093,20 +1094,21 @@ if (HU) {
     <p class="hint" style="margin-top:26px">Az útmutató a weben angol nyelvű; a program saját súgója angolul és magyarul is elérhető.</p>
   </div></section>`
   });
-  huIdx = localizePage(huIdx, 'docs/index.html');
-  huIdx = huIdx.replace('<link rel="canonical" href="' + SITE + '/hu/docs">', '<link rel="canonical" href="' + SITE + '/docs">');
+  huIdx = localizePage(huIdx, 'docs/index.html', { enPath: '/docs/', huPath: '/hu/docs/' });
+  huIdx = huIdx.replace(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + SITE + '/docs/">');
   const huIdxPath = path.join(OUT, 'hu', 'docs', 'index.html');
   fs.mkdirSync(path.dirname(huIdxPath), { recursive: true });
   fs.writeFileSync(huIdxPath, enhanceImgs(huIdx, huIdxPath), 'utf8');
 }
 
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs',
-    'docs/en', 'docs/launcher/en', 'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+    'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
 const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher'].includes(u)).map(u => 'hu/' + u)
   .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito', 'hu/konnyu-windows-gyorsindito', 'hu/hordozhato-windows-gyorsindito']);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
+write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301'].join('\n') + '\n');
 write('_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

@@ -383,7 +383,7 @@
         "links": [
           [
             "Docs",
-            "docs"
+            "docs/"
           ],
           [
             "FAQ",
@@ -452,7 +452,7 @@
       "lead": "CPC 7z SFX Builder is a 7-Zip SFX GUI and SFX maker for Windows: create a self-extracting 7-Zip EXE from a folder or archive without command-line scripts or config.txt. The result is one portable EXE with optional installer mode and built-in verification.",
       "secondary": {
         "label": "Docs",
-        "href": "/docs"
+        "href": "/docs/"
       },
       "sections": [
         {
@@ -591,7 +591,7 @@
       "lead": "CPC MInst Launcher is a portable Windows and WinPE launcher: a native Win64 application with no installer, no .NET and zero dependencies. It keeps one grouped tool list and a Ctrl+Q quick search in the same profile across Windows and WinPE.",
       "secondary": {
         "label": "Docs",
-        "href": "/docs"
+        "href": "/docs/"
       },
       "heroShot": {
         "img": "launcher-main.png",

@@ -383,7 +383,7 @@
         "links": [
           [
             "Dokumentáció",
-            "docs"
+            "docs/"
           ],
           [
             "GYIK",
@@ -452,7 +452,7 @@
       "lead": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t. Az eredmény egyetlen hordozható EXE, választható telepítő móddal és beépített ellenőrzéssel.",
       "secondary": {
         "label": "Dokumentáció",
-        "href": "/docs"
+        "href": "/docs/"
       },
       "sections": [
         {
@@ -592,7 +592,7 @@
       "lead": "A CPC MInst Launcher egy hordozható Windows és WinPE gyorsindító: natív Win64 alkalmazás, nincs telepítő, nincs .NET és nincsenek külső függőségei. Ugyanazt a csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt, egyetlen profillal.",
       "secondary": {
         "label": "Dokumentáció",
-        "href": "/docs"
+        "href": "/docs/"
       },
       "heroShot": {
         "img": "launcher-main.png",
