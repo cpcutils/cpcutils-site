@@ -61,7 +61,7 @@
       {
         "q": "Valóban ingyenes?",
         "product": "builder",
-        "a": "Igen. Az ingyenes kiadással készített csomagokat bármilyen célra, korlátozás nélkül felhasználhatja. Az egyetlen megkötés, hogy az elkészült EXE indításakor egy rövid CPC Utils indítóképernyő jelenik meg. A Pro kiadás (29,90 $ + áfa, egyszeri díjas, örökös licenc) ezt eltávolítja, feloldja a telepítő módot és a csendes (ablak nélküli) futtatást, valamint 12 hónap frissítést és támogatást tartalmaz."
+        "a": "Igen. Az ingyenes kiadással készített csomagokat bármilyen célra, korlátozás nélkül felhasználhatja. Az egyetlen megkötés, hogy az elkészült EXE indításakor egy rövid CPC Utils indítóképernyő jelenik meg. A Pro kiadás (29,90 $, egyszeri díjas, örökös licenc) ezt eltávolítja, feloldja a telepítő módot és a csendes (ablak nélküli) futtatást, valamint 12 hónap frissítést és támogatást tartalmaz."
       },
       {
         "q": "Mik azok a hordozható (portable) programok?",
@@ -114,7 +114,7 @@
       },
       {
         "q": "Mennyibe kerülnek a licencek?",
-        "a": "A CPC 7z SFX Builder ingyenes; a Pro $29.90 + áfa örökös licenc, 12 hónap frissítéssel és opcionális, évi $9.90 + áfa hosszabbítással. A CPC MInst Launcher minden funkciójával ingyenes; PRO licencje $9.90 + áfa, egyszeri díjas, életre szóló licenc. A teljes táblázat az Árak oldalon található."
+        "a": "A CPC 7z SFX Builder ingyenes; a Pro $29.90 örökös licenc, 12 hónap frissítéssel és opcionális, évi $9.90-es hosszabbítással. A CPC MInst Launcher minden funkciójával ingyenes; PRO licencje $9.90, egyszeri díjas, életre szóló licenc. A teljes táblázat az Árak oldalon található."
       },
       {
         "q": "Hogyan vásárolhatok licencet?",
@@ -134,9 +134,9 @@
   },
   "pricing": {
     "h1": "Árak",
-    "lead": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 + áfa (12 hónap frissítéssel), a MInst Launcherhez pedig opcionális, életre szóló PRO licenc vásárolható $9.90 + áfa-ért.",
+    "lead": "Két program, egyszerű licenceléssel. Az ingyenes kiadások teljes értékűek, nem demók: a 7z SFX Builder Pro ára $29.90 (12 hónap frissítéssel), a MInst Launcherhez pedig opcionális, életre szóló PRO licenc vásárolható $9.90-ért.",
     "howto": "A fizetős kiadások most már kaphatók, a Polar fizetési rendszerén keresztül – a Polar a hivatalos értékesítő és számlázó partner (Merchant of Record). A Vásárlás gombok a biztonságos Polar fizetési oldalt nyitják meg, ahol a fizetés, a számla és az áfa is intéződik. Az ingyenes kiadások továbbra is korlátlanul letölthetők és használhatók.",
-    "note": "Minden ár amerikai dollárban értendő, áfa nélkül. A helyi áfát vagy forgalmi adót a fizetéskor a Polar számolja fel. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Az időszak lejárta után a program továbbra is működik, csak nem kap több frissítést.",
+    "note": "Minden ár amerikai dollárban értendő. A helyi áfát vagy forgalmi adót a fizetéskor a Polar számolja fel. A launcher PRO licenc a launcher jelenlegi és jövőbeli verzióira szóló, életre szóló licenc. A 7z SFX Builder Pro 12 hónap frissítést és támogatást tartalmaz; az opcionális hosszabbítás további 12 hónapot ad. Az időszak lejárta után a program továbbra is működik, csak nem kap több frissítést.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -195,7 +195,7 @@
           },
           {
             "name": "Pro",
-            "price": "$29.90 + áfa",
+            "price": "$29.90",
             "per": "egyszeri, örökös",
             "sub": "Saját márkás csomagokhoz és telepítőkhöz.",
             "highlight": true,
@@ -229,7 +229,7 @@
                 "on": true
               },
               {
-                "t": "Opcionális hosszabbítás: évi $9.90 + áfa",
+                "t": "Opcionális hosszabbítás: évi $9.90",
                 "on": true
               }
             ],
@@ -240,7 +240,7 @@
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "A launcher minden funkciója ingyenes. A PRO licenc $9.90 + áfa, egyszeri díjas, és automatikus frissítéseket és kiemelt támogatást ad, emellett közvetlenül a program további fejlesztését támogatja.",
+        "sub": "A launcher minden funkciója ingyenes. A $9.90-es, egyszeri díjas PRO licenc automatikus frissítéseket és kiemelt támogatást ad, emellett közvetlenül a program további fejlesztését támogatja.",
         "note": "A launcherben nincs funkciókorlátozás: a csoportok, a keresés, a profilok, a WinPE alatti működés és az automatikus indítás mind benne van az ingyenes kiadásban, Windowsban és PE-ben egyaránt. Egy PRO licenc egy felhasználóra (technikusra) szól, és használható a fő munkaállomáson, valamint az adott technikus külső adathordozóin és WinPE-rendszerein is. A PRO licenc az Ön Licenc ID-jéhez (a Névjegy ablakban látható) kapcsolódik; az erre hivatkozó támogatási kéréseket kiemelten kezeljük.",
         "plans": [
           {
@@ -287,7 +287,7 @@
           },
           {
             "name": "PRO",
-            "price": "$9.90 + áfa",
+            "price": "$9.90",
             "per": "egyszeri, életre szóló",
             "highlight": true,
             "sub": "Automatikus frissítések, kiemelt támogatás és a fejlesztés támogatása.",
@@ -721,7 +721,7 @@
         "items": [
           {
             "q": "Tényleg ingyenes?",
-            "a": "Igen, és nem demó: minden funkció elérhető az ingyenes kiadásban, a WinPE-támogatást is beleértve. A PRO licenc $9.90 + áfa, egyszeri díjas, életre szóló – ez automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
+            "a": "Igen, és nem demó: minden funkció elérhető az ingyenes kiadásban, a WinPE-támogatást is beleértve. A PRO licenc $9.90, egyszeri díjas, életre szóló – ez automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad."
           },
           {
             "q": "Mi a Beacon?",
@@ -754,7 +754,7 @@
           },
           {
             "q": "Mivel tud többet a PRO licenc?",
-            "a": "Automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad. A program minden funkciója az ingyenes kiadásban is elérhető; a PRO licenc $9.90 + áfa, egyszeri díjas és életre szóló. A megvásárlásával a program további fejlesztését is finanszírozza."
+            "a": "Automatikus frissítést, folyamatos frissítési csatornát és technikai támogatást ad. A program minden funkciója az ingyenes kiadásban is elérhető; a PRO licenc $9.90, egyszeri díjas és életre szóló. A megvásárlásával a program további fejlesztését is finanszírozza."
           }
         ]
       },

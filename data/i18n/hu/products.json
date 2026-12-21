@@ -17,7 +17,7 @@
         "A telepítő mód varázslóoldalakat, parancsikonokat és eltávolítási bejegyzést ad a csomaghoz, de a csomag ablak és felügyelet nélküli telepítéshez is elkészíthető. A végeredmény időbélyeggel, a Windows tanúsítványtárából származó saját tanúsítvánnyal is aláírható.",
         "Kiadás előtt a beépített ellenőrző oldal kibontja és leteszteli az elkészült EXE-t, és csak akkor jelzi sikeresnek, ha minden ellenőrzés hiba nélkül lefut. Támogatott források: 7z, zip, rar, tar, gz, bz2, xz, cab és iso. Tetszőleges számú menthető profil, 12 felületi nyelv."
       ],
-      "spec": "2 MB · 64 bites Windows · 12 nyelv · Ingyenes, Pro 29,90 $ + áfa",
+      "spec": "2 MB · 64 bites Windows · 12 nyelv · Ingyenes, Pro 29,90 $",
       "status": "available",
       "statusLabel": "Elérhető",
       "accent": true,
@@ -45,7 +45,7 @@
         "A profilokat egyszerű, MInstAll formátumú .ini fájlokban tárolja, így a meglévő menüje gond nélkül tovább használható: szerkeszthető Jegyzettömbben, tárolható külső meghajtón, és szabadon áthelyezhető másik gépre.",
         "A program asztali és Start menübeli parancsikonokat is létrehoz – WinPE alatt is –, a tálcaikonja pedig megvárja a Windows asztal betöltődését, így akkor is megbízhatóan megjelenik, ha a rendszer lassabban áll fel. Egyetlen natív 64 bites EXE, futtatókörnyezet nélkül, 12 felületi nyelven."
       ],
-      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $ + áfa",
+      "spec": "1,3 MB · 64 bites Windows és WinPE · 12 nyelv · Ingyenes, PRO 9,90 $",
       "status": "available",
       "statusLabel": "Elérhető",
       "accent": false,

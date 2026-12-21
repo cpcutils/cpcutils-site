@@ -61,7 +61,7 @@
       {
         "q": "Is it really free?",
         "product": "builder",
-        "a": "Yes. Packages built with the free edition may be used for any purpose without restriction. The only condition is that a short CPC Utils splash screen appears when the finished EXE is launched. The Pro edition ($29.90 + VAT, one-time perpetual licence) removes it, unlocks installer mode and silent (windowless) operation, and includes 12 months of updates and support."
+        "a": "Yes. Packages built with the free edition may be used for any purpose without restriction. The only condition is that a short CPC Utils splash screen appears when the finished EXE is launched. The Pro edition ($29.90, one-time perpetual licence) removes it, unlocks installer mode and silent (windowless) operation, and includes 12 months of updates and support."
       },
       {
         "q": "What are portable programs?",
@@ -114,7 +114,7 @@
       },
       {
         "q": "How much do the licences cost?",
-        "a": "CPC 7z SFX Builder is free; Pro is $29.90 + VAT perpetual, with 12 months of updates and an optional $9.90/year + VAT renewal. CPC MInst Launcher is free with every function; its PRO licence is a one-time $9.90 + VAT lifetime licence. Full matrix on the Pricing page."
+        "a": "CPC 7z SFX Builder is free; Pro is $29.90 perpetual, with 12 months of updates and an optional $9.90/year renewal. CPC MInst Launcher is free with every function; its PRO licence is a one-time $9.90 lifetime licence. Full matrix on the Pricing page."
       },
       {
         "q": "How do I buy a licence?",
@@ -134,9 +134,9 @@
   },
   "pricing": {
     "h1": "Pricing",
-    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 + VAT with 12 months of updates, and the Launcher is free, with a one-time $9.90 + VAT lifetime PRO licence.",
+    "lead": "Two tools, two simple models. Every free edition is a complete tool, not a demo: the 7z SFX Builder Pro is $29.90 with 12 months of updates, and the Launcher is free, with a one-time $9.90 lifetime PRO licence.",
     "howto": "Paid editions are on sale now, through Polar, our Merchant of Record. The Buy buttons open the secure Polar checkout page, where payment, the invoice and the applicable taxes are handled. The free editions can still be downloaded and used without limits.",
-    "note": "All prices are in USD and exclude VAT/sales tax; the applicable tax is added at checkout by Polar. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
+    "note": "All prices in USD. Applicable local VAT or sales tax is calculated at checkout by Polar. The launcher PRO licence is a lifetime licence for the current and future versions of the launcher. The 7z SFX Builder Pro includes 12 months of updates and support; the optional renewal adds another 12 months. When that period ends the builder keeps working, it simply stops receiving updates.",
     "products": [
       {
         "name": "CPC 7z SFX Builder",
@@ -195,7 +195,7 @@
           },
           {
             "name": "Pro",
-            "price": "$29.90 + VAT",
+            "price": "$29.90",
             "per": "one-time, perpetual",
             "sub": "For packages that carry your name and your installer.",
             "highlight": true,
@@ -229,7 +229,7 @@
                 "on": true
               },
               {
-                "t": "Optional renewal: $9.90 per year + VAT",
+                "t": "Optional renewal: $9.90 per year",
                 "on": true
               }
             ],
@@ -240,7 +240,7 @@
       },
       {
         "name": "CPC MInst Launcher",
-        "sub": "Every feature of the launcher is free. The one-time $9.90 + VAT PRO licence adds automatic updates and priority support — and directly funds ongoing development.",
+        "sub": "Every feature of the launcher is free. The one-time $9.90 PRO licence adds automatic updates and priority support — and directly funds ongoing development.",
         "note": "There is no feature gating on the launcher: groups, search, profiles, WinPE behaviour and autorun are all in the free edition, in Windows and in PE alike. One PRO licence is issued per technician (user) and covers their primary workstation as well as portable external drives and WinPE media used by that technician on client machines. A PRO licence is linked to your Licence ID (shown in the About window); support requests that quote it are handled first.",
         "plans": [
           {
@@ -287,7 +287,7 @@
           },
           {
             "name": "PRO",
-            "price": "$9.90 + VAT",
+            "price": "$9.90",
             "per": "ONE-TIME, LIFETIME",
             "highlight": true,
             "sub": "Automatic updates, priority support, and ongoing development.",
@@ -693,7 +693,7 @@
         "items": [
           {
             "q": "Is it free?",
-            "a": "Yes, and not as a demo: every function is available in the free edition, including WinPE support. The PRO licence is $9.90 + VAT, one-time, lifetime – it adds automatic updates, the Continuous update channel and technical support."
+            "a": "Yes, and not as a demo: every function is available in the free edition, including WinPE support. The PRO licence is $9.90, one-time, lifetime – it adds automatic updates, the Continuous update channel and technical support."
           },
           {
             "q": "What is the Beacon?",
@@ -726,7 +726,7 @@
           },
           {
             "q": "What more does the PRO licence offer?",
-            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function of the program is available in the free edition too; the PRO licence is $9.90 + VAT, one-time and lifetime. Buying it also funds the program's ongoing development."
+            "a": "It adds automatic updates, the Continuous update channel and technical support. Every function of the program is available in the free edition too; the PRO licence is $9.90, one-time and lifetime. Buying it also funds the program's ongoing development."
           }
         ]
       },
