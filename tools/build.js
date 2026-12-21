@@ -672,7 +672,7 @@ const planCard = p => `<article class="card plan${p.highlight ? ' plan-hl' : ''}
 
 const buy = page({
   title: 'Pricing — CPC Utils',
-  description: 'CPC Utils pricing: CPC 7z SFX Builder free or Pro $29.90; CPC MInst Launcher free, with a one-time $9.90 lifetime PRO licence.',
+  description: 'CPC Utils pricing: CPC 7z SFX Builder free or Pro $29.90 + VAT; CPC MInst Launcher free, with a one-time $9.90 + VAT lifetime PRO licence.',
   active: 'buy',
   canonical: SITE + '/buy',
   content: `<section class="page-head"><div class="wrap"><h1>${esc(copy.pricing.h1)}</h1><p class="lead">${esc(copy.pricing.lead)}</p>
@@ -928,7 +928,7 @@ write('legal/terms.html', page({
     <article class="card prose-card"><h2>What we sell</h2><p>We sell licences to use our Windows desktop programs: <strong>CPC 7z SFX Builder</strong> (a self-extracting archive builder) and <strong>CPC MInst Launcher</strong> (an application launcher for Windows and WinPE). The free editions are free to use. The paid editions are software licences: not a physical product, and not a service.</p></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">
-    <article class="card prose-card"><h2>Orders and payment</h2><p>Our order process is conducted by our online reseller <strong>Polar Software, Inc.</strong>, 3500 South DuPont Highway, Dover, DE 19901, United States (polar.sh). Polar is the <strong>Merchant of Record</strong> for all our orders: it takes the payment, issues the invoice and handles the applicable taxes. Polar also provides customer service inquiries and handles returns.</p><p>Prices are shown in US dollars. The currency and the applicable taxes are shown on the Polar checkout before you confirm the order.</p></article>
+    <article class="card prose-card"><h2>Orders and payment</h2><p>Our order process is conducted by our online reseller <strong>Polar Software, Inc.</strong>, 3500 South DuPont Highway, Dover, DE 19901, United States (polar.sh). Polar is the <strong>Merchant of Record</strong> for all our orders: it takes the payment, issues the invoice and handles the applicable taxes. Polar also provides customer service inquiries and handles returns.</p><p>Prices are shown in US dollars and exclude VAT/sales tax. The currency and the applicable taxes are added at the Polar checkout before you confirm the order.</p></article>
     <article class="card prose-card"><h2>The licence</h2><ul><li>Every paid licence is a <strong>perpetual, non-exclusive</strong> licence, delivered as a licence key.</li><li><strong>CPC 7z SFX Builder Pro</strong> covers one workstation and includes 12 months of updates and support. The optional renewal adds another 12 months; without it the program keeps working.</li><li><strong>CPC MInst Launcher PRO</strong> is a lifetime licence for the current and future versions of the launcher, and includes automatic updates, the Continuous channel and technical support. It is personal to the licensed user (one technician) and covers their primary workstation as well as the portable USB drives and WinPE rescue environments operated by that user on client machines. Simultaneous use by multiple technicians requires one licence per user. The PRO licence is a one-time $9.90 payment.</li><li>You may not resell, redistribute or share the licence key, or remove licence notices from the program.</li></ul></article>
   </div>
   <div class="prose-grid" style="margin-top:18px">

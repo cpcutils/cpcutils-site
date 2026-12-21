@@ -17,7 +17,7 @@
         "Installer mode adds wizard pages, shortcuts and an uninstall entry, and the same package can be built without a window for unattended deployment. The result can be signed with your own certificate from the Windows certificate store, with a timestamp.",
         "Before you ship, the Check page unpacks the built exe and tests it, and says Passed only when every line is green. Sources: 7z, zip, rar, tar, gz, bz2, xz, cab and iso. Any number of build profiles, 12 interface languages."
       ],
-      "spec": "2 MB · 64-bit Windows · 12 languages · Free, Pro $29.90",
+      "spec": "2 MB · 64-bit Windows · 12 languages · Free, Pro $29.90 + VAT",
       "status": "available",
       "statusLabel": "Available",
       "accent": true,
@@ -45,7 +45,7 @@
         "Profiles are plain .ini files in the MInstAll format, so the menu you already built keeps working: edit it in Notepad, keep it on an external drive, carry it between machines.",
         "The launcher creates desktop and Start menu shortcuts, including inside WinPE, and its tray icon waits for the shell to come up instead of giving up on first boot. One native 64-bit exe, no runtime, 12 interface languages."
       ],
-      "spec": "1.3 MB · 64-bit Windows and WinPE · 12 languages · Free, PRO $9.90",
+      "spec": "1.3 MB · 64-bit Windows and WinPE · 12 languages · Free, PRO $9.90 + VAT",
       "status": "available",
       "statusLabel": "Available",
       "accent": false,
