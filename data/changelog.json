@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 21:39:50",
+  "generated": "2026-12-21 22:16:30",
   "products": [
     {
       "id": "sfx-builder",
@@ -209,10 +209,10 @@
       "releases": [
         {
           "date": "2026-12-21",
-          "version": "1.0.8.59",
-          "build": 859,
-          "size": 1814648,
-          "sha": "cca5390b48b9df2b24c68a7ebbb688209936a03b21d3954fd4584c398abf3adf"
+          "version": "1.0.8.60",
+          "build": 860,
+          "size": 1814848,
+          "sha": "641f07aa65e208c0019675d7c3a8b98f53154aa4c7ec37fef964cbcb33df9bc8"
         },
         {
           "date": "2026-12-20",
