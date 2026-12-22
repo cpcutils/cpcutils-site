@@ -444,12 +444,12 @@
   },
   "productPages": {
     "sfx-builder": {
-      "title": "CPC 7z SFX Builder – 7-Zip SFX maker & GUI Windowsra",
-      "metaDescription": "A CPC 7z SFX Builder egy 7-Zip SFX GUI és SFX maker Windowsra: self-extracting 7-Zip EXE mappából vagy archívumból, parancssor és config.txt nélkül.",
+      "title": "CPC 7z SFX Builder – Windowsos 7-Zip EXE csomagoló",
+      "metaDescription": "Készíthet önállóan futó Windows EXE telepítőt vagy csomagot vizuális felületen, egyedi megjelenéssel, HMAC-ellenőrzéssel és beépített teszt-kicsomagolással.",
       "h1": "CPC 7z SFX Builder",
       "featureList": ["Grafikus 7-Zip SFX készítő", "Önkicsomagoló EXE mappából vagy archívumból", "Választható telepítő mód parancsikonokkal, eltávolítási bejegyzéssel és UAC-val", "Beépített ellenőrzés a kész csomaghoz", "Hordozható 64 bites Windows EXE", "12 felületi nyelv"],
       "softwareRequirements": "Windows 10 / 11 (64 bites)",
-      "lead": "A CPC 7z SFX Builder önkicsomagoló 7-Zip EXE készítő: mappából vagy archívumból parancssor és config.txt nélkül állít elő önálló EXE-t. Az eredmény egyetlen hordozható EXE, választható telepítő móddal és beépített ellenőrzéssel.",
+      "lead": "Készíthet önállóan futó Windows EXE csomagokat vagy telepítőket saját fájlokból és archívumokból egy átlátható asztali felületen. Beállíthat csendes kicsomagolást vagy teljes telepítővarázslót, hozzáadhat egyedi ikont és UAC-jogosultságot, majd a kész csomagot automatikusan ellenőrizheti kiadás előtt.",
       "secondary": {
         "label": "Dokumentáció",
         "href": "/docs/"
@@ -584,12 +584,12 @@
       }
     },
     "launcher": {
-      "title": "CPC MInst Launcher – portable Windows és WinPE quick launcher",
-      "metaDescription": "A CPC MInst Launcher egy portable Windows és WinPE quick launcher: natív Win64 alkalmazás, nincs installer, nincs .NET és nincsenek külső függőségei.",
+      "title": "CPC MInst Launcher – Hordozható menü WinPE és Windows alá",
+      "metaDescription": "Futtassa a szervizprogramjait egyetlen, kis méretű natív alkalmazásból. Beépített Ctrl+Q gyorskereső, MInstAll INI támogatás és telepítés nélküli működés.",
       "h1": "CPC MInst Launcher",
       "featureList": ["Hordozható gyorsindító Windowsra és WinPE-re", "Egyetlen INI profil Windows és WinPE alatt", "Ctrl+Q-s Beacon gyorskereső", "Csoportok és virtuális mappák", "MInstAll profilformátum támogatás", "Natív 64 bites Windows EXE"],
       "softwareRequirements": "Windows 10 / 11 (64 bites), WinPE",
-      "lead": "A CPC MInst Launcher egy hordozható Windows és WinPE gyorsindító: natív Win64 alkalmazás, nincs telepítő, nincs .NET és nincsenek külső függőségei. Ugyanazt a csoportosított eszközlistát és Ctrl+Q-s gyorskeresőt használja Windows és WinPE alatt, egyetlen profillal.",
+      "lead": "Rendszerezze és indítsa a teljes szerviz-eszköztárát egyetlen, telepítés nélkül futó natív alkalmazásból. Nyissa meg közvetlenül a meglévő MInstAll-konfigurációkat, érje el azonnal bármelyik programot vagy Windows-beállítást a Ctrl+Q gyorskeresővel, és használja gond nélkül mentőkörnyezetben is.",
       "secondary": {
         "label": "Dokumentáció",
         "href": "/docs/"
