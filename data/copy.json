@@ -584,7 +584,7 @@
     },
     "launcher": {
       "title": "CPC MInst Launcher – Portable Windows & WinPE Launcher",
-      "metaDescription": "CPC MInst Launcher is a portable Windows and WinPE launcher: a native Win64 application with no installer, no .NET and zero dependencies.",
+      "metaDescription": "CPC MInst Launcher is a portable Windows and WinPE launcher — a program launcher with one grouped tool list, Ctrl+Q quick search, no installer and no .NET.",
       "h1": "CPC MInst Launcher",
       "featureList": ["Portable launcher for Windows and WinPE", "One INI profile for Windows and WinPE", "Ctrl+Q Beacon quick search", "Groups and virtual folders", "MInstAll profile format support", "Native 64-bit Windows executable"],
       "softwareRequirements": "Windows 10 / 11 (64-bit), WinPE",
