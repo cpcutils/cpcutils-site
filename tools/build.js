@@ -729,6 +729,7 @@ function localizePage(html, f, explicitPaths) {
     html = html.replace(`<link rel="canonical" href="${SITE}${enPath}">`, `<link rel="canonical" href="${SITE}${huPath}">`);
     html = html.replace(/href="(\/(?!\/)[^"]*)"/g, (m, pth) => {
       if (pth.startsWith('/hu/') || pth === '/hu') return m;
+      if (['/7zip-to-exe', '/winpe-launcher', '/lightweight-windows-launcher', '/portable-windows-launcher'].includes(pth)) return m; // 2026-12-24: HU oldalak a 4 EN guide-ra mutatnak
       if (pth.startsWith('/assets/') || pth.startsWith('/legal') || pth.startsWith('/docs/assets/') || pth.startsWith('/docs/launcher/assets/')) return m;
       const out = pth === '/' ? '/hu/' : ('/hu' + pth);
       return 'href="' + out + '"';
