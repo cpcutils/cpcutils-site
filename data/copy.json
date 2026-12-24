@@ -444,12 +444,12 @@
   },
   "productPages": {
     "sfx-builder": {
-      "title": "CPC 7z SFX Builder – Windows 7-Zip EXE Packager",
-      "metaDescription": "Turn any folder or archive into a standalone Windows executable with a visual wizard, custom branding, HMAC integrity checks, and built-in unpack verification.",
+      "title": "CPC 7z SFX Builder – 7-Zip to EXE & SFX Maker for Windows",
+      "metaDescription": "CPC 7z SFX Builder – 7-Zip to EXE, 7z to EXE converter & 7z SFX maker for Windows. Self-extracting EXE with a GUI, no command line or scripts.",
       "h1": "CPC 7z SFX Builder",
       "featureList": ["Graphical 7-Zip SFX builder", "Self-extracting EXE from a folder or archive", "Optional installer mode with shortcuts, uninstall entry and UAC", "Built-in verification of the finished package", "Portable 64-bit Windows executable", "12 interface languages"],
       "softwareRequirements": "Windows 10 / 11 (64-bit)",
-      "lead": "Build standalone Windows executables from your project files or existing archives using a clean desktop interface. Configure silent extraction or a full installation wizard, add custom icons and UAC manifests, and verify every generated package automatically before shipping.",
+      "lead": "CPC 7z SFX Builder is a 7-Zip to EXE converter and 7z SFX maker for Windows: turn a folder or archive into a self-extracting EXE with a GUI. Optional installer mode, built-in verification, no command line or scripts.",
       "secondary": {
         "label": "Docs",
         "href": "/docs/"
@@ -583,12 +583,12 @@
       }
     },
     "launcher": {
-      "title": "CPC MInst Launcher – Portable Utility Menu for WinPE & PC",
-      "metaDescription": "Launch your technician utilities fast from a single lightweight native executable. Built-in Ctrl+Q quick search, MInstAll INI compatibility, zero runtime dependencies.",
+      "title": "CPC MInst Launcher – Portable Windows & WinPE Launcher",
+      "metaDescription": "CPC MInst Launcher is a portable Windows and WinPE launcher: a native Win64 application with no installer, no .NET and zero dependencies.",
       "h1": "CPC MInst Launcher",
       "featureList": ["Portable launcher for Windows and WinPE", "One INI profile for Windows and WinPE", "Ctrl+Q Beacon quick search", "Groups and virtual folders", "MInstAll profile format support", "Native 64-bit Windows executable"],
       "softwareRequirements": "Windows 10 / 11 (64-bit), WinPE",
-      "lead": "Organize and run your entire repair toolkit from a lightweight native binary built for service benches and rescue media. Open existing MInstAll configurations directly, find any app or Windows setting instantly with Ctrl+Q quick search, and run cleanly without installation.",
+      "lead": "CPC MInst Launcher is a portable Windows and WinPE launcher: a native Win64 application with no installer, no .NET and zero dependencies. It keeps one grouped tool list and a Ctrl+Q quick search in the same profile across Windows and WinPE.",
       "secondary": {
         "label": "Docs",
         "href": "/docs/"
