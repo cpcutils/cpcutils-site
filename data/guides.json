@@ -5,7 +5,8 @@
       ["7-Zip to EXE", "7zip-to-exe"],
       ["WinPE Launcher", "winpe-launcher"],
       ["Lightweight Launcher", "lightweight-windows-launcher"],
-      ["Portable Launcher", "portable-windows-launcher"]
+      ["Portable Launcher", "portable-windows-launcher"],
+      ["Windows Launcher", "windows-launcher"]
     ]
   },
   "builder": {
@@ -161,7 +162,7 @@
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download",
-    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>, the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a> or the <a href=\"/portable-windows-launcher\">portable Windows launcher guide</a>."
+    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>, the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a>, the <a href=\"/portable-windows-launcher\">portable Windows launcher guide</a> or the <a href=\"/windows-launcher\">Windows launcher guide</a>."
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",
@@ -294,6 +295,75 @@
     ],
     "ctaTitle": "Try a portable Windows launcher without installation",
     "ctaText": "Explore the full feature list or download the portable EXE.",
+    "productLabel": "CPC MInst Launcher details",
+    "downloadLabel": "Free download"
+  },
+  "windows": {
+    "breadcrumb": "Windows Launcher",
+    "title": "Windows Quick Launcher – Windows Launcher for programs | CPC Utils",
+    "metaDescription": "A Windows launcher for your programs: grouped list, Ctrl+Q quick launcher with 250+ built-in commands, a calculator, Start menu and web search. Free, no .NET.",
+    "h1": "Windows launcher and quick launcher for your programs",
+    "image": {
+      "src": "/assets/img/launcher-search-profile.webp",
+      "alt": "Windows quick launcher: Ctrl+Q search in CPC MInst Launcher",
+      "caption": "Ctrl+Q opens the quick launcher over the active window."
+    },
+    "gallery": [
+      {"src": "/assets/img/launcher-search-calc.webp", "alt": "Windows launcher calculator: the quick launcher evaluating an expression", "caption": "Type an expression and the result appears as a row in the quick launcher."},
+      {"src": "/assets/img/launcher-search-startmenu.webp", "alt": "Windows launcher search: Start menu applications in the quick launcher", "caption": "The Start menu index can be switched on or off in the settings."},
+      {"src": "/assets/img/launcher-groups.webp", "alt": "Windows launcher groups: a grouped program list with virtual folders", "caption": "Groups and virtual folders keep a long tool list readable."}
+    ],
+    "definition": "A Windows launcher is the single window from which you start what you use: programs, folders, service tools. CPC MInst Launcher keeps your own list grouped and reorderable, and its Ctrl+Q quick launcher finds an item, runs a system command, evaluates an expression or searches the web without closing what is on screen.",
+    "stepsTitle": "How the quick launcher works",
+    "steps": [
+      {"h": "Build your list", "p": "Add the EXEs and folders you use, and sort them into groups and virtual folders. The layout is independent of where the files sit on disk."},
+      {"h": "Press Ctrl+Q and start typing", "p": "The quick launcher appears over the active window and filters as you type: your items, Start menu applications and Windows tool shortcuts in the same list."},
+      {"h": "Pick, run or calculate", "p": "Enter starts the highlighted item. Type > before a command to run it (Enter in cmd, Ctrl+Enter in PowerShell), or type an expression and read the result."}
+    ],
+    "blockTitle": "What a Windows launcher adds to the desktop",
+    "blockItems": [
+      "A grouped list with virtual folders keeps rarely used tools one click away instead of scattered over the desktop.",
+      "Ctrl+Q opens from any window and stays on top until you pick something; Ctrl+F narrows the open list itself.",
+      "250+ built-in command templates: network, disk, system and PowerShell one-liners, each with a readable description.",
+      "Calculator in the same box: brackets, percent, powers, sqrt, round and abs, with the result shown as a row.",
+      "Start menu applications and a web search row are one setting away; the Start menu index can be switched off.",
+      "Profiles (INI): a different list per machine, on a USB drive or in WinPE; 12 interface languages."
+    ],
+    "tableTitle": "Start menu and desktop shortcuts vs CPC MInst Launcher",
+    "tableHead": ["Aspect", "Windows Start menu / desktop shortcuts", "CPC MInst Launcher"],
+    "tableRows": [
+      ["Organising programs", "Alphabetical Start menu or pinned tiles; folders mean manual shortcut work.", "Groups, virtual folders and reorderable entries in one window."],
+      ["Finding a program", "Typing in Start, or remembering which shortcut is where.", "Ctrl+Q quick launcher filters as you type; Ctrl+F narrows the open list."],
+      ["Running commands", "Open a console and type the command by hand.", "Type > in the quick launcher: 250+ templates with descriptions; Enter runs in cmd, Ctrl+Enter in PowerShell."],
+      ["Calculator", "Another app or window to open.", "Type the expression in the quick launcher and the result appears inline."],
+      ["Profiles and WinPE", "Tied to the Windows account.", "Own INI profiles; the same folder runs from a USB drive or in WinPE."]
+    ],
+    "tableNote": "The comparison covers launching only. The Windows Start menu and desktop shortcuts keep working as before; the launcher sits next to them, not instead of them.",
+    "tableDate": "Comparison as of December 2026.",
+    "promo": {
+      "title": "Inside the Ctrl+Q quick launcher",
+      "lead": "One box that lists your programs, runs system commands, calculates and searches the web.",
+      "items": [
+        {"h": "250+ command templates", "p": "Network (ipconfig, ping, tracert, netsh), disk (chkdsk, diskpart, fsutil), system (sfc, DISM, systeminfo, tasklist) and PowerShell one-liners, each with a plain description."},
+        {"h": "Type > and go", "p": "The '>' prefix turns the box into a command runner: Enter starts cmd.exe with the command, Ctrl+Enter starts PowerShell."},
+        {"h": "PowerShell without a console", "p": "Commands like Get-CimInstance Win32_BIOS or Get-BitLockerVolume go to PowerShell; press Ctrl+Enter and read the output in place."},
+        {"h": "Calculator", "p": "Type 2+2*10 or (3+5)/2; brackets, percent, powers (^), sqrt, round and abs are understood, and the result appears as a row."},
+        {"h": "Start menu and web", "p": "Start menu applications can join the results (a setting); the last row offers a Google search for whatever you typed."},
+        {"h": "Your own commands", "p": "Put your command lines in commands.txt next to the EXE: they appear with the built-ins, and the panel rereads the file each time it opens."},
+        {"h": "System commands with aliases", "p": "shutdown, restart, BIOS/UEFI, sleep, lock, empty the recycle bin and Explorer, accepted in English and in Hungarian (e.g. kikapcsolas)."}
+      ]
+    },
+    "faqTitle": "Questions about the Windows launcher",
+    "faq": [
+      {"q": "What is a Windows quick launcher?", "a": "A small panel that opens with a hotkey (Ctrl+Q here) over any window, where you type a few letters and press Enter to start a program, run a command or calculate something."},
+      {"q": "Does it replace the Start menu?", "a": "No. It launches what you put in its list and leaves the Start menu, desktop shortcuts and the taskbar untouched."},
+      {"q": "Where do the 250+ commands come from?", "a": "They are built into the EXE: network, disk, system and PowerShell templates. You can add your own lines in commands.txt next to the EXE."},
+      {"q": "Can it find programs that are not in my list?", "a": "Yes: the Start menu index is on by default and can be switched off in the settings, and built-in Windows tools (cmd, PowerShell, Regedit, Task Manager and others) are found by name."},
+      {"q": "Can I run PowerShell from it?", "a": "Yes: type > to enter command mode, then Ctrl+Enter starts the command in PowerShell instead of cmd."},
+      {"q": "Is it free?", "a": "The free edition is fully usable; a lifetime PRO licence is optional and the pricing page lists what it adds."}
+    ],
+    "ctaTitle": "Try a Windows launcher that starts in a keystroke",
+    "ctaText": "Download CPC MInst Launcher or see the full feature list.",
     "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download"
   }

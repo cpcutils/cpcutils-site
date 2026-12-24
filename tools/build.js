@@ -16,7 +16,8 @@ const GUIDE_ROUTES = {
   builder: { en: '7zip-to-exe', hu: '7zip-bol-exe' },
   launcher: { en: 'winpe-launcher', hu: 'winpe-gyorsindito' },
   lightweight: { en: 'lightweight-windows-launcher', hu: 'konnyu-windows-gyorsindito' },
-  portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' }
+  portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' },
+  windows: { en: 'windows-launcher', hu: 'windows-launcher' }
 };
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
 const LUCIDE = JSON.parse(fs.readFileSync(path.join(DATA, 'icons.json'), 'utf8'));
@@ -583,6 +584,7 @@ function guidePage(id) {
   const fig = g.image ? `<section class="section"><div class="wrap">
       <figure class="guide-fig"><img src="${esc(g.image.src)}" alt="${esc(g.image.alt)}">${g.image.caption ? `<figcaption>${esc(g.image.caption)}</figcaption>` : ''}</figure>
     </div></section>` : '';
+  const gallery = g.gallery ? `<section class="section"><div class="wrap">${g.gallery.map(x => `<figure class="guide-fig"><img src="${esc(x.src)}" alt="${esc(x.alt)}">${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure>`).join('')}</div></section>` : '';
   const promoBlock = g.promo ? `<section class="section section-alt"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(g.promo.title)}</h2>${g.promo.lead ? `<p class="section-sub reveal">${esc(g.promo.lead)}</p>` : ''}</div>
       <div class="prose-grid">${g.promo.items.map(x => `<article class="card prose-card reveal"><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p></article>`).join('')}</div>
@@ -598,6 +600,7 @@ function guidePage(id) {
     ld: guideLd(id),
     content: `<section class="page-head"><div class="wrap"><h1>${esc(g.h1)}</h1><p class="lead">${esc(g.definition)}</p></div></section>
       ${fig}
+      ${gallery}
       ${steps}
       ${block}
       <section class="section"><div class="wrap">
@@ -807,6 +810,7 @@ writeGuide('builder');
 writeGuide('launcher');
 writeGuide('lightweight');
 writeGuide('portable');
+writeGuide('windows');
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1108,11 +1112,11 @@ if (HU) {
   fs.writeFileSync(huIdxPath, enhanceImgs(huIdx, huIdxPath), 'utf8');
 }
 
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher'].includes(u)).map(u => 'hu/' + u);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u)).map(u => 'hu/' + u);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/hu/7zip-bol-exe /7zip-to-exe 301', '/hu/winpe-gyorsindito /winpe-launcher 301', '/hu/konnyu-windows-gyorsindito /lightweight-windows-launcher 301', '/hu/hordozhato-windows-gyorsindito /portable-windows-launcher 301'].join('\n') + '\n');
 write('_headers', `/*
