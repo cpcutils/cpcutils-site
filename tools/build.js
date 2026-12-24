@@ -720,7 +720,9 @@ function localizePage(html, f, explicitPaths) {
   const huPath = explicitPaths ? explicitPaths.huPath : (p === '/' ? '/hu/' : '/hu' + p);
   if (HU) html = html.replace('<html lang="en">', '<html lang="hu">');
   if (!isDoc) {
-    const alt = `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">\n<link rel="alternate" hreflang="hu" href="${SITE}${huPath}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`;
+    const alt = huPath
+      ? `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">\n<link rel="alternate" hreflang="hu" href="${SITE}${huPath}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`
+      : `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`;
     html = html.replace('</head>', alt + '\n</head>');
   }
   if (HU && !isDoc) {
@@ -753,7 +755,7 @@ function localizePage(html, f, explicitPaths) {
       html = html.replace(/\s*<strong>Central PC Service Bt\.<\/strong>\s*,?\s*áll\./g, '');
     }
   }
-  const sw = isDoc
+  const sw = (isDoc || (!HU && !huPath))
     ? ''
     : (HU
       ? `<div class="lang-switch" role="group" aria-label="Nyelv"><a href="${enPath}" hreflang="en">EN</a><a href="${huPath}" hreflang="hu" aria-current="true" class="is-active">HU</a></div>`
@@ -776,18 +778,12 @@ const write = (f, s) => {
 };
 
 function writeGuide(id) {
+  if (HU) return; // 2026-12-24: a HU guide-oldalak torolve (Viktor)
   const r = GUIDE_ROUTES[id];
   const enPath = '/' + r.en;
-  const huPath = '/hu/' + r.hu;
-  const outName = HU ? path.join('hu', r.hu + '.html') : r.en + '.html';
-  let html = localizePage(guidePage(id), r.en + '.html', { enPath, huPath });
-  html = enhanceImgs(html, path.join(OUT, outName));
-  if (HU) {
-    fs.mkdirSync(path.join(OUT, 'hu'), { recursive: true });
-    fs.writeFileSync(path.join(OUT, outName), html, 'utf8');
-  } else {
-    fs.writeFileSync(path.join(OUT, outName), html, 'utf8');
-  }
+  const html = localizePage(guidePage(id), r.en + '.html', { enPath, huPath: null });
+  const outName = r.en + '.html';
+  fs.writeFileSync(path.join(OUT, outName), enhanceImgs(html, path.join(OUT, outName)), 'utf8');
 }
 
 write('index.html', home);
@@ -1105,10 +1101,9 @@ const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'l
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher'].includes(u)).map(u => 'hu/' + u)
-  .concat(['hu/7zip-bol-exe', 'hu/winpe-gyorsindito', 'hu/konnyu-windows-gyorsindito', 'hu/hordozhato-windows-gyorsindito']);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher'].includes(u)).map(u => 'hu/' + u);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301'].join('\n') + '\n');
+write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/hu/7zip-bol-exe /7zip-to-exe 301', '/hu/winpe-gyorsindito /winpe-launcher 301', '/hu/konnyu-windows-gyorsindito /lightweight-windows-launcher 301', '/hu/hordozhato-windows-gyorsindito /portable-windows-launcher 301'].join('\n') + '\n');
 write('_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

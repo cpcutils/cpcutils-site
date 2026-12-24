@@ -1,13 +1,4 @@
 {
-  "footer": {
-    "title": "Útmutatók",
-    "links": [
-      ["7-Zip to EXE", "7zip-bol-exe"],
-      ["WinPE Launcher", "winpe-gyorsindito"],
-      ["Lightweight Launcher", "konnyu-windows-gyorsindito"],
-      ["Portable Launcher", "hordozhato-windows-gyorsindito"]
-    ]
-  },
   "builder": {
     "breadcrumb": "7z-ből EXE",
     "title": "7-Zip to EXE – SFX maker config.txt nélkül | CPC Utils",
@@ -47,8 +38,7 @@
     "ctaTitle": "Készítsen önkicsomagoló EXE-t percek alatt",
     "ctaText": "Próbálja ki a CPC 7z SFX Buildert, vagy nézze meg a teljes funkciólistát.",
     "productLabel": "CPC 7z SFX Builder részletei",
-    "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/7zip-bol-exe\">7z-ből EXE útmutatót</a>."
+    "downloadLabel": "Ingyenes letöltés"
   },
   "launcher": {
     "breadcrumb": "WinPE launcher",
@@ -80,8 +70,7 @@
     "ctaTitle": "Használja ugyanazt az eszközkészletet Windows és WinPE alatt is",
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy nézze meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher részletei",
-    "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-gyorsindito\">WinPE Launcher útmutatót</a>, a <a href=\"/konnyu-windows-gyorsindito\">Lightweight Windows Launcher útmutatót</a> vagy a <a href=\"/hordozhato-windows-gyorsindito\">Portable Windows Launcher útmutatót</a>."
+    "downloadLabel": "Ingyenes letöltés"
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",
