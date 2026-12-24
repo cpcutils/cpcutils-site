@@ -10,28 +10,28 @@
   },
   "builder": {
     "breadcrumb": "7-Zip to EXE",
-    "title": "7-Zip to EXE – SFX Maker without config.txt | CPC Utils",
-    "metaDescription": "Create a self-extracting 7-Zip EXE without config.txt: CPC 7z SFX Builder is a 7-Zip SFX GUI for Windows. No command-line scripts.",
-    "h1": "7-Zip to EXE: build a self-extracting EXE without config.txt",
+    "title": "7-Zip to EXE Converter – 7z to a self-extracting EXE | CPC Utils",
+    "metaDescription": "Convert 7-Zip to EXE in a GUI: turn a folder or a 7z archive into one self-extracting EXE for Windows. No command line, no scripts.",
+    "h1": "7-Zip to EXE: turn a folder or archive into a self-extracting EXE",
     "image": {
       "src": "/assets/img/shot-builder-94.webp",
       "alt": "7-Zip to EXE – CPC 7z SFX Builder main window with a source list and Build Now",
       "caption": "CPC 7z SFX Builder – folder or archive in, one self-extracting EXE out."
     },
-    "definition": "Converting 7-Zip to EXE means wrapping a folder or archive in a self-extracting executable; CPC 7z SFX Builder is a 7-Zip SFX GUI that does this without command-line scripts or hand-written config.txt files. It creates a single portable EXE and can add an optional installer wizard, post-unpack actions and built-in verification.",
+    "definition": "7-Zip to EXE means packing a folder or a 7z archive into one self-extracting executable, so the target PC needs no archiver to open it. CPC 7z SFX Builder does the work in a GUI: pick the source, set what should start after extraction, and build the EXE — no command line, no script, no hand-written configuration file.",
     "stepsTitle": "From folder or archive to EXE in three steps",
     "steps": [
       {
         "h": "Choose the source",
-        "p": "Select a folder or an archive (7z, zip, rar and other supported formats). The Builder reads it directly, without a separate packing script."
+        "p": "Point the Builder at a folder or an archive — 7z, zip, rar or another supported format. It reads the source directly; there is no separate packing step."
       },
       {
         "h": "Set the launch and installer options",
-        "p": "Pick the program to start, add command-line parameters or post-unpack actions, and enable installer mode if you need shortcuts, an uninstall entry or UAC."
+        "p": "Choose what runs after extraction, add parameters or post-unpack steps, and switch on installer mode if you need shortcuts, an uninstall entry or UAC."
       },
       {
         "h": "Build and verify the EXE",
-        "p": "Create the self-extracting EXE and run the built-in Verify tab; the finished package can be tested before you ship it."
+        "p": "Press Build, then check the result on the Verify tab: the tool tests the finished package before you ship it."
       }
     ],
     "tableTitle": "Manual 7zSD + config.txt vs CPC 7z SFX Builder",
@@ -44,6 +44,29 @@
       ["Repacking an existing SFX", "Manual extraction and rebuilding.", "Repack an existing self-extracting EXE with the Builder."]
     ],
     "tableNote": "The manual column describes the traditional 7zSD + config.txt workflow; exact steps depend on the 7-Zip extras package and the chosen SFX module.",
+    "faqTitle": "Questions about 7-Zip to EXE",
+    "faq": [
+      {
+        "q": "Is 7-Zip to EXE the same as a 7z SFX?",
+        "a": "Yes. A self-extracting EXE carries the archive and a small extractor; 7-Zip's own SFX module reads a configuration file to know what to do. The Builder writes that setup for you from graphical fields."
+      },
+      {
+        "q": "Does the target PC need 7-Zip installed?",
+        "a": "No. The extraction stub is part of the EXE, so it opens on a clean Windows machine with no archiver."
+      },
+      {
+        "q": "Can the EXE run a program after extracting?",
+        "a": "Yes. Set the program and its parameters, and the package starts it once unpacking finishes; post-unpack steps work the same way."
+      },
+      {
+        "q": "What is installer mode?",
+        "a": "An optional wizard around the self-extracting package: Start menu and desktop shortcuts, an uninstall entry and a UAC prompt. Without it the EXE simply extracts."
+      },
+      {
+        "q": "Can I edit an EXE that I built earlier?",
+        "a": "The Builder can repack an existing self-extracting EXE — useful when the payload changed but the settings should stay."
+      }
+    ],
     "ctaTitle": "Build a self-extracting EXE in minutes",
     "ctaText": "Try CPC 7z SFX Builder or see the full feature list.",
     "productLabel": "CPC 7z SFX Builder details",
@@ -52,31 +75,66 @@
   },
   "launcher": {
     "breadcrumb": "WinPE Launcher",
-    "title": "WinPE Launcher – USB Toolkit Menu | CPC Utils",
-    "metaDescription": "WinPE launcher: native Win64 EXE, no .NET, same INI profile in Windows and WinPE. USB toolkit launcher.",
+    "title": "WinPE Launcher – your toolkit on a USB drive | CPC Utils",
+    "metaDescription": "WinPE launcher for service toolkits: one native Win64 EXE, no .NET, no installer. The tool list you build in Windows opens the same in WinPE from a USB drive.",
     "h1": "WinPE launcher for USB toolkits",
     "image": {
       "src": "/assets/img/launcher-profiles-window.webp",
       "alt": "WinPE launcher – CPC MInst Launcher with the Profiles window and the active INI profile",
-      "caption": "One INI profile, the same on a USB drive, in Windows and in WinPE."
+      "caption": "A USB drive in the rescue environment: the same list, groups and shortcuts."
     },
-    "definition": "CPC MInst Launcher is a WinPE launcher for Windows toolkits: a native Win64 EXE with no .NET, no installer and zero dependencies. It keeps one INI profile, grouped tool list and Ctrl+Q quick search across Windows and WinPE.",
+    "definition": "WinPE boots without .NET or another runtime, so launchers that need one never open there. CPC MInst Launcher is a single native Win64 executable: set up the tool list in Windows, copy the folder to a USB drive, and the same list opens in WinPE with your groups, shortcuts and quick search.",
+    "stepsTitle": "From a Windows tool list to a WinPE USB drive",
+    "steps": [
+      {
+        "h": "Set up the list in Windows",
+        "p": "Add your tools to groups, arrange virtual folders and shortcuts, and choose the profile you want on the drive."
+      },
+      {
+        "h": "Copy the folder to the USB drive",
+        "p": "The executable, its settings and the profile live together; copy the folder, or unpack it next to the tools that are already on the drive."
+      },
+      {
+        "h": "Start it in WinPE",
+        "p": "Boot the rescue environment, open the Launcher from the drive, and the same list appears — no installer and no .NET needed."
+      }
+    ],
     "blockTitle": "Built for WinPE and USB toolkits",
     "blockItems": [
-      "WinPE does not ship with .NET or a runtime; the Launcher is a native 64-bit executable, so it starts directly from a WinPE image or a USB drive.",
-      "The same profile works in both environments: a tool list prepared in Windows opens unchanged in WinPE, with groups, virtual folders and shortcuts.",
-      "Nothing needs to be installed: put the EXE, its settings and the tools on the USB drive; the list travels with them."
+      "WinPE does not ship with .NET; the Launcher is a native 64-bit executable, so it starts from a PE image or a USB drive without any runtime.",
+      "A tool list prepared in Windows opens in WinPE as it is: groups, virtual folders and shortcuts stay where you put them.",
+      "Nothing to install: the EXE, its settings and the tools sit together on the USB drive, so the list travels with them.",
+      "Quick search (Ctrl+Q) and instant filtering (Ctrl+F) work the same way in both environments."
     ],
     "tableTitle": "Legacy USB / WinPE launchers vs CPC MInst Launcher",
     "tableHead": ["Aspect", "Legacy USB / WinPE launchers (e.g. MInstAll, PStart, ASuite)", "CPC MInst Launcher"],
     "tableRows": [
       ["Architecture & dependencies", "Legacy 32-bit builds", "Native Win64 EXE; no .NET or external runtime."],
       ["Development status", "Discontinued or rarely updated projects", "Active development (see Changelog)."],
-      ["Navigation & search", "Traditional menu list", "Grouped visual list, Ctrl+Q Beacon quick search and Ctrl+F instant filtering in one window."],
-      ["WinPE & compatibility", "WinPE support and profile format vary by tool", "Same INI profile in Windows and WinPE; reads and writes the MInstAll profile format."]
+      ["Navigation & search", "Traditional flat list", "Grouped tool list with Ctrl+Q quick search and Ctrl+F instant filtering in one window."],
+      ["WinPE & compatibility", "WinPE support and profile formats vary by tool", "Reads the MInstAll INI format you already have; the same file opens in Windows and WinPE."]
     ],
-    "tableNote": "PortableApps, SyMenu and LiberKey are packaged ecosystems built on their own package format or an external runtime (.NET). CPC MInst Launcher works directly with any existing EXE or folder and also runs in WinPE, where .NET-based launchers cannot start.",
+    "tableNote": "PortableApps, SyMenu and LiberKey wrap their tools in a package format or a runtime. CPC MInst Launcher starts any existing EXE or folder directly — and it still runs in WinPE, where .NET-based launchers cannot.",
     "tableDate": "Comparison as of December 2026.",
+    "faqTitle": "Questions about the WinPE launcher",
+    "faq": [
+      {
+        "q": "Does WinPE include .NET?",
+        "a": "No. WinPE ships with a minimal set of components and .NET is not among them; a launcher that needs the .NET runtime cannot start there."
+      },
+      {
+        "q": "Do I need a separate profile for WinPE?",
+        "a": "Only if you want one. A single profile works in both environments; per-item flags let you show or hide tools for WinPE or for 64-bit only."
+      },
+      {
+        "q": "Which WinPE versions does it support?",
+        "a": "64-bit (x64) Windows 10 and 11 based WinPE images — the Launcher is a native Win64 executable."
+      },
+      {
+        "q": "Can it run straight from the USB drive?",
+        "a": "Yes. Start the EXE from the drive; its settings and the profile stay next to it, so no installation step is involved."
+      }
+    ],
     "ctaTitle": "Take one tool list from Windows into WinPE",
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "CPC MInst Launcher details",
@@ -85,63 +143,111 @@
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",
-    "title": "Lightweight Windows Launcher (No .NET) | CPC Utils",
-    "metaDescription": "Lightweight Windows launcher and Flow Launcher, PowerToys Run, Biniware Run alternative: native Win64 EXE, no .NET, no installer.",
-    "h1": "Lightweight Windows launcher – a Flow Launcher and PowerToys Run alternative without .NET",
+    "title": "Flow Launcher and PowerToys Run alternative – no .NET | CPC Utils",
+    "metaDescription": "A Flow Launcher and PowerToys Run alternative: a lightweight Windows launcher with no .NET and no installer. Ctrl+Q quick search, Ctrl+F filter, runs in WinPE.",
+    "h1": "Flow Launcher and PowerToys Run alternative – a lightweight Windows launcher without .NET",
     "image": {
       "src": "/assets/img/launcher-search-profile.webp",
       "alt": "Lightweight Windows launcher – Ctrl+Q Beacon quick search in CPC MInst Launcher",
       "caption": "Ctrl+Q Beacon: quick search over the profile, the Start menu and the web."
     },
-    "definition": "CPC MInst Launcher is a lightweight Windows launcher and a Flow Launcher, PowerToys Run and Biniware Run alternative: one native Win64 EXE with no .NET, no installer and no background services. It combines a grouped visual tool list with the Ctrl+Q Beacon quick search and Ctrl+F instant filtering, using the same INI profile in Windows and WinPE.",
+    "definition": "Flow Launcher and PowerToys Run are good at what they do, but both bring .NET and an installation with them. CPC MInst Launcher goes for the same everyday job with one native Win64 executable: a grouped list of your programs, Ctrl+Q quick search and Ctrl+F filtering in a single window, with no runtime to load.",
     "blockTitle": "Why choose a native, lightweight launcher",
     "blockItems": [
-      "One native Win64 EXE: no .NET runtime, no installer and no background services.",
-      "A grouped visual list keeps rarely used tools visible; Ctrl+Q Beacon and Ctrl+F filter the same list.",
-      "The same INI profile and tool list travel on a USB drive from Windows into WinPE."
+      "No .NET runtime and no installer: the whole launcher is one executable you can drop into any folder.",
+      "A grouped list keeps rarely used tools in sight; Ctrl+Q Beacon and Ctrl+F narrow the same list as you type.",
+      "It runs where the .NET-based alternatives cannot: copy the folder and open it in WinPE as well.",
+      "12 interface languages, keyboard-first: Ctrl+Q brings up search from anywhere in the window."
     ],
-    "tableTitle": "Modern .NET launchers vs CPC MInst Launcher",
+    "tableTitle": "Flow Launcher, PowerToys Run and Biniware Run vs CPC MInst Launcher",
     "tableHead": ["Aspect", "Modern .NET launchers (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
     "tableRows": [
-      ["Runtime & installation", ".NET-based applications; PowerToys is installed and runs background services.", "Single native Win64 EXE; no .NET, no installer and no background services."],
-      ["Interface", "Search-bar focused (Flow Launcher, PowerToys Run) or floating menu (Biniware Run)", "Grouped visual list, Ctrl+Q Beacon quick search and Ctrl+F instant filtering in one window."],
-      ["Portability & WinPE", "Portable use varies; .NET-based launchers do not start in WinPE without .NET.", "One INI profile on a USB drive, the same in Windows and WinPE; runs where .NET is absent."],
-      ["What it is for", "Plugin ecosystems and system utilities (e.g. Flow Launcher plugins, PowerToys tools).", "Fast, clean launching of programs, folders and service tools; not a replacement for PowerToys' full toolkit or Flow Launcher's plugin ecosystem."]
+      ["Runtime & installation", ".NET apps; PowerToys needs an install and keeps background processes running.", "One native Win64 EXE, no .NET, no installer, no background services."],
+      ["Interface", "Search bar (Flow Launcher, PowerToys Run) or a floating popup (Biniware Run)", "Grouped tool list, Ctrl+Q quick search and Ctrl+F filtering in one window."],
+      ["Portability & WinPE", "Each tool is different; Flow Launcher and PowerToys Run need .NET, so WinPE is out.", "Runs from a folder on a USB drive; the same list opens in WinPE where .NET is absent."],
+      ["What it is for", "Plugin ecosystems and system utilities (Flow Launcher plugins, PowerToys tools).", "Launching programs, folders and service tools fast; it does not try to copy PowerToys' built-in tools or Flow Launcher's plugin library."]
     ],
-    "tableNote": "This comparison covers program launching only. CPC MInst Launcher does not replace PowerToys' system utilities (FancyZones, Color Picker and others) or Flow Launcher's plugin ecosystem.",
+    "tableNote": "This comparison is about launching programs. For screen zoning, a colour picker or plugins, keep PowerToys or Flow Launcher — CPC MInst Launcher does not replace those.",
     "tableDate": "Comparison as of December 2026.",
-    "ctaTitle": "Try a lightweight launcher without .NET",
-    "ctaText": "Explore the full feature list or download the portable EXE.",
+    "faqTitle": "Questions about the lightweight launcher",
+    "faq": [
+      {
+        "q": "Is it a Flow Launcher replacement?",
+        "a": "For starting programs, folders and tools, yes. If you depend on Flow Launcher's plugins or PowerToys' utilities, keep those; this launcher covers only the launching part."
+      },
+      {
+        "q": "Does it need .NET?",
+        "a": "No. It is a native Win64 executable; nothing else needs to be installed on the machine."
+      },
+      {
+        "q": "Is it portable?",
+        "a": "It is portable by design: the EXE and its settings live in one folder, so you can copy it to a USB drive."
+      },
+      {
+        "q": "Does it work in WinPE?",
+        "a": "Yes — that is one reason it is a native EXE: it starts where .NET-based launchers cannot."
+      },
+      {
+        "q": "Is it free?",
+        "a": "The free edition is fully usable. A lifetime PRO licence is optional; the pricing page lists what it adds."
+      }
+    ],
+    "ctaTitle": "Try the .NET-free launcher",
+    "ctaText": "See the feature list or download the free EXE.",
     "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download"
   },
   "portable": {
     "breadcrumb": "Portable Windows Launcher",
     "title": "Portable Windows Launcher – No Install, Runs From USB | CPC Utils",
-    "metaDescription": "Portable Windows launcher: one native Win64 EXE, no installer, no .NET. Settings live in ui.dat beside the exe; the same folder runs from a USB drive or a WinPE image.",
+    "metaDescription": "Portable Windows launcher that runs from its folder: one native Win64 EXE, no installer, no .NET. Opens from a USB drive, a network share or a WinPE image.",
     "h1": "Portable Windows launcher – one native EXE, no installation",
     "image": {
       "src": "/assets/img/launcher-main.webp",
       "alt": "Portable Windows launcher – CPC MInst Launcher window with a grouped tool list",
       "caption": "The whole folder travels: the executable, ui.dat and the INI profiles live together."
     },
-    "definition": "A portable Windows launcher is a program launcher that runs without installation: its executable, settings and tool list live in one folder, so the folder can be copied to a USB drive, a network share or a PE image and keeps working. CPC MInst Launcher is built that way: one native Win64 EXE with no .NET or runtime, settings in ui.dat beside the executable, and the same INI profile in Windows and WinPE.",
+    "definition": "A portable Windows launcher needs nothing from the system it runs on: no setup, no registry entries, no runtime. CPC MInst Launcher is built that way — the executable, its settings and the tool list sit in one folder, so a USB drive, a network share or a rescue image carries the whole thing with it.",
     "blockTitle": "What makes a Windows launcher truly portable",
     "blockItems": [
-      "No installation and no runtime: a single native Win64 EXE of about 1.3 MB; there is no .NET, no Visual C++ redistributable and no setup to run.",
+      "No installation, no runtime: a single native Win64 EXE of about 1.3 MB — no .NET, no Visual C++ redistributable, no setup.",
       "Settings next to the executable: ui.dat (window, language, launch behavior) and the INI profiles live in the same folder; on read-only media the launcher falls back to %TEMP%\\MInst\\.",
-      "The whole folder travels: copy it to another drive, a USB stick, a network share or a WinPE image; the tool list, groups and shortcuts open unchanged."
+      "Move the folder freely: another PC, a USB stick, a mapped network drive or a WinPE image — groups and shortcuts stay as arranged.",
+      "No registry writes: nothing is left behind on a machine after you unplug the drive."
     ],
     "tableTitle": "Installed launchers vs CPC MInst Launcher (portable use)",
     "tableHead": ["Aspect", "Typical launchers (Flow Launcher, PowerToys Run, Biniware Run)", "CPC MInst Launcher"],
     "tableRows": [
       ["Installation", "Installer-driven (PowerToys, Flow Launcher) or .NET-based; portable use varies by launcher.", "Unpack the folder and run the EXE: no installer, no .NET, nothing to set up."],
       ["Where the settings live", "In the installed user's profile or application data (launcher-dependent).", "In ui.dat and the INI profiles next to the executable, so they travel with the folder."],
-      ["USB, network share and WinPE", "Portable use varies; .NET-based launchers do not start in WinPE without .NET.", "Runs from a USB drive, a network share or a WinPE image; on read-only media settings fall back to %TEMP%\\MInst\\."],
-      ["Profile compatibility", "Own profile format.", "Reads and writes the MInstAll .ini profile format, so an existing collection opens as it is."]
+      ["USB, network share and WinPE", "Varies by tool; .NET-based launchers cannot start in WinPE.", "Runs from a USB drive, a network share or a WinPE image; on read-only media settings go to %TEMP%\\MInst\\."],
+      ["Profile compatibility", "Own profile format.", "Keeps the MInstAll .ini format: copy an old profile in and it works straight away."]
     ],
-    "tableNote": "Portable use depends on the launcher; the comparison describes the default desktop setup. CPC MInst Launcher is a launcher, not an installer: it does not install programs and does not replace PowerToys' system utilities or Flow Launcher's plugin ecosystem.",
+    "tableNote": "The comparison assumes a standard desktop install; portable behaviour depends on the launcher. CPC MInst Launcher only launches what is already on the disk — it does not install programs.",
     "tableDate": "Comparison as of December 2026.",
+    "faqTitle": "Questions about the portable launcher",
+    "faq": [
+      {
+        "q": "What makes a launcher portable?",
+        "a": "It runs without installation and keeps its settings and tool list next to the executable, so the whole folder can be copied anywhere."
+      },
+      {
+        "q": "Can I use it from a read-only USB drive or CD?",
+        "a": "Yes. When the media cannot be written, the launcher stores its temporary settings in %TEMP%\\MInst\\ instead."
+      },
+      {
+        "q": "Does it write to the Windows registry?",
+        "a": "No. Settings live in ui.dat and the INI profiles in the program folder."
+      },
+      {
+        "q": "Can I move my existing MInstAll profile?",
+        "a": "Yes — the MInstAll .ini format is read and written directly, so an old collection opens without rebuilding."
+      },
+      {
+        "q": "Does it work from a network share?",
+        "a": "Yes; run the EXE from the share and the settings stay beside it in the same folder."
+      }
+    ],
     "ctaTitle": "Try a portable Windows launcher without installation",
     "ctaText": "Explore the full feature list or download the portable EXE.",
     "productLabel": "CPC MInst Launcher details",

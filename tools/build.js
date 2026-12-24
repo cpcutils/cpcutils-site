@@ -583,6 +583,10 @@ function guidePage(id) {
   const fig = g.image ? `<section class="section"><div class="wrap">
       <figure class="guide-fig"><img src="${esc(g.image.src)}" alt="${esc(g.image.alt)}">${g.image.caption ? `<figcaption>${esc(g.image.caption)}</figcaption>` : ''}</figure>
     </div></section>` : '';
+  const faqBlock = g.faq ? `<section class="section" id="faq"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(g.faqTitle || 'FAQ')}</h2></div>
+      <div class="faq">${g.faq.map((f, i) => `<details class="faq-item reveal"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>
+    </div></section>` : '';
   return page({
     title: g.title,
     description: g.metaDescription,
@@ -598,6 +602,7 @@ function guidePage(id) {
         <p class="hint" style="margin-top:14px">${esc(g.tableNote)}</p>
         ${g.tableDate ? `<p class="table-date">${esc(g.tableDate)}</p>` : ''}
       </div></section>
+      ${faqBlock}
       <section class="cta-band"><div class="wrap cta-inner">
         <h2>${esc(g.ctaTitle)}</h2><p>${esc(g.ctaText)}</p>
         <div class="cta-actions">
