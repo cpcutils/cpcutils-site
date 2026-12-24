@@ -44,6 +44,17 @@
       ["Repacking an existing SFX", "Manual extraction and rebuilding.", "Repack an existing self-extracting EXE with the Builder."]
     ],
     "tableNote": "The manual column describes the traditional 7zSD + config.txt workflow; exact steps depend on the 7-Zip extras package and the chosen SFX module.",
+    "promo": {
+      "title": "Why hand over one EXE instead of an archive",
+      "lead": "A self-extracting package explains itself: the client double-clicks, and the files are there – no archiver, no instructions, no support call.",
+      "items": [
+        {"h": "One file to deliver", "p": "The EXE carries the archive and the extractor; nothing else needs to be sent or explained."},
+        {"h": "Looks like a real installer", "p": "Installer mode adds a wizard, Start menu shortcuts, an uninstall entry and a UAC prompt when you need them."},
+        {"h": "Checked before shipping", "p": "The Verify tab inspects the finished package – configuration, content and integrity – and reports what it finds."},
+        {"h": "Runs on a clean PC", "p": "The target machine needs no 7-Zip and no runtime; the extraction stub travels inside the executable."},
+        {"h": "Fits your workflow", "p": "Start from a folder or an archive, or repack an existing self-extracting EXE when the payload changes."}
+      ]
+    },
     "faqTitle": "Questions about 7-Zip to EXE",
     "faq": [
       {
@@ -116,6 +127,17 @@
     ],
     "tableNote": "PortableApps, SyMenu and LiberKey wrap their tools in a package format or a runtime. CPC MInst Launcher starts any existing EXE or folder directly — and it still runs in WinPE, where .NET-based launchers cannot.",
     "tableDate": "Comparison as of December 2026.",
+    "promo": {
+      "title": "Why a native launcher matters in WinPE",
+      "lead": "In a rescue environment every dependency counts. This launcher asks the machine for nothing.",
+      "items": [
+        {"h": "Zero footprint on the bench", "p": "Nothing is installed and nothing touches the registry: unplug the drive and the machine is as it was."},
+        {"h": "One list, two worlds", "p": "The same tool list, groups and shortcuts you set up in Windows are waiting in WinPE."},
+        {"h": "Ready in seconds", "p": "Copy the folder to the USB drive and start – there is no setup step to repeat on each machine."},
+        {"h": "Finds things fast", "p": "Ctrl+Q quick search and Ctrl+F filtering narrow a hundred tools down in a couple of keystrokes."},
+        {"h": "Safe to edit", "p": "An accidental edit is hard to lose: the last ten profile versions are kept as timestamped backups."}
+      ]
+    },
     "faqTitle": "Questions about the WinPE launcher",
     "faq": [
       {
@@ -169,6 +191,17 @@
     ],
     "tableNote": "This comparison is about launching programs. For screen zoning, a colour picker or plugins, keep PowerToys or Flow Launcher — CPC MInst Launcher does not replace those.",
     "tableDate": "Comparison as of December 2026.",
+    "promo": {
+      "title": "What you gain by dropping .NET",
+      "lead": "The usual launchers carry a runtime, an installer and background services. This one is just an executable.",
+      "items": [
+        {"h": "Starts at once", "p": "No runtime to load and no service to wait for: the window opens as fast as you expect from a native EXE."},
+        {"h": "Leaves nothing behind", "p": "Copy it, run it, delete it – the machine keeps no .NET runtime, no service and no registry entries."},
+        {"h": "One window, everything inside", "p": "Grouped tool list, Ctrl+Q quick search and Ctrl+F filtering – no switching between a search bar and a list."},
+        {"h": "Works on a rescue drive too", "p": "The same folder opens in WinPE, where an installed .NET launcher cannot even start."},
+        {"h": "Keyboard-first", "p": "Ctrl+Q from anywhere, Ctrl+F to narrow, Backspace to correct – the mouse stays optional."}
+      ]
+    },
     "faqTitle": "Questions about the lightweight launcher",
     "faq": [
       {
@@ -225,6 +258,17 @@
     ],
     "tableNote": "The comparison assumes a standard desktop install; portable behaviour depends on the launcher. CPC MInst Launcher only launches what is already on the disk — it does not install programs.",
     "tableDate": "Comparison as of December 2026.",
+    "promo": {
+      "title": "Why a portable launcher is worth it",
+      "lead": "Carry your tools and their list on the same drive: no installation, no admin rights, no leftovers.",
+      "items": [
+        {"h": "Plug in, open, go", "p": "The folder is the installation: the executable, the settings and the tool list already fit together."},
+        {"h": "No admin rights, no registry", "p": "Run it on a locked-down machine without asking anyone for permission or leaving a trace."},
+        {"h": "Read-only media welcome", "p": "CD/DVD or a locked USB stick: when the folder cannot be written, settings fall back to %TEMP%\\MInst\\."},
+        {"h": "Same list everywhere", "p": "Groups, virtual folders and shortcuts stay as you arranged them on every PC you plug into."},
+        {"h": "Your old profile still works", "p": "Point it at an existing collection: no conversion step, no rebuilding."}
+      ]
+    },
     "faqTitle": "Questions about the portable launcher",
     "faq": [
       {

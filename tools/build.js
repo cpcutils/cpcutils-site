@@ -583,6 +583,10 @@ function guidePage(id) {
   const fig = g.image ? `<section class="section"><div class="wrap">
       <figure class="guide-fig"><img src="${esc(g.image.src)}" alt="${esc(g.image.alt)}">${g.image.caption ? `<figcaption>${esc(g.image.caption)}</figcaption>` : ''}</figure>
     </div></section>` : '';
+  const promoBlock = g.promo ? `<section class="section section-alt"><div class="wrap">
+      <div class="section-head"><h2 class="reveal">${esc(g.promo.title)}</h2>${g.promo.lead ? `<p class="section-sub reveal">${esc(g.promo.lead)}</p>` : ''}</div>
+      <div class="prose-grid">${g.promo.items.map(x => `<article class="card prose-card reveal"><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p></article>`).join('')}</div>
+    </div></section>` : '';
   const faqBlock = g.faq ? `<section class="section" id="faq"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(g.faqTitle || 'FAQ')}</h2></div>
       <div class="faq">${g.faq.map((f, i) => `<details class="faq-item reveal"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</div>
@@ -602,6 +606,7 @@ function guidePage(id) {
         <p class="hint" style="margin-top:14px">${esc(g.tableNote)}</p>
         ${g.tableDate ? `<p class="table-date">${esc(g.tableDate)}</p>` : ''}
       </div></section>
+      ${promoBlock}
       ${faqBlock}
       <section class="cta-band"><div class="wrap cta-inner">
         <h2>${esc(g.ctaTitle)}</h2><p>${esc(g.ctaText)}</p>
