@@ -5,7 +5,8 @@
       ["7-Zip to EXE", "7zip-to-exe"],
       ["WinPE Launcher", "winpe-launcher"],
       ["Lightweight Launcher", "lightweight-windows-launcher"],
-      ["Portable Launcher", "portable-windows-launcher"]
+      ["Portable Launcher", "portable-windows-launcher"],
+      ["Windows Launcher", "windows-launcher"]
     ]
   },
   "builder": {
@@ -81,7 +82,7 @@
     "ctaText": "Próbálja ki a CPC MInst Launchert, vagy nézze meg a teljes funkciólistát.",
     "productLabel": "CPC MInst Launcher részletei",
     "downloadLabel": "Ingyenes letöltés",
-    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-launcher\">WinPE Launcher útmutatót</a>, a <a href=\"/lightweight-windows-launcher\">Lightweight Windows Launcher útmutatót</a> vagy a <a href=\"/portable-windows-launcher\">Portable Windows Launcher útmutatót</a>."
+    "productLinkHtml": "Lépésről lépésre? Olvassa el a <a href=\"/winpe-launcher\">WinPE Launcher útmutatót</a>, a <a href=\"/lightweight-windows-launcher\">Lightweight Windows Launcher útmutatót</a>, a <a href=\"/portable-windows-launcher\">Portable Windows Launcher útmutatót</a> vagy a <a href=\"/windows-launcher\">Windows Launcher útmutatót</a>."
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",

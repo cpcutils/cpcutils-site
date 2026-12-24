@@ -585,6 +585,9 @@ function guidePage(id) {
       <figure class="guide-fig"><img src="${esc(g.image.src)}" alt="${esc(g.image.alt)}">${g.image.caption ? `<figcaption>${esc(g.image.caption)}</figcaption>` : ''}</figure>
     </div></section>` : '';
   const gallery = g.gallery ? `<section class="section"><div class="wrap">${g.gallery.map(x => `<figure class="guide-fig"><img src="${esc(x.src)}" alt="${esc(x.alt)}">${x.caption ? `<figcaption>${esc(x.caption)}</figcaption>` : ''}</figure>`).join('')}</div></section>` : '';
+  const midFig = g.midImage ? `<section class="section"><div class="wrap">
+      <figure class="guide-fig"><img src="${esc(g.midImage.src)}" alt="${esc(g.midImage.alt)}">${g.midImage.caption ? `<figcaption>${esc(g.midImage.caption)}</figcaption>` : ''}</figure>
+    </div></section>` : '';
   const promoBlock = g.promo ? `<section class="section section-alt"><div class="wrap">
       <div class="section-head"><h2 class="reveal">${esc(g.promo.title)}</h2>${g.promo.lead ? `<p class="section-sub reveal">${esc(g.promo.lead)}</p>` : ''}</div>
       <div class="prose-grid">${g.promo.items.map(x => `<article class="card prose-card reveal"><h3>${esc(x.h)}</h3><p>${esc(x.p)}</p></article>`).join('')}</div>
@@ -609,6 +612,7 @@ function guidePage(id) {
         <p class="hint" style="margin-top:14px">${esc(g.tableNote)}</p>
         ${g.tableDate ? `<p class="table-date">${esc(g.tableDate)}</p>` : ''}
       </div></section>
+      ${midFig}
       ${promoBlock}
       ${faqBlock}
       <section class="cta-band"><div class="wrap cta-inner">
@@ -742,7 +746,7 @@ function localizePage(html, f, explicitPaths) {
     html = html.replace(`<link rel="canonical" href="${SITE}${enPath}">`, `<link rel="canonical" href="${SITE}${huPath}">`);
     html = html.replace(/href="(\/(?!\/)[^"]*)"/g, (m, pth) => {
       if (pth.startsWith('/hu/') || pth === '/hu') return m;
-      if (['/7zip-to-exe', '/winpe-launcher', '/lightweight-windows-launcher', '/portable-windows-launcher'].includes(pth)) return m; // 2026-12-24: HU oldalak a 4 EN guide-ra mutatnak
+      if (['/7zip-to-exe', '/winpe-launcher', '/lightweight-windows-launcher', '/portable-windows-launcher', '/windows-launcher'].includes(pth)) return m; // 2026-12-24: HU oldalak a 4 EN guide-ra mutatnak
       if (pth.startsWith('/assets/') || pth.startsWith('/legal') || pth.startsWith('/docs/assets/') || pth.startsWith('/docs/launcher/assets/')) return m;
       const out = pth === '/' ? '/hu/' : ('/hu' + pth);
       return 'href="' + out + '"';
