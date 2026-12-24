@@ -307,7 +307,7 @@ function productNode(p, c) {
     data.discussionUrl = p.github + '/issues';
   }
   const shot = (c.gallery && c.gallery.items && c.gallery.items[0] && c.gallery.items[0].img) || (c.heroShot && c.heroShot.img);
-  if (shot) data.screenshot = SITE + '/assets/img/' + shot;
+  if (shot) { data.screenshot = SITE + '/assets/img/' + shot; data.image = data.screenshot; }
   const rel = latestRelease(p.id);
   if (rel) { data.softwareVersion = rel.version; data.fileSize = rel.size + ' bytes'; data.datePublished = rel.date; }
   return data;
