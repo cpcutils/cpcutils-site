@@ -44,7 +44,9 @@
     "learnMore": "Learn more",
     "download": "Free Download",
     "soon": "Coming soon",
-    "talk": "Get in touch"
+    "talk": "Get in touch",
+    "installer": "Installer (.exe)",
+    "portable": "Portable (.exe)"
   },
   "portable": {
     "h2": "Why portable still matters",

@@ -44,7 +44,9 @@
     "learnMore": "További információ",
     "download": "Ingyenes letöltés",
     "soon": "Hamarosan",
-    "talk": "Kapcsolatfelvétel"
+    "talk": "Kapcsolatfelvétel",
+    "installer": "Telepítő (.exe)",
+    "portable": "Hordozható (.exe)"
   },
   "portable": {
     "h2": "Miért számít még mindig a hordozhatóság",

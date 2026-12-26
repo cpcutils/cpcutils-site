@@ -200,6 +200,9 @@ a:hover{color:var(--accent-text)}
 
 /* download */
 .download-card{max-width:760px}
+.dl-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.dl-actions .btn{flex:0 1 auto}
+@media (max-width:520px){.dl-actions .btn{width:100%}}
 .dl-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
 .dl-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:0 0 24px}
 .dl-meta div{background:var(--input);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 14px}

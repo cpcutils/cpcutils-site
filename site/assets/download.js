@@ -1,10 +1,11 @@
 // download.js - a Worker manifestből élő verzió/méret/SHA + letöltés link, kártyánként (data-api)
+// 2026-12-26: két letöltés — installer (setup_url, primary) és portable (download_url, ghost).
 (function () {
   'use strict';
   var HU_LANG = document.documentElement.lang === 'hu';
 
   function fmtSize(b) {
-    if (!b) return '—';
+    if (!b) return '';
     var mb = b / 1048576;
     return (mb >= 1 ? mb.toFixed(1) + ' MB' : Math.round(b / 1024) + ' KB');
   }
@@ -14,22 +15,41 @@
     return JSON.parse(decodeURIComponent(escape(atob(p))));
   }
   function setText(card, sel, v) { var el = card.querySelector(sel); if (el) el.textContent = v; }
+  function setLabel(btn, base, size) {
+    var txt = base + (size ? ' · ' + size : '');
+    var s = btn.querySelector('span');
+    if (s) s.textContent = txt; else btn.textContent = txt;
+  }
 
   Array.prototype.forEach.call(document.querySelectorAll('.download-card[data-api]'), function (card) {
     var api = card.getAttribute('data-api');
     if (!api) return;
+    var btnInst = card.querySelector('.dl-btn-installer');
+    var btnPort = card.querySelector('.dl-btn-portable');
     fetch(api, { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (j) {
         var m = decodeJwt(j.token);
-        setText(card, '.dl-version', m.version || '—');
-        setText(card, '.dl-date', m.released || '—');
-        /* 2026-12-20: a letöltés mindig a teljes kiadott csomag (download_url), az exe_url csak az automatikus frissítésé */
+        setText(card, '.dl-version', m.version || '-');
+        setText(card, '.dl-date', m.released || '-');
+        /* a meta a portable (teljes kiadott) csomagé */
         setText(card, '.dl-size', fmtSize(m.size || m.exe_size));
         setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
-        var btn = card.querySelector('.dl-btn');
+
         var url = m.download_url || m.exe_url;
-        if (btn && url) { btn.href = url; btn.textContent = (HU_LANG ? 'Letöltés ' : 'Download ') + m.version; }
+        if (btnPort && url) {
+          btnPort.href = url;
+          setLabel(btnPort, HU_LANG ? 'Hordozható (.exe)' : 'Portable (.exe)', fmtSize(m.size));
+        }
+        if (btnInst) {
+          if (m.setup_url) {
+            btnInst.href = m.setup_url;
+            setLabel(btnInst, HU_LANG ? 'Telepítő (.exe)' : 'Installer (.exe)', fmtSize(m.setup_size));
+            btnInst.style.display = '';
+          } else {
+            btnInst.style.display = 'none';
+          }
+        }
         if (card.getAttribute('data-product') === 'sfx-builder') {
           var badge = document.getElementById('version-badge');
           var badgeText = document.getElementById('version-text');
@@ -38,8 +58,8 @@
       })
       .catch(function () {
         setText(card, '.dl-version', 'unavailable');
-        var btn = card.querySelector('.dl-btn');
-        if (btn) { btn.removeAttribute('href'); btn.textContent = (HU_LANG ? 'A frissítő szerver nem érhető el' : 'Update server unreachable'); }
+        if (btnInst) btnInst.style.display = 'none';
+        if (btnPort) { btnPort.removeAttribute('href'); setLabel(btnPort, HU_LANG ? 'A frissítő szerver nem érhető el' : 'Update server unreachable', ''); }
       });
   });
 })();

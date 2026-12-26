@@ -645,7 +645,10 @@ const download = page({
         <div><dt>Size</dt><dd class="dl-size">${fmtSize((latestRelease(p.id) || {}).size)}</dd></div>
         <div><dt>SHA-256</dt><dd class="dl-sha mono">${esc(((latestRelease(p.id) || {}).sha || '—').slice(0, 20))}…</dd></div>
       </dl>
-      <a class="btn btn-primary btn-lg dl-btn" href="#" rel="noopener">${icon('download', 18)} ${esc(copy.productCard.download)}</a>
+      <div class="dl-actions">
+        <a class="btn btn-primary btn-lg dl-btn dl-btn-installer" href="#" rel="noopener" style="display:none">${icon('download', 18)} <span>${esc(copy.productCard.installer || 'Installer (.exe)')}</span></a>
+        <a class="btn btn-ghost btn-lg dl-btn dl-btn-portable" href="#" rel="noopener">${icon('download', 18)} <span>${esc(copy.productCard.portable || 'Portable (.exe)')}</span></a>
+      </div>
       <p class="hint">No account, no email. Digitally signed — details below.</p>
       ${p.github && copy.github ? `<p class="dl-gh"><a href="${p.github}/releases" target="_blank" rel="noopener">${esc(copy.github.downloadAlso)}</a></p>` : ''}
     </article>` : `
