@@ -24,6 +24,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('.download-card[data-api]'), function (card) {
     var api = card.getAttribute('data-api');
     if (!api) return;
+    var dlBase = api.replace(/\/v1\/latest\/.*$/, '/v1/dl/');
     var btnInst = card.querySelector('.dl-btn-installer');
     var btnPort = card.querySelector('.dl-btn-portable');
     fetch(api, { cache: 'no-store' })
@@ -38,12 +39,13 @@
 
         var url = m.download_url || m.exe_url;
         if (btnPort && url) {
-          btnPort.href = url;
+          /* 2026-12-26: a gomb a szamlalo vegpontra mutat (/v1/dl/<product>/portable -> 302 a fajlra) */
+          btnPort.href = dlBase + 'portable';
           setLabel(btnPort, HU_LANG ? 'Hordozható (.exe)' : 'Portable (.exe)', fmtSize(m.size));
         }
         if (btnInst) {
           if (m.setup_url) {
-            btnInst.href = m.setup_url;
+            btnInst.href = dlBase + 'setup';
             setLabel(btnInst, HU_LANG ? 'Telepítő (.exe)' : 'Installer (.exe)', fmtSize(m.setup_size));
             btnInst.style.display = '';
           } else {
