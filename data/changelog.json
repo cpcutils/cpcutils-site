@@ -1,10 +1,17 @@
 {
-  "generated": "2026-12-26 09:22:39",
+  "generated": "2026-12-27 14:38:30",
   "products": [
     {
       "id": "sfx-builder",
       "name": "CPC 7z SFX Builder",
       "releases": [
+        {
+          "date": "2026-12-27",
+          "version": "1.0.8.58",
+          "build": 858,
+          "size": 2791536,
+          "sha": "b89ddd61f24a6df40850f70344904996852cee8e340452241d40c707ceeffad8"
+        },
         {
           "date": "2026-12-26",
           "version": "1.0.8.55",
