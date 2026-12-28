@@ -25,7 +25,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('.download-card[data-api]'), function (card) {
     var api = card.getAttribute('data-api');
     if (!api) return;
-    var dlBase = api.replace(/\/v1\/latest\//, '/v1/dl/');
+    var dlBase = api.replace(/\/v1\/latest\//, '/v1/dl/') + '/';
     var btnInst = card.querySelector('.dl-btn-installer');
     var btnPort = card.querySelector('.dl-btn-portable');
     fetch(api, { cache: 'no-store' })
