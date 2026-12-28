@@ -46,7 +46,7 @@
     "soon": "Hamarosan",
     "talk": "Kapcsolatfelvétel",
     "installer": "Telepítő (.exe)",
-    "portable": "Hordozható (.exe)"
+    "portable": "Hordozható (.zip)"
   },
   "portable": {
     "h2": "Miért számít még mindig a hordozhatóság",

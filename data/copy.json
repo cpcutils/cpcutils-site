@@ -46,7 +46,7 @@
     "soon": "Coming soon",
     "talk": "Get in touch",
     "installer": "Installer (.exe)",
-    "portable": "Portable (.exe)"
+    "portable": "Portable (.zip)"
   },
   "portable": {
     "h2": "Why portable still matters",

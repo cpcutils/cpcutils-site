@@ -1,5 +1,6 @@
 // download.js - a Worker manifestből élő verzió/méret/SHA + letöltés link, kártyánként (data-api)
 // 2026-12-26: két letöltés — installer (setup_url, primary) és portable (download_url, ghost).
+// 2026-12-28: a portable ZIP lett: zip_url -> /v1/dl/<product>/zip (a download_url marad az auto-updaternek).
 (function () {
   'use strict';
   var HU_LANG = document.documentElement.lang === 'hu';
@@ -38,10 +39,15 @@
         setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
 
         var url = m.download_url || m.exe_url;
-        if (btnPort && url) {
-          /* 2026-12-26: a gomb a szamlalo vegpontra mutat (/v1/dl/<product>/portable -> 302 a fajlra) */
-          btnPort.href = dlBase + 'portable';
-          setLabel(btnPort, HU_LANG ? 'Hordozható (.exe)' : 'Portable (.exe)', fmtSize(m.size));
+        if (btnPort) {
+          if (m.zip_url) {
+            btnPort.href = dlBase + 'zip';
+            setLabel(btnPort, HU_LANG ? 'Hordozható (.zip)' : 'Portable (.zip)', fmtSize(m.zip_size));
+          } else if (url) {
+            /* 2026-12-26: a gomb a szamlalo vegpontra mutat (/v1/dl/<product>/portable -> 302 a fajlra) */
+            btnPort.href = dlBase + 'portable';
+            setLabel(btnPort, HU_LANG ? 'Hordozható (.exe)' : 'Portable (.exe)', fmtSize(m.size));
+          }
         }
         if (btnInst) {
           if (m.setup_url) {
