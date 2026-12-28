@@ -25,7 +25,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('.download-card[data-api]'), function (card) {
     var api = card.getAttribute('data-api');
     if (!api) return;
-    var dlBase = api.replace(/\/v1\/latest\/.*$/, '/v1/dl/');
+    var dlBase = api.replace(/\/v1\/latest\//, '/v1/dl/');
     var btnInst = card.querySelector('.dl-btn-installer');
     var btnPort = card.querySelector('.dl-btn-portable');
     fetch(api, { cache: 'no-store' })
@@ -34,9 +34,9 @@
         var m = decodeJwt(j.token);
         setText(card, '.dl-version', m.version || '-');
         setText(card, '.dl-date', m.released || '-');
-        /* a meta a portable (teljes kiadott) csomagé */
-        setText(card, '.dl-size', fmtSize(m.size || m.exe_size));
-        setText(card, '.dl-sha', m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
+        /* a meta a portable (teljes kiadott) csomagé; 2026-12-28: ha van zip, az a portable */
+        setText(card, '.dl-size', fmtSize(m.zip_size || m.size || m.exe_size));
+        setText(card, '.dl-sha', m.zip_sha256 || m.sha256 || m.exe_sha256 || (HU_LANG ? 'a csomagban látható' : 'shown in the package'));
 
         var url = m.download_url || m.exe_url;
         if (btnPort) {
