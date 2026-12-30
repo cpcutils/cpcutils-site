@@ -1036,6 +1036,66 @@ write('antivirus-flags-sfx-exe.html', page({
   </div></section>`
 }));
 
+// ---------- Cikk: config.txt - 7-Zip SFX stub parameters (2026-12-30) ----------
+write('7zip-sfx-config-txt.html', page({
+  title: 'config.txt: 7-Zip SFX stub parameters, explained — CPC Utils',
+  description: 'The stock 7zS/7zSD config.txt keys, the traps (BOM, end marker, no config), and what the Modified 7zSD module adds on top.',
+  canonical: SITE + '/7zip-sfx-config-txt',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>config.txt: 7-Zip SFX stub parameters, explained</h1>
+    <p class="lead">Three files and one copy command — and a text file that decides what the package does.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The three pieces</h2></div>
+    <pre class="codeblock"><code>copy /b 7zSD.sfx + config.txt + archive.7z package.exe</code></pre>
+    <ul class="ticks">
+      <li>the stub (<code>7zS.sfx</code> or <code>7zSD.sfx</code>)</li>
+      <li>the config (<code>config.txt</code>, optional)</li>
+      <li>the archive</li>
+    </ul>
+    <p class="prose-body">The order is the command: stub, then config, then archive. Swap any two and the package won't start.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The config file</h2></div>
+    <p class="prose-body">Plain UTF-8 text, starting with <code>;!@Install@!UTF-8!</code> and ending with <code>;!@InstallEnd@!</code>:</p>
+    <pre class="codeblock"><code>;!@Install@!UTF-8!
+Title="My Setup"
+BeginPrompt="Install MyApp?"
+Progress="yes"
+RunProgram="setup.exe"
+;!@InstallEnd@!</code></pre>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The keys that matter</h2></div>
+    <p class="prose-body">The stock stub reads seven keys:</p>
+    <ul class="ticks">
+      <li><strong>Title</strong> — the caption of the dialog.</li>
+      <li><strong>BeginPrompt</strong> — the question shown before extraction. Leave it out and the package just starts.</li>
+      <li><strong>Progress</strong> — <code>yes</code> / <code>no</code>: show a progress bar during extraction.</li>
+      <li><strong>RunProgram</strong> — what runs after extraction. <code>%%T</code> is the temp folder the files were extracted to.</li>
+      <li><strong>Directory</strong> — a subfolder prefix for <code>RunProgram</code> / <code>ExecuteFile</code> inside the extracted folder; the files themselves always extract to the temp folder.</li>
+      <li><strong>ExecuteFile</strong> / <strong>ExecuteParameters</strong> — run a file with parameters (the simple form of RunProgram).</li>
+    </ul>
+    <p class="prose-body">The Modified 7zSD module (a third-party build, not the LZMA SDK one) adds keys like <code>GUIMode</code>, <code>ExtractDialogText</code>, <code>ExtractTitle</code>, <code>ExtractCancelText</code> and <code>InstallPath</code> (a fixed target folder). Those do nothing in the stock stub — check which module your package is built on.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The traps</h2></div>
+    <ul class="ticks">
+      <li><strong>BOM.</strong> If your editor saves the file as UTF-8 with a BOM, the first line is no longer <code>;!@Install@!UTF-8!</code> and the stub won't read the config. Save without BOM.</li>
+      <li><strong>Missing end marker.</strong> The last line must be <code>;!@InstallEnd@!</code>.</li>
+      <li><strong>No config at all.</strong> With the installer stubs (<code>7zS.sfx</code> / <code>7zSD.sfx</code>) the package extracts and then tries to run <code>setup.exe</code> by default — and errors if the archive doesn't contain one. Only the plain extractor stub (<code>7z.sfx</code>) works with no config and no program.</li>
+      <li><code>%%T</code> is the temp folder, not the current directory.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/builder-preinstall.webp" alt="CPC 7z SFX Builder — Run page: program to run, parameters, extraction folder, pre-install files"><figcaption>CPC 7z SFX Builder, Run page — the config fields from the GUI.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why use a GUI instead</h2></div>
+    <p class="prose-body">Hand-writing <code>config.txt</code> works, but every rebuild is a new chance for a typo in a key name. CPC 7z SFX Builder sets the same fields from a GUI — title, prompt, run program, extraction folder, progress — and builds the package in one step with its own built-in stub instead of the stock <code>7zSD.sfx</code>. The Verify tab checks the finished package before you ship it.</p>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1281,7 +1341,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
