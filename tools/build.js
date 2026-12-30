@@ -820,6 +820,61 @@ writeGuide('launcher');
 writeGuide('lightweight');
 writeGuide('portable');
 writeGuide('windows');
+
+// ---------- Cikk: Ten minutes to a WinPE launcher (2026-12-30) ----------
+write('winpe-launcher-ten-minutes.html', page({
+  title: 'Ten minutes to a WinPE launcher — CPC Utils',
+  description: 'WinPE launcher setup for the bench: group the tools you carry, start any of them with one click in WinPE — with a winpeshl.ini example.',
+  canonical: SITE + '/winpe-launcher-ten-minutes',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Ten minutes to a WinPE launcher</h1>
+    <p class="lead">A bench tech's notes: the tools you carry, grouped, one click away — in WinPE and on Windows.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <p class="prose-body">The stick in my pocket has fourteen years of other people's machines on it. MemTest86, a couple of imaging tools, five different flash utilities, the Windows ISOs, and a folder called "new" that hasn't been new since 2019.</p>
+    <p class="prose-body">The tools were never the problem. The problem is remembering where the hell CrystalDiskInfo is when a machine lands on the bench with a blue screen and the customer is standing at the counter. And in WinPE it's worse: there's no Start menu to search, no pinned taskbar, nothing. You get <code>X:\\Windows\\System32</code> and your memory.</p>
+    <p class="prose-body">This is where a launcher earns its place on the stick. Not a Start menu replacement — a bench tool. CPC MInst Launcher shows the tools you actually carry as a grouped list, starts any of them with one click, and keeps the whole thing in a profile file that travels with the stick. You build the list once. New stick, same list.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What goes on the stick</h2></div>
+    <p class="prose-body">The launcher doesn't install anything and doesn't write to the registry. It starts what's on the stick and remembers how you organised it. The profile is a file — copy it to a new USB drive along with the launcher and the groups are already there: Diagnostics, Imaging, Install, Vendor tools, whatever you actually use.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/launcher-groups.webp" alt="CPC MInst Launcher window with the tools grouped"><figcaption>The launcher window: the tools you carry, grouped.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The ten-minute setup</h2></div>
+    <ol class="article-list">
+      <li><strong>Drop the launcher on the stick.</strong> One executable. No installer, no runtime, no .NET.</li>
+      <li><strong>Make your groups.</strong> The group manager takes folders and files. The list header has a filter, so typing "cry" narrows it to CrystalDiskInfo before you've finished the word.</li>
+      <li><strong>Make the profile.</strong> Windows profile for the bench, PE profile for the field. The launcher recognises WinPE by itself: it checks the MiniNT registry key first, then winpeshl.exe under <code>X:\\Windows\\System32</code>, and loads the PE profile. Nothing to switch by hand.</li>
+      <li><strong>Set the PE behaviour.</strong> Items marked autorun start in profile order when the launcher is invoked with <code>/autorun</code> — one after the other, with a short pause so two programs don't fight over the same window. An autorun item can be a portable tool or a setup program sitting on the stick; the launcher only starts it, the program itself does the rest. <code>/minimized</code> keeps the window out of the way while the shell starts. In PE the shell starts after the launcher, so the notification area may not exist yet; the launcher retries the tray icon instead of giving up on the first attempt.</li>
+    </ol>
+    <p class="prose-body">In WinPE the launcher is normally started from <code>winpeshl.ini</code>:</p>
+    <pre class="codeblock"><code>[LaunchApps]
+"X:\\Tools\\MInst\\minst.exe","/autorun /minimized"</code></pre>
+    <p class="prose-body">Add this line to <code>X:\\Windows\\System32\\winpeshl.ini</code> — in the <code>[LaunchApps]</code> section if the file already has one. The path is wherever you keep the launcher on the PE image.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/launcher-winpe.png" alt="CPC MInst Launcher on the CPC WinPE 11 desktop, with the tool list grouped on the right"><figcaption>CPC MInst Launcher on the CPC WinPE 11 desktop — the same profile, the same groups.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Quick search with Ctrl+Q (Beacon)</h2></div>
+    <p class="prose-body">The grouped list is the bench itself. When you're in a hurry there's the Beacon: Ctrl+Q opens a quick search over any window. It searches the profile and its folders — and on Windows, the Start menu too — and it doubles as a calculator. Type <code>&gt;</code> and you get 251 built-in command templates (try <code>&gt;diskpart</code> or <code>&gt;bcdedit</code>). In PE the Start menu part simply doesn't exist, and the launcher doesn't pretend it does.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/launcher-search-profile.webp" alt="Beacon quick search (Ctrl+Q) over the launcher profile"><figcaption>The Beacon: Ctrl+Q over any window.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What it is not</h2></div>
+    <p class="prose-body">It's a launcher, not an installer package. It doesn't install anything, doesn't write to the registry, and it is not a replacement for an Inno Setup or MSI wizard. It starts programs — portable tools, or a <code>setup.exe</code> you put on the stick yourself — and that's all. If you need a wizard with shortcuts and an uninstall entry, that's a different job.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The part that saves the evening</h2></div>
+    <p class="prose-body">The customer is at the counter, the machine doesn't boot, and you need to know what you're dealing with before you promise anything. MemTest86 already ran and the RAM is clean; now boot PE, open the launcher, hit the Diagnostics group and start CrystalDiskInfo — one click away on the same stick. The list was built once, on a quiet afternoon, and it hasn't changed since.</p>
+    <p class="prose-body">That's the whole point: the tools are already there. The list shouldn't be rebuilt every time the media is prepared.</p>
+  </div></section>`
+}));
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1065,7 +1120,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));

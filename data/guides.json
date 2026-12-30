@@ -6,7 +6,8 @@
       ["WinPE Launcher", "winpe-launcher"],
       ["Lightweight Launcher", "lightweight-windows-launcher"],
       ["Portable Launcher", "portable-windows-launcher"],
-      ["Windows Launcher", "windows-launcher"]
+      ["Windows Launcher", "windows-launcher"],
+      ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"]
     ]
   },
   "builder": {
