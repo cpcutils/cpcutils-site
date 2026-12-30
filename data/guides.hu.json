@@ -12,7 +12,8 @@
       ["Silent install without admin", "silent-install-without-admin"],
       ["Why antivirus flags SFX", "antivirus-flags-sfx-exe"],
       ["config.txt: SFX stub keys", "7zip-sfx-config-txt"],
-      ["SFX vs MSI vs NSIS", "sfx-vs-msi-vs-nsis"]
+      ["SFX vs MSI vs NSIS", "sfx-vs-msi-vs-nsis"],
+      ["SFX vs Inno Setup vs IExpress", "7zip-sfx-vs-inno-setup-vs-iexpress"]
     ]
   },
   "builder": {

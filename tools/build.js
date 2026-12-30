@@ -1155,6 +1155,67 @@ write('sfx-vs-msi-vs-nsis.html', page({
   </div></section>`
 }));
 
+// ---------- Cikk: 7-Zip SFX vs Inno Setup vs IExpress (2026-12-30) ----------
+write('7zip-sfx-vs-inno-setup-vs-iexpress.html', page({
+  title: '7-Zip SFX vs Inno Setup vs IExpress — CPC Utils',
+  description: 'Three ways to make a self-extracting EXE: 7-Zip SFX (config.txt), Inno Setup (ISS script) and IExpress (SED) — what each is good for.',
+  canonical: SITE + '/7zip-sfx-vs-inno-setup-vs-iexpress',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>7-Zip SFX vs Inno Setup vs IExpress: which one for a self-extracting EXE?</h1>
+    <p class="lead">Three tools come up every time someone asks how to make a self-extracting EXE. They look like the same job. They are not.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <p class="prose-body">The question is not "which is best" — it's what you're shipping. A folder of tools for the bench, a one-file installer for a customer, or a quick wrapper for a script: three different answers.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The split: archive or installer</h2></div>
+    <p class="prose-body">A plain 7-Zip SFX is an archive with a stub. It unpacks, maybe starts something, and that's it — no registry, no uninstall entry, no shortcuts. (Installer mode adds those.)</p>
+    <p class="prose-body">Inno Setup is an installer. It writes registry keys, creates shortcuts, registers an uninstaller, and shows a wizard.</p>
+    <p class="prose-body">IExpress is Microsoft's own wrapper: a CAB inside an EXE with a small wizard.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">7-Zip SFX</h2></div>
+    <p class="prose-body"><strong>What it is:</strong> 7-Zip's SFX module (<code>7zSD.sfx</code> / <code>7zS.sfx</code>) plus a <code>config.txt</code>, joined to the archive. The result is one EXE that unpacks itself on a machine with no archiver.</p>
+    <p class="prose-body"><strong>Good for:</strong> portable toolkits, bench sticks, anything that should not touch the system.</p>
+    <p class="prose-body"><strong>Watch out for:</strong> the <code>config.txt</code> is hand-written, the module and the archive are assembled from the command line (<code>copy /b</code>), and a plain SFX has no wizard and no uninstall.</p>
+    <p class="prose-body"><strong>If you go this route:</strong> CPC 7z SFX Builder does the same job in a GUI — source, launch options, installer mode, Verify tab — with its own built-in stub instead of the hand-written config.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/builder-filelist.webp" alt="CPC 7z SFX Builder — Source file list with the package contents"><figcaption>CPC 7z SFX Builder — the source list that goes into the package.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Inno Setup</h2></div>
+    <p class="prose-body"><strong>What it is:</strong> a script-driven installer (ISS) with INI-style sections and optional Pascal scripting.</p>
+    <p class="prose-body"><strong>Good for:</strong> customer-facing installers with shortcuts, uninstall, registry, license page.</p>
+    <p class="prose-body"><strong>Watch out for:</strong> you write and maintain a script; the result is an installer, not a portable archive.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">IExpress</h2></div>
+    <p class="prose-body"><strong>What it is:</strong> the built-in Windows wizard (SED directive), CAB-based.</p>
+    <p class="prose-body"><strong>Good for:</strong> a quick wrapper around a script or a couple of files; nothing to install.</p>
+    <p class="prose-body"><strong>Watch out for:</strong> old UI, limited options, no uninstall — not something to ship as a product.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Side by side</h2></div>
+    <ul class="ticks">
+      <li><strong>Registry / uninstall:</strong> plain 7-Zip SFX — no (installer mode yes) · Inno Setup — yes · IExpress — no</li>
+      <li><strong>Wizard:</strong> plain 7-Zip SFX — no (installer mode yes) · Inno Setup — yes · IExpress — yes (basic)</li>
+      <li><strong>Config:</strong> 7-Zip SFX — <code>config.txt</code> · Inno Setup — ISS script · IExpress — SED</li>
+      <li><strong>GUI build:</strong> 7-Zip SFX — not by default (CPC 7z SFX Builder: yes) · Inno Setup — IDE · IExpress — wizard</li>
+      <li><strong>Stub overhead:</strong> 7-Zip SFX — small · Inno Setup — bigger · IExpress — small</li>
+      <li><strong>Best for:</strong> portable toolkits / real installers / quick wrappers</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Which one</h2></div>
+    <ol class="article-list">
+      <li>"I need a folder of tools in one EXE, no install" → 7-Zip SFX (or the Builder).</li>
+      <li>"I need a proper installer with shortcuts and uninstall" → Inno Setup.</li>
+      <li>"I need to wrap a script quickly on a stock Windows" → IExpress.</li>
+    </ol>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1400,7 +1461,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
