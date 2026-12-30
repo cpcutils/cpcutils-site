@@ -987,6 +987,55 @@ write('silent-install-without-admin.html', page({
   </div></section>`
 }));
 
+// ---------- Cikk: Why antivirus flags your self-extracting EXE (2026-12-30) ----------
+write('antivirus-flags-sfx-exe.html', page({
+  title: 'Why antivirus flags your self-extracting EXE — CPC Utils',
+  description: 'What a VirusTotal false positive means for a self-extracting EXE, why it happens, and what actually helps: signing, reporting, reputation.',
+  canonical: SITE + '/antivirus-flags-sfx-exe',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Why antivirus flags your self-extracting EXE (and what to do about it)</h1>
+    <p class="lead">You build a clean package, upload it to VirusTotal, and one engine says Malicious (moderate Confidence). One. Out of 70.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <p class="prose-body">That is not a detection. That is a false positive — and with self-extracting executables it happens more than with almost any other file type.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why SFX gets flagged</h2></div>
+    <ul class="ticks">
+      <li><strong>Packed executable.</strong> An SFX is a stub plus a compressed archive. Packing is a classic malware trick, so the heuristics treat "small exe with a big compressed blob" as suspicious.</li>
+      <li><strong>The stub is known.</strong> The stock 7-Zip SFX stubs have been used in malicious packages for years; some engines flag the module itself, not your content.</li>
+      <li><strong>No signature.</strong> An unsigned exe has no publisher, and a freshly built file has no download history either.</li>
+      <li><strong>New file.</strong> Even a clean file is unknown until enough people download it. That's SmartScreen and download reputation, not the AV.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What the numbers look like</h2></div>
+    <p class="prose-body">A typical false positive is 1–3 engines out of 60–70. Our own packages: 1/69 and 1/70, both the same engine (Elastic, "Malicious (moderate Confidence)"), everything else clean.</p>
+    <p class="prose-body">A real detection looks the opposite: a dozen engines, several big vendors, often with a named family.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What you can do</h2></div>
+    <ol class="article-list">
+      <li><strong>Sign the exe.</strong> An OV/EV code-signing certificate or Azure Artifact Signing (formerly Trusted Signing) gives the file a verified publisher. Signed files get flagged far less.</li>
+      <li><strong>Report the false positive.</strong> Every vendor has its own submission form, and VirusTotal keeps a list of those contacts in its documentation. One vendor is one form.</li>
+      <li><strong>Check what got flagged.</strong> If the engine names the SFX module, it's the stub — not your payload. If it names your program, look at the program.</li>
+      <li><strong>Keep the file stable.</strong> Don't rebuild the same version under the same name, and don't re-upload the same hash in a loop hoping the result changes.</li>
+      <li><strong>Wait for reputation.</strong> SmartScreen and download reputation build over time and downloads.</li>
+    </ol>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/shot-builder-verify.webp" alt="CPC 7z SFX Builder — Verify tab: the built package checked before it ships"><figcaption>CPC 7z SFX Builder, Verify tab: check the package before you ship it.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What we did</h2></div>
+    <p class="prose-body">Both CPC Utils programs are signed, and the SFX stubs are built into the application instead of being downloaded separately. The single-engine hit on the Setup packages is a false positive report to the vendor, not a reason to rebuild.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The short version</h2></div>
+    <p class="prose-body">1–2 engines out of 70 is a false positive, not a detection. Sign it, report it, check what exactly they flagged — and don't chase the scanners with a rebuild.</p>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1232,7 +1281,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));

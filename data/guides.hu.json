@@ -9,7 +9,8 @@
       ["Windows Launcher", "windows-launcher"],
       ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"],
       ["Extract a 7-Zip SFX", "extract-7zip-sfx"],
-      ["Silent install without admin", "silent-install-without-admin"]
+      ["Silent install without admin", "silent-install-without-admin"],
+      ["Why antivirus flags SFX", "antivirus-flags-sfx-exe"]
     ]
   },
   "builder": {
