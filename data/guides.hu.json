@@ -7,7 +7,8 @@
       ["Lightweight Launcher", "lightweight-windows-launcher"],
       ["Portable Launcher", "portable-windows-launcher"],
       ["Windows Launcher", "windows-launcher"],
-      ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"]
+      ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"],
+      ["Extract a 7-Zip SFX", "extract-7zip-sfx"]
     ]
   },
   "builder": {

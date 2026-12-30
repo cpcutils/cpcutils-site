@@ -875,6 +875,55 @@ write('winpe-launcher-ten-minutes.html', page({
     <p class="prose-body">That's the whole point: the tools are already there. The list shouldn't be rebuilt every time the media is prepared.</p>
   </div></section>`
 }));
+// ---------- Cikk: Extract a 7-Zip SFX EXE without running it (2026-12-30) ----------
+write('extract-7zip-sfx.html', page({
+  title: 'Extract a 7-Zip SFX EXE without running it — CPC Utils',
+  description: 'How to open a 7-Zip SFX EXE as an archive: 7-Zip, the command line, the # view, and the 7z signature when nothing else works.',
+  canonical: SITE + '/extract-7zip-sfx',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Extract a 7-Zip SFX EXE without running it</h1>
+    <p class="lead">Open the archive, skip the stub.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <p class="prose-body">You don't always have to double-click. A 7-Zip SFX is an archive with a stub in front of it — and the archive can be opened with 7-Zip, without running whatever is inside.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What an SFX actually is</h2></div>
+    <p class="prose-body">A 7-Zip SFX is two or three pieces glued together: a small Windows executable (the stub — <code>7zSD.sfx</code> or <code>7zS.sfx</code>), an optional <code>config.txt</code> block in between, and the 7z archive. The stub unpacks the archive and maybe starts a program. The archive itself never changes.</p>
+    <p class="prose-body">That means the file can be read like an archive — if the tool knows where to look.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The 7-Zip way</h2></div>
+    <ol class="article-list">
+      <li>Right-click the <code>.exe</code> → 7-Zip → Open archive.</li>
+      <li>The archive opens in 7-Zip with the same folder tree.</li>
+      <li>Extract what you need (or everything) to a folder.</li>
+    </ol>
+    <p class="prose-body">If the right-click menu isn't there, the same from the command line:</p>
+    <pre class="codeblock"><code>7z x package.exe -o.\\extracted</code></pre>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">When 7-Zip doesn't see it</h2></div>
+    <p class="prose-body">Some packages are not built with the standard 7-Zip stub — a custom or older SFX module won't open with the right-click menu. Before you reach for a hex editor, try 7-Zip → Open archive → <code>#</code> — it often finds the embedded 7z without one.</p>
+    <p class="prose-body">If it doesn't, the archive is still in there: a 7z archive starts with the signature bytes <code>37 7A BC AF 27 1C</code>. The archive starts at those bytes — the signature is part of it, not something to cut past. A hex editor finds the signature in the file, and the archive begins there.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/spot-unpack.png" alt="CPC 7z SFX Builder — Unpacker: extracting an existing SFX package"><figcaption>CPC 7z SFX Builder, Unpacker: extract an existing SFX without running it.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why bother</h2></div>
+    <ul class="ticks">
+      <li><strong>Malware.</strong> You don't know the source of a file → unpack it first and look, or run it in a sandbox.</li>
+      <li><strong>Support.</strong> A customer sent a package → look inside before you install anything.</li>
+      <li><strong>Rebuild.</strong> You need the contents, not the stub.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The other side: repacking</h2></div>
+    <p class="prose-body">If you want to change what the package does, you don't have to unpack and rebuild by hand. CPC 7z SFX Builder can repack an existing self-extracting package — the start-up program, the parameters, the installer mode are GUI fields.</p>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1120,7 +1169,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
