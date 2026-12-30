@@ -8,7 +8,8 @@
       ["Portable Launcher", "portable-windows-launcher"],
       ["Windows Launcher", "windows-launcher"],
       ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"],
-      ["Extract a 7-Zip SFX", "extract-7zip-sfx"]
+      ["Extract a 7-Zip SFX", "extract-7zip-sfx"],
+      ["Silent install without admin", "silent-install-without-admin"]
     ]
   },
   "builder": {

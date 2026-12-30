@@ -924,6 +924,69 @@ write('extract-7zip-sfx.html', page({
   </div></section>`
 }));
 
+// ---------- Cikk: Silent install without admin rights (2026-12-30) ----------
+write('silent-install-without-admin.html', page({
+  title: 'Silent install without admin rights — CPC Utils',
+  description: 'What an SFX package can and cannot do: silent switches, UAC, asInvoker manifests, per-user install and the HKCU uninstall key.',
+  canonical: SITE + '/silent-install-without-admin',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Silent install without admin rights: what an SFX package can and can't do</h1>
+    <p class="lead">"Silent" and "no admin" are two different requirements. People mix them up all the time.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Two questions, not one</h2></div>
+    <ol class="article-list">
+      <li><strong>Silent</strong> — no UI: no wizard, no progress dialog, no questions. It runs and finishes.</li>
+      <li><strong>No admin</strong> — the user is not an administrator and UAC doesn't ask for a password.</li>
+    </ol>
+    <p class="prose-body">An SFX package can do both — within limits. The limits are what this article is about.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What an SFX package can do</h2></div>
+    <ul class="ticks">
+      <li>Unpack files to any folder the user can write to: a USB stick, <code>%LOCALAPPDATA%</code>, a folder on the bench.</li>
+      <li>Start a program after unpacking, silently if the program takes the right switches.</li>
+      <li>Run with a progress bar or completely hidden.</li>
+      <li>Need no installer, no runtime, no admin — an SFX stub with an <code>asInvoker</code> manifest does not request elevation. Two traps: a file name with <code>setup</code> or <code>install</code> in it triggers Windows Installer Detection and a UAC prompt when there is no manifest, and the stock installer stub (<code>7zS.sfx</code>) can ask for elevation on its own.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What it can't do</h2></div>
+    <ul class="ticks">
+      <li>Write to <code>C:\\Program Files</code> or <code>C:\\Windows</code> — those need admin.</li>
+      <li>Write <code>HKEY_LOCAL_MACHINE</code> registry keys, create services or drivers — those need admin.</li>
+      <li>Show up in Apps &amp; Features as an installed program — a plain SFX unpacker creates no uninstall entry by itself. That takes installer mode, or logic that writes the <code>HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall</code> key — which is per-user and does not need admin.</li>
+      <li>Install an MSI that asks for elevation — the MSI itself triggers UAC, not the SFX.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/spot-installer.png" alt="CPC 7z SFX Builder — Installer page: install folder, shortcuts, uninstall entry, wizard"><figcaption>CPC 7z SFX Builder, Installer page — this is where the uninstall entry and the wizard come from.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">How to install without admin</h2></div>
+    <ul class="ticks">
+      <li><strong>Per-user install:</strong> files under <code>%LOCALAPPDATA%</code>, shortcuts in the user's Start menu folder, optionally an uninstall entry under <code>HKCU</code>. No admin needed.</li>
+      <li><strong>Portable:</strong> nothing to install — the folder runs from the stick.</li>
+      <li><strong>If the app itself needs admin</strong> (service, driver, Program Files), no packaging trick avoids UAC. That's Windows, not the package.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The "silent" part</h2></div>
+    <ul class="ticks">
+      <li>An SFX stub can extract without a dialog (a config option).</li>
+      <li>The program it starts runs silently only if it has silent switches (<code>/S</code>, <code>/silent</code>, <code>/quiet</code>, <code>/VERYSILENT</code>… — that depends on the program, not on the packager).</li>
+      <li>CPC 7z SFX Builder exposes both ends: installer mode off for a portable package, or installer mode with wizard, shortcuts and uninstall entry when you need a real installer.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The short version</h2></div>
+    <ul class="ticks">
+      <li>SFX, portable: no admin, silent yes, no uninstall entry by default, no registry.</li>
+      <li>Installer: usually admin, silent depends on the installer, uninstall entry and registry yes.</li>
+    </ul>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1169,7 +1232,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
