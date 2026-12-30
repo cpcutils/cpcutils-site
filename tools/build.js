@@ -1096,6 +1096,65 @@ RunProgram="setup.exe"
   </div></section>`
 }));
 
+// ---------- Cikk: SFX vs MSI vs NSIS (2026-12-30) ----------
+write('sfx-vs-msi-vs-nsis.html', page({
+  title: 'SFX vs MSI vs NSIS: which packaging for internal IT — CPC Utils',
+  description: 'MSI, NSIS or a self-extracting archive: what each one does, where it wins, and which one internal IT should pick.',
+  canonical: SITE + '/sfx-vs-msi-vs-nsis',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>SFX vs MSI vs NSIS: which packaging for internal IT</h1>
+    <p class="lead">Three names, three different jobs. Picking by habit is how a managed deployment turns into a support ticket.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What each one is</h2></div>
+    <ul class="ticks">
+      <li><strong>MSI</strong> — the Windows Installer package. Microsoft's own format: install, repair, uninstall, per-machine or per-user, standard command line (<code>msiexec /i package.msi /qn</code>).</li>
+      <li><strong>NSIS</strong> — Nullsoft Scriptable Install System: an open-source installer builder that compiles a script into a single <code>.exe</code>. Silent with <code>/S</code>.</li>
+      <li><strong>SFX</strong> — a self-extracting archive: a 7-Zip stub plus the archive. It unpacks, maybe starts a program. A plain SFX has no registry, no uninstall entry, no repair — installer mode adds those.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Where they win</h2></div>
+    <ul class="ticks">
+      <li><strong>MSI:</strong> native Group Policy, SCCM, Intune — the one format a policy can push without a wrapper. One file, standard switches, one way to uninstall.</li>
+      <li><strong>NSIS:</strong> a wizard-style <code>.exe</code> installer for a product. Full control over pages, shortcuts, registry keys, silent switch.</li>
+      <li><strong>SFX:</strong> a bench stick, a portable toolkit, an internal script bundle. No install — unpack and go.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Where they hurt</h2></div>
+    <ul class="ticks">
+      <li><strong>MSI:</strong> authoring is heavy (WiX, Advanced Installer); and an MSI that needs admin still asks for UAC.</li>
+      <li><strong>NSIS:</strong> you maintain a script, and a native GPO won't deploy it.</li>
+      <li><strong>SFX:</strong> a plain SFX has no uninstall entry, no registry, no repair — it is not a managed package.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Quick comparison</h2></div>
+    <ul class="ticks">
+      <li><strong>Native GPO deployment:</strong> MSI yes · NSIS no · SFX no</li>
+      <li><strong>Intune / SCCM:</strong> any of them as a Win32 app — a <code>.exe</code> goes wrapped as <code>.intunewin</code></li>
+      <li><strong>Silent switch:</strong> MSI <code>msiexec /qn</code> · NSIS <code>/S</code> · SFX via config</li>
+      <li><strong>Uninstall entry:</strong> MSI yes · NSIS yes · plain SFX no (installer mode yes)</li>
+      <li><strong>Registry:</strong> MSI yes · NSIS yes · plain SFX no</li>
+      <li><strong>Portable, no install:</strong> MSI no · NSIS no · SFX yes</li>
+      <li><strong>Per-user, no admin:</strong> MSI possible · NSIS possible · SFX yes</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/shot-builder-94.webp" alt="CPC 7z SFX Builder — Source page with the package contents and the build log"><figcaption>CPC 7z SFX Builder — the 7-Zip SFX route from a GUI.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">The "internal IT" answer</h2></div>
+    <ol class="article-list">
+      <li>Deploying to many machines with native Group Policy → <strong>MSI</strong>.</li>
+      <li>One installer for customers → <strong>NSIS</strong> (or Inno Setup).</li>
+      <li>Tools on a USB stick or in WinPE → <strong>SFX</strong>.</li>
+    </ol>
+    <p class="prose-body">If you go the 7-Zip SFX route: CPC 7z SFX Builder builds the package from a GUI — portable, or in installer mode with wizard, shortcuts and uninstall entry.</p>
+  </div></section>`
+}));
+
 // --- kiadastortenet: a fajl elejen betoltott changelog ---
 const chlog = changelog;
 // 2026-11-28 (PAI): kezzel karbantartott osszefoglalo blokkok (data/highlights.json).
@@ -1341,7 +1400,7 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
