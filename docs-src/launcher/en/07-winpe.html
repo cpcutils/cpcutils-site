@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinPE - CPC MInst Launcher</title>
+<meta name="description" content="Running the launcher in WinPE: how PE is detected, what works there, what differs from Windows, autorun at shell start and which profile loads by default.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CPC Utils">
+<meta property="og:title" content="WinPE - CPC MInst Launcher">
+<meta property="og:description" content="Running the launcher in WinPE: how PE is detected, what works there, what differs from Windows, autorun at shell start and which profile loads by default.">
+<meta property="og:url" content="https://cpcutils.com/docs/launcher/en/07-winpe">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"WinPE - CPC MInst Launcher","description":"Running the launcher in WinPE: how PE is detected, what works there, what differs from Windows, autorun at shell start and which profile loads by default.","inLanguage":"en","url":"https://cpcutils.com/docs/launcher/en/07-winpe","isPartOf":{"@type":"WebSite","name":"CPC Utils","url":"https://cpcutils.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpcutils.com/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://cpcutils.com/docs/"},{"@type":"ListItem","position":3,"name":"WinPE - CPC MInst Launcher","item":"https://cpcutils.com/docs/launcher/en/07-winpe"}]}]}</script>
 <style>/* CPC 7z SFX Builder - Help stylesheet
  * Paletta: G:\CPC_Soft\_shell\theme-dark.json (Explorer-dark, design v2)
  * Csak lokalis betu, csak lokalis fajlok - nincs CDN, nincs webfont.
@@ -424,18 +431,19 @@ html:has(a.lb:target) { overflow: hidden; }
 </header>
 <div class="wrap">
   <aside>
-    <nav><ul><li><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li class="on"><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li></ul></nav>
+    <nav><ul><li><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li class="on"><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li><li><a href="09-licence-and-updates.html"><span class="n">9</span>Licence and updates</a></li></ul></nav>
   </aside>
   <main>
     <h1>WinPE</h1>
     <p>The launcher is designed to run in WinPE as well as in Windows, from the same profile and the same folder. This chapter lists what changes in PE, because a few things that are harmless in Windows are unavailable there.</p>
+<figure id="fig-en-07-winpe-1"><a class="zoom" href="#z-en-07-winpe-1" title="Enlarge"><img src="../assets/img/en/07-winpe-pe-profile.webp" alt="The launcher in WinPE: the PE profile is loaded and the tools are grouped as in Windows."></a><figcaption>The launcher in WinPE: the PE profile is loaded and the tools are grouped as in Windows.</figcaption></figure><a class="lb" id="z-en-07-winpe-1" href="#fig-en-07-winpe-1" title="Close"><img src="../assets/img/en/07-winpe-pe-profile.webp" alt="The launcher in WinPE: the PE profile is loaded and the tools are grouped as in Windows."><span class="x">&times;</span></a>
 <h2>How the program recognises PE</h2>
 <p>Two checks, in order: the <code>MiniNT</code> registry key under the system control set, and — if that is not present — the existence of <code>winpeshl.exe</code> under <code>X:\Windows\System32</code>. The result decides which profile is loaded by default and which settings are offered.</p>
 <h2>What works in PE</h2>
 <ul><li>The full window: groups, search, the editor, the group manager and the profile switch.</li><li><strong>Desktop and Start menu shortcuts.</strong> In PE this is the default; on Windows, generation has to be requested explicitly with <code>--lnk-win</code>.</li><li><strong>Autorun.</strong> Items marked autorun start in profile order.</li><li><strong>Silent start.</strong> With <code>/minimized</code> the window stays out of the way while the shell starts.</li><li><strong>Tray icon with a delayed retry.</strong> In PE the shell starts after the launcher, so the notification area may not exist yet. The program retries until it does, instead of giving up on the first attempt.</li></ul>
 <h2>What is different in PE</h2>
-<table><thead><tr><th>Behaviour</th><th>In WinPE</th></tr></thead><tbody><tr><td>Start with Windows</td><td>Not applicable — the setting is disabled and marked as such</td></tr><tr><td>Delete an item's file</td><td>Deleted immediately; there is no Recycle Bin in PE</td></tr><tr><td>Minimising</td><td>Hides to the tray icon if one exists; the window stays visible if it does not</td></tr><tr><td>Report a screenshot</td><td>Saved next to the launcher, for support</td></tr></tbody></table>
-<figure class="ph"><div class="ph-box">Screenshot<span>../assets/img/en/07-winpe.png</span></div><figcaption>The launcher running in WinPE with the PE profile and desktop shortcuts</figcaption></figure>
+<table><thead><tr><th>Behaviour</th><th>In WinPE</th></tr></thead><tbody><tr><td>Beacon (Ctrl+Q)</td><td>Searches the profile and its folders only - there is no Start menu to index, so the Start menu results and their localized names are missing</td></tr><tr><td>Windows Settings and built-in tools</td><td>Settings pages are hidden; tools that do not exist in PE (PowerShell, Task Manager, the management consoles) are left out</td></tr><tr><td>Command mode</td><td>works; the administrator options are off (no UAC in PE)</td></tr><tr><td>Start with Windows</td><td>Not applicable — the setting is disabled and marked as such</td></tr><tr><td>Delete an item's file</td><td>Deleted immediately; there is no Recycle Bin in PE</td></tr><tr><td>Minimising</td><td>Hides to the tray icon if one exists; the window stays visible if it does not</td></tr><tr><td>Report a screenshot</td><td>Saved next to the launcher, for support</td></tr></tbody></table>
+<figure id="fig-en-07-winpe-2"><a class="zoom" href="#z-en-07-winpe-2" title="Enlarge"><img src="../assets/img/en/07-winpe.webp" alt="The launcher running in WinPE with the PE profile and desktop shortcuts."></a><figcaption>The launcher running in WinPE with the PE profile and desktop shortcuts.</figcaption></figure><a class="lb" id="z-en-07-winpe-2" href="#fig-en-07-winpe-2" title="Close"><img src="../assets/img/en/07-winpe.webp" alt="The launcher running in WinPE with the PE profile and desktop shortcuts."><span class="x">&times;</span></a>
 <h2>Autorun</h2>
 <p>Items with the autorun flag start when the launcher is invoked with <code>/autorun</code> or <code>--autorun</code>. They start in profile order, one after the other, with a short pause between them so that two installers do not fight over the same window. An item whose OS value does not match the running system is skipped, and the skip is written to <code>run-log.txt</code> with the reason. Autorun does not bring the launcher window forward: the point is that the shell comes up and the tools are already there.</p>
 <p>In a PE image the shell usually starts the launcher with the profile as a plain argument and the switches after it:</p>
@@ -443,7 +451,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <h2>Which profile loads by default</h2>
 <p>On a Windows build number of 22000 or higher the launcher loads <code>profiles\cpcwinpe11x64.ini</code>; below that, <code>profiles\cpcwinpe10x64.ini</code>. If neither exists it falls back to <code>default.ini</code>, then to the older <code>minst.ini</code>. On a service stick with two PE generations this means the right list opens without an argument.</p>
     <div class="pager"><a class="prev" href="06-icons.html">&larr; Icons and shortcuts</a><a class="next" href="08-command-line.html">Command line and files &rarr;</a></div>
-    <footer>Help &middot; 2026-11-16 &middot; Central PC Service Bt.</footer>
+    <footer>Help &middot; 2026-12-31 &middot; CPC Utils</footer>
   </main>
 </div>
 </body>

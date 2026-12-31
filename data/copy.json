@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "CPC Utils — portable Windows tools for technicians",
-    "description": "CPC Utils builds small portable Windows tools: a GUI 7-Zip self-extracting package builder and a tool launcher for Windows and WinPE. No installer, no runtime, no account."
+    "description": "CPC Utils builds small portable Windows tools: a 7-Zip self-extracting package builder and a tool launcher for Windows and WinPE. No installer, no runtime."
   },
   "hero": {
     "tag": "Two tools",

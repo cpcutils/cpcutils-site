@@ -2,6 +2,19 @@
   "product": "CPC MInst Launcher",
   "defaultLang": "en",
   "langs": ["en"],
+  "site": "https://cpcutils.com",
+  "basePath": "/docs/launcher",
+  "meta": {
+    "01-what-is-it": "CPC MInst Launcher is a portable program launcher for Windows and WinPE: one grouped, searchable tool list in a single exe, with no installer.",
+    "02-interface": "The launcher window: top bar, tool list, info bar and side bar, keyboard shortcuts, tray behavior and the settings for language, text size and update.",
+    "03-groups": "Groups in the launcher: create, rename, reorder and hide groups, move items between them, sort A-Z, and use virtual folders to keep related tools together.",
+    "04-search": "Two ways to find a tool: the list filter and the Beacon quick search (Ctrl+Q) with Start menu results, calculator, command mode, paths and network addresses.",
+    "05-profiles": "Profiles store the whole tool list in one .ini file: switch, duplicate, export and import profiles, automatic saves with backups, and the MInstAll INI format.",
+    "06-icons": "Icons and shortcuts: take an icon from the program, the icon library or your own .ico file, and generate desktop and Start menu shortcuts for each item.",
+    "07-winpe": "Running the launcher in WinPE: how PE is detected, what works there, what differs from Windows, autorun at shell start and which profile loads by default.",
+    "08-command-line": "Command-line switches and the files the launcher uses: profile argument, --patch, --autorun, --minimized, logging, settings, profiles and license token.",
+    "09-licence-and-updates": "Free and Pro editions, the portable license stored in the keys folder, activation and export, plus the weekly, monthly or never update check."
+  },
   "chapters": [
     { "id": "01-what-is-it",     "en": "Purpose of the Application" },
     { "id": "02-interface",      "en": "The window at a glance" },
@@ -10,6 +23,7 @@
     { "id": "05-profiles",       "en": "Profiles" },
     { "id": "06-icons",          "en": "Icons and shortcuts" },
     { "id": "07-winpe",          "en": "WinPE" },
-    { "id": "08-command-line",   "en": "Command line and files" }
+    { "id": "08-command-line",   "en": "Command line and files" },
+    { "id": "09-licence-and-updates", "en": "Licence and updates" }
   ]
 }

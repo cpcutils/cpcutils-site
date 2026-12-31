@@ -2,6 +2,23 @@
   "product": "CPC 7z SFX Builder",
   "defaultLang": "en",
   "langs": ["en", "hu"],
+  "site": "https://cpcutils.com",
+  "basePath": "/docs",
+  "meta": {
+    "01-what-is-it": "CPC 7z SFX Builder packs files, drivers or WinPE tools into one standalone self-extracting EXE - no external 7-Zip required on the target PC.",
+    "02-interface": "Tour of the CPC 7z SFX Builder window: top bar, page tabs, build log, keyboard shortcuts and Settings for language, splash, updates and code signing.",
+    "03-profiles": "Profiles store every project setting in a portable JSON file: save, rename, load, reset to a new project, and DPAPI-protected password storage.",
+    "04-source": "The Source tab: pick a folder or archive (7z, zip, rar, cab, iso), browse the file list, rename, delete or add files and folders before building.",
+    "05-output": "Output settings for the built EXE: destination folder, file name, compression level 0-9, existing-file handling (overwrite, skip, rename) and the icon.",
+    "06-password": "Set an AES-256 password for the built package, choose the package appearance (progress bar or silent mode), and see why a password excludes silence.",
+    "07-run": "Run tab: choose the program and parameters started after extraction, the extraction folder, cleanup options, pre-install files and the program selector.",
+    "08-installer": "Installer mode turns an SFX package into a Windows installer: install folder, shortcuts, Control Panel uninstall entry, AppId and the three-step wizard.",
+    "09-build": "The Build tab: pre-build summary, Build Now and the build log, SHA256/Ed25519 integrity sealing, package hiding, watermark and output code signing.",
+    "10-unpacker": "Unpacker tab: extract any SFX package without running it - password-protected and non-CPC 7z or RAR self-extractors - into a safe target folder.",
+    "11-verify": "Verify a package: static check of Config, Payload, Stub and Integrity rows, the Passed/Partial/Failed verdict, and detection of foreign SFX formats.",
+    "12-license": "Free and Pro licence comparison, Pro activation, licence ID, plus moving the licence to another computer with the .cpckey export and import.",
+    "13-faq": "Troubleshooting FAQ: standalone package requirements, common build errors and fixes, integrity errors and the Windows SmartScreen warning."
+  },
   "chapters": [
     { "id": "01-what-is-it",  "en": "Purpose of the Application",   "hu": "A program célja" },
     { "id": "02-interface",   "en": "The window at a glance",   "hu": "A felület áttekintése" },

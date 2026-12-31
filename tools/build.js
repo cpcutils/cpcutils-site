@@ -1236,7 +1236,9 @@ ${p.releases.map(r => `<tr><td class="mono">${esc(r.version)}</td><td>${esc(r.da
 
 write('changelog.html', page({
   title: 'Changelog — CPC Utils',
-  description: 'Release history for CPC 7z SFX Builder and CPC MInst Launcher: published versions and development milestones with date, size and SHA-256.',
+  description: HU
+    ? 'Kiadástörténet a CPC 7z SFX Builderhez és a CPC MInst Launcherhez: megjelent verziók és fejlesztési mérföldkövek dátummal, mérettel és SHA-256-tal.'
+    : 'Release history for CPC 7z SFX Builder and CPC MInst Launcher: published versions and development milestones with date, size and SHA-256.',
   canonical: SITE + '/changelog',
   content: `<section class="page-head"><div class="wrap"><h1>Changelog</h1><p class="lead">Published releases and development milestones are listed with date, size and SHA-256. Several builds from the same day are grouped under the final build of that day. The download page always shows the current one.</p></div></section>
   ${chlog ? chlog.products.map(p => `<section class="section"><div class="wrap">

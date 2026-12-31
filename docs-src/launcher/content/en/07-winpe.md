@@ -2,6 +2,8 @@
 
 The launcher is designed to run in WinPE as well as in Windows, from the same profile and the same folder. This chapter lists what changes in PE, because a few things that are harmless in Windows are unavailable there.
 
+![The launcher in WinPE: the PE profile is loaded and the tools are grouped as in Windows.](../assets/img/en/07-winpe-pe-profile.webp)
+
 ## How the program recognises PE
 
 Two checks, in order: the `MiniNT` registry key under the system control set, and — if that is not present — the existence of `winpeshl.exe` under `X:\Windows\System32`. The result decides which profile is loaded by default and which settings are offered.
@@ -18,12 +20,15 @@ Two checks, in order: the `MiniNT` registry key under the system control set, an
 
 | Behaviour | In WinPE |
 |---|---|
+| Beacon (Ctrl+Q) | Searches the profile and its folders only - there is no Start menu to index, so the Start menu results and their localized names are missing |
+| Windows Settings and built-in tools | Settings pages are hidden; tools that do not exist in PE (PowerShell, Task Manager, the management consoles) are left out |
+| Command mode | works; the administrator options are off (no UAC in PE) |
 | Start with Windows | Not applicable — the setting is disabled and marked as such |
 | Delete an item's file | Deleted immediately; there is no Recycle Bin in PE |
 | Minimising | Hides to the tray icon if one exists; the window stays visible if it does not |
 | Report a screenshot | Saved next to the launcher, for support |
 
-![The launcher running in WinPE with the PE profile and desktop shortcuts](../assets/img/en/07-winpe.png)
+![The launcher running in WinPE with the PE profile and desktop shortcuts.](../assets/img/en/07-winpe.webp)
 
 ## Autorun
 

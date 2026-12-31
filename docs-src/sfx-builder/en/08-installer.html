@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Installer mode - CPC 7z SFX Builder</title>
+<meta name="description" content="Installer mode turns an SFX package into a Windows installer: install folder, shortcuts, Control Panel uninstall entry, AppId and the three-step wizard.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CPC Utils">
+<meta property="og:title" content="Installer mode - CPC 7z SFX Builder">
+<meta property="og:description" content="Installer mode turns an SFX package into a Windows installer: install folder, shortcuts, Control Panel uninstall entry, AppId and the three-step wizard.">
+<meta property="og:url" content="https://cpcutils.com/docs/en/08-installer">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Installer mode - CPC 7z SFX Builder","description":"Installer mode turns an SFX package into a Windows installer: install folder, shortcuts, Control Panel uninstall entry, AppId and the three-step wizard.","inLanguage":"en","url":"https://cpcutils.com/docs/en/08-installer","isPartOf":{"@type":"WebSite","name":"CPC Utils","url":"https://cpcutils.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpcutils.com/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://cpcutils.com/docs/"},{"@type":"ListItem","position":3,"name":"Installer mode - CPC 7z SFX Builder","item":"https://cpcutils.com/docs/en/08-installer"}]}]}</script>
 <style>/* CPC 7z SFX Builder - Help stylesheet
  * Paletta: G:\CPC_Soft\_shell\theme-dark.json (Explorer-dark, design v2)
  * Csak lokalis betu, csak lokalis fajlok - nincs CDN, nincs webfont.
@@ -439,7 +446,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <h2>Runtime Execution Flow</h2>
 <p>Upon execution, the generated installer requests privilege elevation via User Account Control (UAC). Following payload deployment and shortcut creation, it writes the required uninstallation registry keys. The software can subsequently be removed via the Windows Control Panel or by executing the generated <code>Uninstall.exe</code> binary in the target directory.</p>
     <div class="pager"><a class="prev" href="07-run.html">&larr; Run</a><a class="next" href="09-build.html">Build &rarr;</a></div>
-    <footer>Help &middot; 2026-12-19 &middot; CPC Utils</footer>
+    <footer>Help &middot; 2026-12-31 &middot; CPC Utils</footer>
   </main>
 </div>
 </body>

@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Purpose of the Application - CPC MInst Launcher</title>
+<meta name="description" content="CPC MInst Launcher is a portable program launcher for Windows and WinPE: one grouped, searchable tool list in a single exe, with no installer.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CPC Utils">
+<meta property="og:title" content="Purpose of the Application - CPC MInst Launcher">
+<meta property="og:description" content="CPC MInst Launcher is a portable program launcher for Windows and WinPE: one grouped, searchable tool list in a single exe, with no installer.">
+<meta property="og:url" content="https://cpcutils.com/docs/launcher/en/01-what-is-it">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Purpose of the Application - CPC MInst Launcher","description":"CPC MInst Launcher is a portable program launcher for Windows and WinPE: one grouped, searchable tool list in a single exe, with no installer.","inLanguage":"en","url":"https://cpcutils.com/docs/launcher/en/01-what-is-it","isPartOf":{"@type":"WebSite","name":"CPC Utils","url":"https://cpcutils.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpcutils.com/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://cpcutils.com/docs/"},{"@type":"ListItem","position":3,"name":"Purpose of the Application - CPC MInst Launcher","item":"https://cpcutils.com/docs/launcher/en/01-what-is-it"}]}]}</script>
 <style>/* CPC 7z SFX Builder - Help stylesheet
  * Paletta: G:\CPC_Soft\_shell\theme-dark.json (Explorer-dark, design v2)
  * Csak lokalis betu, csak lokalis fajlok - nincs CDN, nincs webfont.
@@ -424,25 +431,28 @@ html:has(a.lb:target) { overflow: hidden; }
 </header>
 <div class="wrap">
   <aside>
-    <nav><ul><li class="on"><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li></ul></nav>
+    <nav><ul><li class="on"><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li><li><a href="09-licence-and-updates.html"><span class="n">9</span>Licence and updates</a></li></ul></nav>
   </aside>
   <main>
     <h1>Purpose of the Application</h1>
     <p><strong>CPC MInst Launcher</strong> is a program launcher for Windows and WinPE. It shows the portable tools you carry on a USB stick or in a PE image as a grouped list, starts any of them with one click, and keeps the whole list in a profile file that travels with the stick.</p>
 <p>The program was built for a service bench: the tools are already there, the list should not be rebuilt every time the media is prepared, and starting a program must not depend on a Start menu that may not exist.</p>
+<h2>Two ways to reach a tool</h2>
+<p>The grouped list is the bench itself: the filter in the list header narrows it as you type. <strong>Ctrl+Q</strong> opens the <strong>Beacon</strong>, a quick search window that appears over any window - it searches the profile and its folders, the Windows Start menu, and adds a web row. It doubles as a calculator and, with a leading <code>&gt;</code>, lists 251 built-in command templates. See <a href="04-search.html">Search</a>.</p>
 <h2>What the program is not</h2>
-<p>It is a <strong>launcher</strong>, not an installer. It does not install programs, it does not run silent installs, and it does not write to the registry to register anything. It starts what is on the stick and remembers how you organised it.</p>
+<p>It is a <strong>launcher</strong>, not an installer. It does not install programs, it does not run silent installs, and it does not write to the registry to register anything. It starts what is on the stick and remembers how you organised it. Nor is it a plugin platform: everything it does is in the single executable, with no plugins to download, install or configure.</p>
 <h2>Requirements</h2>
-<table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Operating system</td><td>64-bit Windows, or WinPE 10 / WinPE 11 (x64)</td></tr><tr><td>Runtime</td><td>None. There is no .NET, no Visual C++ redistributable and nothing to install</td></tr><tr><td>Footprint</td><td>One executable of about 734 KB, plus the <code>lang\</code> and <code>profiles\</code> folders</td></tr><tr><td>Settings</td><td><code>ui.dat</code> next to the executable</td></tr></tbody></table>
+<table><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Operating system</td><td>64-bit Windows, or WinPE 10 / WinPE 11 (x64)</td></tr><tr><td>Runtime</td><td>None. There is no .NET, no Visual C++ redistributable and nothing to install</td></tr><tr><td>Footprint</td><td>One executable of about 1.3 MB, plus the <code>lang\</code> and <code>profiles\</code> folders</td></tr><tr><td>Languages</td><td>Twelve interface languages in <code>lang\</code>, selectable in the settings</td></tr><tr><td>Settings</td><td><code>ui.dat</code> next to the executable</td></tr></tbody></table>
 <h2>Portability</h2>
 <p>The whole folder can be copied to another drive, a network share or a PE image and it keeps working. Settings live in <code>ui.dat</code> beside the executable; if the media is read-only, the program falls back to <code>%TEMP%\MInst\</code> for its settings and tells you so.</p>
+<p>The licence is part of the folder as well: the signed token sits in <code>keys\</code>, so a copy of the folder is a licensed copy - see <a href="09-licence-and-updates.html">Licence and updates</a>.</p>
 <p>On first start the program picks a profile automatically: <code>profiles\cpcwinpe11x64.ini</code> on Windows 11 and WinPE 11, <code>profiles\cpcwinpe10x64.ini</code> otherwise, then <code>default.ini</code> and the older <code>minst.ini</code> as fallbacks.</p>
 <h2>Compatibility with MInstAll profiles</h2>
 <p>The launcher reads and writes the <code>.ini</code> profile format used by MInstAll, so an existing collection opens as it is and does not have to be rebuilt. Twelve keys are managed — group, name, patch path, icon, icon index, OS, parameters, hidden run, desktop, Start menu, autorun and desktop name — and every other section or key is preserved when the profile is saved.</p>
 <p>The program is independent and is not affiliated with the original author of MInstAll.</p>
-<figure class="ph"><div class="ph-box">Screenshot<span>../assets/img/en/01-what-is-it.png</span></div><figcaption>The launcher window with a grouped tool list and the info bar</figcaption></figure>
+<figure id="fig-en-01-what-is-it-1"><a class="zoom" href="#z-en-01-what-is-it-1" title="Enlarge"><img src="../assets/img/en/01-what-is-it.webp" alt="The launcher window with a grouped tool list and the info bar."></a><figcaption>The launcher window with a grouped tool list and the info bar.</figcaption></figure><a class="lb" id="z-en-01-what-is-it-1" href="#fig-en-01-what-is-it-1" title="Close"><img src="../assets/img/en/01-what-is-it.webp" alt="The launcher window with a grouped tool list and the info bar."><span class="x">&times;</span></a>
     <div class="pager"><span></span><a class="next" href="02-interface.html">The window at a glance &rarr;</a></div>
-    <footer>Help &middot; 2026-11-16 &middot; Central PC Service Bt.</footer>
+    <footer>Help &middot; 2026-12-31 &middot; CPC Utils</footer>
   </main>
 </div>
 </body>

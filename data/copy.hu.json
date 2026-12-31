@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "CPC Utils – portable Windows eszközök szerviztechnikusoknak",
-    "description": "A CPC Utils portable Windows eszközöket készít: 7-Zip SFX csomagok parancssor és szkriptek nélkül, és egy quick launcher Windows és WinPE rendszerhez. Nincs installer, nincs runtime, nincs fiók."
+    "description": "A CPC Utils hordozható Windows eszközöket készít: 7-Zip SFX csomagépítő és eszközindító Windows és WinPE rendszerhez. Nincs installer és nincs runtime."
   },
   "hero": {
     "tag": "Két program",

@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Icons and shortcuts - CPC MInst Launcher</title>
+<meta name="description" content="Icons and shortcuts: take an icon from the program, the icon library or your own .ico file, and generate desktop and Start menu shortcuts for each item.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="CPC Utils">
+<meta property="og:title" content="Icons and shortcuts - CPC MInst Launcher">
+<meta property="og:description" content="Icons and shortcuts: take an icon from the program, the icon library or your own .ico file, and generate desktop and Start menu shortcuts for each item.">
+<meta property="og:url" content="https://cpcutils.com/docs/launcher/en/06-icons">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"TechArticle","headline":"Icons and shortcuts - CPC MInst Launcher","description":"Icons and shortcuts: take an icon from the program, the icon library or your own .ico file, and generate desktop and Start menu shortcuts for each item.","inLanguage":"en","url":"https://cpcutils.com/docs/launcher/en/06-icons","isPartOf":{"@type":"WebSite","name":"CPC Utils","url":"https://cpcutils.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cpcutils.com/"},{"@type":"ListItem","position":2,"name":"Documentation","item":"https://cpcutils.com/docs/"},{"@type":"ListItem","position":3,"name":"Icons and shortcuts - CPC MInst Launcher","item":"https://cpcutils.com/docs/launcher/en/06-icons"}]}]}</script>
 <style>/* CPC 7z SFX Builder - Help stylesheet
  * Paletta: G:\CPC_Soft\_shell\theme-dark.json (Explorer-dark, design v2)
  * Csak lokalis betu, csak lokalis fajlok - nincs CDN, nincs webfont.
@@ -424,7 +431,7 @@ html:has(a.lb:target) { overflow: hidden; }
 </header>
 <div class="wrap">
   <aside>
-    <nav><ul><li><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li class="on"><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li></ul></nav>
+    <nav><ul><li><a href="01-what-is-it.html"><span class="n">1</span>Purpose of the Application</a></li><li><a href="02-interface.html"><span class="n">2</span>The window at a glance</a></li><li><a href="03-groups.html"><span class="n">3</span>Groups</a></li><li><a href="04-search.html"><span class="n">4</span>Search</a></li><li><a href="05-profiles.html"><span class="n">5</span>Profiles</a></li><li class="on"><a href="06-icons.html"><span class="n">6</span>Icons and shortcuts</a></li><li><a href="07-winpe.html"><span class="n">7</span>WinPE</a></li><li><a href="08-command-line.html"><span class="n">8</span>Command line and files</a></li><li><a href="09-licence-and-updates.html"><span class="n">9</span>Licence and updates</a></li></ul></nav>
   </aside>
   <main>
     <h1>Icons and shortcuts</h1>
@@ -434,7 +441,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <ol><li><strong>The program's own icon</strong> — taken from the target executable, optionally by icon index.</li><li><strong>The icon library</strong> — <code>iconapp.dll</code> next to the launcher, opened in the icon picker.</li><li><strong>A file you choose</strong> — an <code>.ico</code>, a <code>.dll</code> or an <code>.exe</code> with icons inside.</li></ol>
 <p>The picker shows two sets in one grid: the icons found in files of the tool folder, and the icons in the library. It is laid out in twelve columns; the number shown for a library icon is the number to enter in the profile.</p>
 <p>If the target file is missing but a custom icon is set, the custom icon is still shown — the entry stays recognisable while the path in the info bar tells you what is broken.</p>
-<figure class="ph"><div class="ph-box">Screenshot<span>../assets/img/en/06-icons.png</span></div><figcaption>The icon picker: file icons and library icons in one grid</figcaption></figure>
+<figure id="fig-en-06-icons-1"><a class="zoom" href="#z-en-06-icons-1" title="Enlarge"><img src="../assets/img/en/06-icons.webp" alt="The icon picker: file icons and library icons in one grid."></a><figcaption>The icon picker: file icons and library icons in one grid.</figcaption></figure><a class="lb" id="z-en-06-icons-1" href="#fig-en-06-icons-1" title="Close"><img src="../assets/img/en/06-icons.webp" alt="The icon picker: file icons and library icons in one grid."><span class="x">&times;</span></a>
 <h2>Shortcuts</h2>
 <p>Two per-item flags control shortcut generation: one for the desktop, one for the Start menu. A separate <code>DesktopName</code> value allows a shorter name on the desktop than in the list, which matters when the desktop already carries thirty icons.</p>
 <p>Shortcuts are generated when the launcher runs in WinPE, and on Windows only when explicitly requested. Generation is not a one-way action: the launcher keeps a manifest of the links it created, and the next generation removes the links that are no longer in the profile — but only inside the two output folders it owns. Nothing else on the desktop is touched.</p>
@@ -442,7 +449,7 @@ html:has(a.lb:target) { overflow: hidden; }
 <h2>What the flags mean</h2>
 <table><thead><tr><th>Flag</th><th>Effect</th></tr></thead><tbody><tr><td>Desktop icon</td><td>A shortcut is created in the desktop folder</td></tr><tr><td>Start menu</td><td>A shortcut is created in the Start menu folder</td></tr><tr><td>Run hidden</td><td>The program starts without a console window</td></tr><tr><td>64-bit only</td><td>The item is skipped on systems that do not match its OS value</td></tr><tr><td>Autorun</td><td>The item starts with the shell when the launcher is run with <code>--autorun</code></td></tr></tbody></table>
     <div class="pager"><a class="prev" href="05-profiles.html">&larr; Profiles</a><a class="next" href="07-winpe.html">WinPE &rarr;</a></div>
-    <footer>Help &middot; 2026-11-16 &middot; Central PC Service Bt.</footer>
+    <footer>Help &middot; 2026-12-31 &middot; CPC Utils</footer>
   </main>
 </div>
 </body>

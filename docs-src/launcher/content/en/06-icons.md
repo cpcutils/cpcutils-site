@@ -14,7 +14,7 @@ The picker shows two sets in one grid: the icons found in files of the tool fold
 
 If the target file is missing but a custom icon is set, the custom icon is still shown — the entry stays recognisable while the path in the info bar tells you what is broken.
 
-![The icon picker: file icons and library icons in one grid](../assets/img/en/06-icons.png)
+![The icon picker: file icons and library icons in one grid.](../assets/img/en/06-icons.webp)
 
 ## Shortcuts
 

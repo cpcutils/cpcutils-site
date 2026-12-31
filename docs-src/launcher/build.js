@@ -175,8 +175,45 @@ function navHtml(chapters, lang, activeId) {
   return `<nav><ul>${items.join('')}</ul></nav>`;
 }
 
-function pageHtml({ lang, ch, title, body, chapters, prev, next }) {
+function pageLd({ lang, ch, title, description }) {
+  if (!description || !toc.site || !toc.basePath) return '';
+  const pageUrl = toc.site + toc.basePath + '/' + lang + '/' + ch.id;
+  const heading = title + ' - ' + toc.product;
+  const data = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'TechArticle',
+        'headline': heading,
+        'description': description,
+        'inLanguage': lang,
+        'url': pageUrl,
+        'isPartOf': { '@type': 'WebSite', 'name': 'CPC Utils', 'url': toc.site + '/' }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': toc.site + '/' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Documentation', 'item': toc.site + '/docs/' },
+          { '@type': 'ListItem', 'position': 3, 'name': heading, 'item': pageUrl }
+        ]
+      }
+    ]
+  };
+  return `<script type="application/ld+json">${JSON.stringify(data)}</script>`;
+}
+
+function pageHtml({ lang, ch, title, body, chapters, prev, next, description, ld }) {
   const other = (toc.langs || []).find(l => l !== lang);
+  const pageUrl = (toc.site && toc.basePath) ? toc.site + toc.basePath + '/' + lang + '/' + ch.id : '';
+  const meta = description ? [
+    `<meta name="description" content="${esc(description)}">`,
+    `<meta property="og:type" content="article">`,
+    `<meta property="og:site_name" content="CPC Utils">`,
+    `<meta property="og:title" content="${esc(title)} - ${esc(toc.product)}">`,
+    `<meta property="og:description" content="${esc(description)}">`,
+    pageUrl ? `<meta property="og:url" content="${pageUrl}">` : ''
+  ].filter(Boolean).join('\n') : '';
   const langLabel = { en: 'English', hu: 'Magyar', de: 'Deutsch' };
   const switchLink = other
     ? `<a class="lang" href="../${other}/${ch.id}.html">${langLabel[other] || other}</a>`
@@ -192,6 +229,8 @@ function pageHtml({ lang, ch, title, body, chapters, prev, next }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} - ${esc(toc.product)}</title>
+${meta}
+${ld || ''}
 <style>${CSS_INLINE}</style>
 </head>
 <body>
@@ -207,7 +246,7 @@ function pageHtml({ lang, ch, title, body, chapters, prev, next }) {
     <h1>${esc(ch[lang] || ch.en)}</h1>
     ${body}
     <div class="pager">${pager}</div>
-    <footer>Help &middot; ${new Date().toISOString().slice(0, 10)} &middot; Central PC Service Bt.</footer>
+    <footer>Help &middot; ${new Date().toISOString().slice(0, 10)} &middot; CPC Utils</footer>
   </main>
 </div>
 </body>
@@ -240,9 +279,15 @@ for (const lang of langs) {
     const md = fs.readFileSync(mdPath, 'utf8');
     figN = 0; figPrefix = lang + '-' + ch.id;
     const body = mdToHtml(md, outDir, '../assets/img/' + lang + '/');
+    const metaEntry = toc.meta && toc.meta[ch.id];
+    const description = typeof metaEntry === 'string'
+      ? (lang === (toc.defaultLang || 'en') ? metaEntry : '')
+      : ((metaEntry && metaEntry[lang]) || '');
     const html = pageHtml({
       lang, ch, body, chapters: toc.chapters,
       title: ch[lang] || ch.en,
+      description,
+      ld: pageLd({ lang, ch, title: ch[lang] || ch.en, description }),
       prev: existing[idx - 1],
       next: existing[idx + 1]
     });
