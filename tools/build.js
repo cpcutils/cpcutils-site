@@ -19,6 +19,8 @@ const GUIDE_ROUTES = {
   portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' },
   windows: { en: 'windows-launcher', hu: 'windows-launcher' }
 };
+/* 2026-12-31 (Viktor): a cikkek CSAK angolul - /hu/<slug> 301-gyel az angol cikkre (nincs magyar sugo) */
+const EN_ONLY_ARTICLES = ['winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress'];
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
 const LUCIDE = JSON.parse(fs.readFileSync(path.join(DATA, 'icons.json'), 'utf8'));
 // --- egyetlen verzioforras: data/changelog.json (tools/changelog.js generalja) ---
@@ -753,6 +755,7 @@ function localizePage(html, f, explicitPaths) {
       if (['/7zip-to-exe', '/winpe-launcher', '/lightweight-windows-launcher', '/portable-windows-launcher', '/windows-launcher'].includes(pth)) return m; // 2026-12-24: HU oldalak a 4 EN guide-ra mutatnak
       if (pth.startsWith('/docs')) return m; // 2026-12-28 (Viktor): HU oldalak a HOZZA kell, hogy mutassanak (nincs magyar sugo)
       if (pth.startsWith('/assets/') || pth.startsWith('/legal')) return m;
+      if (EN_ONLY_ARTICLES.includes(pth.slice(1))) return m; // 2026-12-31: a cikkek csak angolul
       const out = pth === '/' ? '/hu/' : ('/hu' + pth);
       return 'href="' + out + '"';
     });
@@ -791,6 +794,7 @@ function localizePage(html, f, explicitPaths) {
 const write = (f, s) => {
   if (HU && !/\.html$/.test(f)) return;
   if (HU && (f.startsWith('legal/') || f.startsWith('docs/'))) return;
+  if (HU && EN_ONLY_ARTICLES.includes(f.replace(/\.html$/, ''))) return;
   if (/\.html$/.test(f)) s = localizePage(s, f);
   // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
   if (/\.html$/.test(f)) s = s.split('\u2014').join('\u2013');
@@ -1465,9 +1469,9 @@ const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'l
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u)).map(u => 'hu/' + u);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u) && !EN_ONLY_ARTICLES.includes(u)).map(u => 'hu/' + u);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/hu/7zip-bol-exe /7zip-to-exe 301', '/hu/winpe-gyorsindito /winpe-launcher 301', '/hu/konnyu-windows-gyorsindito /lightweight-windows-launcher 301', '/hu/hordozhato-windows-gyorsindito /portable-windows-launcher 301', '/hu/legal /legal/ 301', '/hu/legal/* /legal/:splat 301', '/hu/docs /docs/ 301', '/hu/docs/* /docs/:splat 301'].join('\n') + '\n');
+write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/hu/7zip-bol-exe /7zip-to-exe 301', '/hu/winpe-gyorsindito /winpe-launcher 301', '/hu/konnyu-windows-gyorsindito /lightweight-windows-launcher 301', '/hu/hordozhato-windows-gyorsindito /portable-windows-launcher 301', '/hu/legal /legal/ 301', '/hu/legal/* /legal/:splat 301', '/hu/docs /docs/ 301', '/hu/docs/* /docs/:splat 301'].concat(EN_ONLY_ARTICLES.flatMap(s => ['/hu/' + s + ' /' + s + ' 301', '/hu/' + s + '/ /' + s + ' 301'])).join('\n') + '\n');
 write('_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
