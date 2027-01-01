@@ -107,6 +107,8 @@ a:hover{color:var(--accent-text)}
 
 /* ---------- sections ---------- */
 .section{padding:84px 0}
+.section-article{padding:48px 0}
+.section-article .section-head{margin-bottom:24px}
 .section-alt{background:linear-gradient(180deg,rgba(28,28,28,.7),rgba(25,25,25,0))}
 .section-head{max-width:720px;margin-bottom:40px}
 .section-sub{max-width:64ch}

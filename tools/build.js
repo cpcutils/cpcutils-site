@@ -803,6 +803,9 @@ const write = (f, s) => {
   if (/\.html$/.test(f)) {
     const slug = f.replace(/\.html$/, '');
     const enOnly = EN_ONLY_ARTICLES.includes(slug) || ARTICLE_SLUGS.includes(slug) || EN_ONLY_PAGES.includes(slug);
+    if (EN_ONLY_ARTICLES.includes(slug) || ARTICLE_SLUGS.includes(slug)) {
+      s = s.replace(/class="section section-alt"/g, 'class="section section-alt section-article"').replace(/class="section"/g, 'class="section section-article"');
+    }
     s = localizePage(s, f, enOnly ? { enPath: '/' + slug, huPath: null } : undefined);
   }
   // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
