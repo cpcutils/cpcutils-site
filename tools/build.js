@@ -19,6 +19,7 @@ const GUIDE_ROUTES = {
 };
 /* 2027-01-01: a landing page-ek megszunnek (Viktor dontese) - a 3 megmarado cikk, a lightweight+windows beolvad a portable-ba */
 const ARTICLE_SLUGS = ['7zip-to-exe', 'winpe-launcher', 'portable-windows-launcher'];
+const EN_ONLY_PAGES = ['guides'];
 /* 2026-12-31 (Viktor): a cikkek CSAK angolul - /hu/<slug> 301-gyel az angol cikkre (nincs magyar sugo) */
 const EN_ONLY_ARTICLES = ['winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress'];
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
@@ -190,6 +191,7 @@ function nav(active = '') {
       </div>
       ${link('/download', 'Download', 'download')}
       ${link('/docs/', 'Docs', 'docs')}
+      ${link('/guides', 'Guides', 'guides')}
       ${link('/buy', 'Pricing', 'buy')}
       ${link('/about', 'About', 'about')}
       <div class="nav-item">
@@ -755,6 +757,7 @@ function localizePage(html, f, explicitPaths) {
       if (['/7zip-to-exe', '/winpe-launcher', '/lightweight-windows-launcher', '/portable-windows-launcher', '/windows-launcher'].includes(pth)) return m; // 2026-12-24: HU oldalak a 4 EN guide-ra mutatnak
       if (pth.startsWith('/docs')) return m; // 2026-12-28 (Viktor): HU oldalak a HOZZA kell, hogy mutassanak (nincs magyar sugo)
       if (pth.startsWith('/assets/') || pth.startsWith('/legal')) return m;
+      if (pth === '/guides' || pth.startsWith('/guides/')) return m; // 2027-01-01: a /guides EN-only, a HU oldalak oda mutatnak
       if (EN_ONLY_ARTICLES.includes(pth.slice(1))) return m; // 2026-12-31: a cikkek csak angolul
       const out = pth === '/' ? '/hu/' : ('/hu' + pth);
       return 'href="' + out + '"';
@@ -796,9 +799,10 @@ const write = (f, s) => {
   if (HU && (f.startsWith('legal/') || f.startsWith('docs/'))) return;
   if (HU && EN_ONLY_ARTICLES.includes(f.replace(/\.html$/, ''))) return;
   if (HU && ARTICLE_SLUGS.includes(f.replace(/\.html$/, ''))) return;
+  if (HU && EN_ONLY_PAGES.includes(f.replace(/\.html$/, ''))) return;
   if (/\.html$/.test(f)) {
     const slug = f.replace(/\.html$/, '');
-    const enOnly = EN_ONLY_ARTICLES.includes(slug) || ARTICLE_SLUGS.includes(slug);
+    const enOnly = EN_ONLY_ARTICLES.includes(slug) || ARTICLE_SLUGS.includes(slug) || EN_ONLY_PAGES.includes(slug);
     s = localizePage(s, f, enOnly ? { enPath: '/' + slug, huPath: null } : undefined);
   }
   // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
@@ -1080,6 +1084,35 @@ write('portable-windows-launcher.html', page({
     <div class="section-head"><h2 class="reveal">Try a portable Windows launcher without installation</h2></div>
     <p class="prose-body">Explore the full feature list or download the portable EXE.</p>
     <p class="prose-body"><a href="/launcher">CPC MInst Launcher details</a> - <a href="/download">Free download</a></p>
+  </div></section>`
+}));
+
+/* 2027-01-01 (Viktor): /guides - a 10 angol cikk gyujtooldala (EN-only; a HU menubol kozvetlenul ide mutat) */
+const GUIDE_LIST = [
+  ['7zip-to-exe', '7-Zip to EXE: turn a folder or archive into a self-extracting EXE', 'Packing a folder or a 7z archive into one self-extracting EXE with a GUI - no command line, no script, no config.txt.'],
+  ['winpe-launcher', 'WinPE launcher for USB toolkits', 'WinPE boots without .NET; this native Win64 launcher brings the same tool list from Windows - groups, shortcuts and quick search.'],
+  ['portable-windows-launcher', 'Portable Windows launcher - one native EXE, no installation', 'One native Win64 EXE (about 1.3 MB), no .NET, no installer, no registry. Ctrl+Q quick launcher with 250+ commands and a calculator, from USB or WinPE.'],
+  ['winpe-launcher-ten-minutes', 'Ten minutes to a WinPE launcher', 'WinPE launcher setup for the bench: group the tools you carry, start any of them with one click - with a winpeshl.ini example.'],
+  ['extract-7zip-sfx', 'Extract a 7-Zip SFX EXE without running it', 'How to open a 7-Zip SFX EXE as an archive: 7-Zip, the command line, the # view and the 7z signature.'],
+  ['silent-install-without-admin', 'Silent install without admin rights', 'What an SFX package can and cannot do: silent switches, UAC, asInvoker manifests and the HKCU uninstall key.'],
+  ['antivirus-flags-sfx-exe', 'Why antivirus flags your self-extracting EXE', 'What a VirusTotal false positive means for a self-extracting EXE, why it happens, and what actually helps.'],
+  ['7zip-sfx-config-txt', 'config.txt: 7-Zip SFX stub parameters, explained', 'The stock 7zS/7zSD config.txt keys, the traps (BOM, end marker, no config) and what the Modified 7zSD module adds.'],
+  ['sfx-vs-msi-vs-nsis', 'SFX vs MSI vs NSIS: which packaging for internal IT', 'MSI, NSIS or a self-extracting archive: what each one does, where it wins, and which one internal IT should pick.'],
+  ['7zip-sfx-vs-inno-setup-vs-iexpress', '7-Zip SFX vs Inno Setup vs IExpress', 'Three ways to make a self-extracting EXE: 7-Zip SFX, Inno Setup and IExpress - what each is good for.']
+];
+write('guides.html', page({
+  title: 'Guides - CPC Utils',
+  description: 'Practical guides on 7-Zip SFX packages, WinPE and portable Windows launchers: packaging, silent install, code signing and launcher setup.',
+  canonical: SITE + '/guides',
+  active: 'guides',
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Guides</h1>
+    <p class="lead">Practical articles on 7-Zip SFX packages, WinPE and portable Windows launchers - written by the people who build the tools.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="prose-grid">
+      ${GUIDE_LIST.map(([slug, title, desc]) => `<article class="card prose-card reveal"><h3><a href="/${slug}">${title}</a></h3><p>${desc}</p></article>`).join('')}
+    </div>
   </div></section>`
 }));
 
@@ -1725,11 +1758,11 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'portable-windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'portable-windows-launcher', 'guides', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
-const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u) && !EN_ONLY_ARTICLES.includes(u)).map(u => 'hu/' + u);
+const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u) && !EN_ONLY_ARTICLES.includes(u) && !EN_ONLY_PAGES.includes(u)).map(u => 'hu/' + u);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/lightweight-windows-launcher /portable-windows-launcher 301', '/windows-launcher /portable-windows-launcher 301', '/hu/legal /legal/ 301', '/hu/legal/* /legal/:splat 301', '/hu/docs /docs/ 301', '/hu/docs/* /docs/:splat 301'].concat(EN_ONLY_ARTICLES.flatMap(s => ['/hu/' + s + ' /' + s + ' 301', '/hu/' + s + '/ /' + s + ' 301'])).join('\n') + '\n');
 write('_headers', `/*
