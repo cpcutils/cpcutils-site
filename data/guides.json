@@ -4,9 +4,7 @@
     "links": [
       ["7-Zip to EXE", "7zip-to-exe"],
       ["WinPE Launcher", "winpe-launcher"],
-      ["Lightweight Launcher", "lightweight-windows-launcher"],
       ["Portable Launcher", "portable-windows-launcher"],
-      ["Windows Launcher", "windows-launcher"],
       ["WinPE launcher in 10 minutes", "winpe-launcher-ten-minutes"],
       ["Extract a 7-Zip SFX", "extract-7zip-sfx"],
       ["Silent install without admin", "silent-install-without-admin"],
@@ -169,7 +167,7 @@
     "ctaText": "Try CPC MInst Launcher or see the full feature list.",
     "productLabel": "CPC MInst Launcher details",
     "downloadLabel": "Free download",
-    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a>, the <a href=\"/lightweight-windows-launcher\">lightweight Windows launcher guide</a>, the <a href=\"/portable-windows-launcher\">portable Windows launcher guide</a> or the <a href=\"/windows-launcher\">Windows launcher guide</a>."
+    "productLinkHtml": "Need the step-by-step version? Read the <a href=\"/winpe-launcher\">WinPE launcher guide</a> or the <a href=\"/portable-windows-launcher\">portable and quick launcher guide</a>."
   },
   "lightweight": {
     "breadcrumb": "Lightweight Windows Launcher",

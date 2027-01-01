@@ -15,10 +15,10 @@ const GUIDES = JSON.parse(fs.readFileSync(path.join(DATA, HU ? 'guides.hu.json' 
 const GUIDE_ROUTES = {
   builder: { en: '7zip-to-exe', hu: '7zip-bol-exe' },
   launcher: { en: 'winpe-launcher', hu: 'winpe-gyorsindito' },
-  lightweight: { en: 'lightweight-windows-launcher', hu: 'konnyu-windows-gyorsindito' },
-  portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' },
-  windows: { en: 'windows-launcher', hu: 'windows-launcher' }
+  portable: { en: 'portable-windows-launcher', hu: 'hordozhato-windows-gyorsindito' }
 };
+/* 2027-01-01: a landing page-ek megszunnek (Viktor dontese) - a 3 megmarado cikk, a lightweight+windows beolvad a portable-ba */
+const ARTICLE_SLUGS = ['7zip-to-exe', 'winpe-launcher', 'portable-windows-launcher'];
 /* 2026-12-31 (Viktor): a cikkek CSAK angolul - /hu/<slug> 301-gyel az angol cikkre (nincs magyar sugo) */
 const EN_ONLY_ARTICLES = ['winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress'];
 const UI = (() => { try { return JSON.parse(fs.readFileSync(path.join(DATA, 'i18n', 'hu', 'ui.json'), 'utf8')); } catch { return {}; } })();
@@ -795,7 +795,12 @@ const write = (f, s) => {
   if (HU && !/\.html$/.test(f)) return;
   if (HU && (f.startsWith('legal/') || f.startsWith('docs/'))) return;
   if (HU && EN_ONLY_ARTICLES.includes(f.replace(/\.html$/, ''))) return;
-  if (/\.html$/.test(f)) s = localizePage(s, f);
+  if (HU && ARTICLE_SLUGS.includes(f.replace(/\.html$/, ''))) return;
+  if (/\.html$/.test(f)) {
+    const slug = f.replace(/\.html$/, '');
+    const enOnly = EN_ONLY_ARTICLES.includes(slug) || ARTICLE_SLUGS.includes(slug);
+    s = localizePage(s, f, enOnly ? { enPath: '/' + slug, huPath: null } : undefined);
+  }
   // 2026-12-18 (Viktor): sehol ne legyen hosszú em-dash (—); minden nyelvben en-dash (–) az elválasztó
   if (/\.html$/.test(f)) s = s.split('\u2014').join('\u2013');
   const outF = HU ? path.join('hu', f) : f;
@@ -819,11 +824,264 @@ write('launcher.html', productPage('launcher'));
 write('download.html', download);
 write('buy.html', buy);
 write('faq.html', faq);
-writeGuide('builder');
-writeGuide('launcher');
-writeGuide('lightweight');
-writeGuide('portable');
-writeGuide('windows');
+function articleLd(slug, headline, desc) {
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: headline,
+    description: desc,
+    datePublished: '2026-12-19',
+    dateModified: '2027-01-01',
+    author: { '@type': 'Organization', name: 'CPC Utils', url: SITE },
+    publisher: { '@type': 'Organization', name: 'CPC Utils', url: SITE },
+    mainEntityOfPage: SITE + '/' + slug
+  })}</script>`;
+}
+
+/* 2027-01-01 (Viktor): a landing page-ek megszunnek - 3 cikk lett beloluk. */
+write('7zip-to-exe.html', page({
+  title: '7-Zip to EXE Converter - 7z to a self-extracting EXE | CPC Utils',
+  description: '7-Zip to EXE means packing a folder or a 7z archive into one self-extracting EXE for Windows. CPC 7z SFX Builder does it in a GUI: no command line, no scripts, no config.txt.',
+  canonical: SITE + '/7zip-to-exe',
+  ld: articleLd('7zip-to-exe', '7-Zip to EXE: turn a folder or archive into a self-extracting EXE', '7-Zip to EXE converter: pack a folder or a 7z archive into one self-extracting EXE with a GUI - no command line, no script, no config.txt.'),
+  content: `<section class="page-head"><div class="wrap">
+    <h1>7-Zip to EXE: turn a folder or archive into a self-extracting EXE</h1>
+    <p class="lead">7-Zip to EXE means packing a folder or a 7z archive into one self-extracting executable, so the target PC needs no archiver to open it. CPC 7z SFX Builder does the work in a GUI: pick the source, set what should start after extraction, and build the EXE - no command line, no script, no hand-written configuration file.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/shot-builder-94.webp" alt="7-Zip to EXE - CPC 7z SFX Builder main window with a source list and Build Now"><figcaption>CPC 7z SFX Builder - folder or archive in, one self-extracting EXE out.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">From folder or archive to EXE in three steps</h2></div>
+    <ol class="article-list">
+      <li><strong>Choose the source.</strong> Point the Builder at a folder or an archive - 7z, zip, rar or another supported format. It reads the source directly; there is no separate packing step.</li>
+      <li><strong>Set the launch and installer options.</strong> Choose what runs after extraction, add parameters or post-unpack steps, and switch on installer mode if you need shortcuts, an uninstall entry or UAC.</li>
+      <li><strong>Build and verify the EXE.</strong> Press Build, then check the result on the Verify tab: the tool tests the finished package before you ship it.</li>
+    </ol>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Manual 7zSD + config.txt vs CPC 7z SFX Builder</h2></div>
+    <div class="cmp-wrap"><table class="cmp-table"><thead><tr><th>Aspect</th><th>Manual 7zSD + config.txt (copy /b)</th><th>CPC 7z SFX Builder</th></tr></thead><tbody>
+      <tr><td>Configuration</td><td>Hand-written config.txt and a separately downloaded 7-Zip SFX module; assembled from the command line.</td><td>Graphical fields in one window; no config.txt or command line required.</td></tr>
+      <tr><td>Post-unpack actions</td><td>Set in the text configuration; the order is edited by hand.</td><td>Program, parameters, finish message and pre-run steps are set in the GUI.</td></tr>
+      <tr><td>Installer wizard</td><td>Not part of the basic 7-Zip SFX flow; requires extra manual setup.</td><td>Optional installer mode: wizard, shortcuts, uninstall entry and UAC.</td></tr>
+      <tr><td>Integrity check</td><td>A separate manual step outside the basic flow.</td><td>Built-in Verify tab and automatic integrity verification in the generated package.</td></tr>
+      <tr><td>Repacking an existing SFX</td><td>Manual extraction and rebuilding.</td><td>Repack an existing self-extracting EXE with the Builder.</td></tr>
+    </tbody></table></div>
+    <p class="hint" style="margin-top:14px">The manual column describes the traditional 7zSD + config.txt workflow; exact steps depend on the 7-Zip extras package and the chosen SFX module.</p>
+  </div></section>
+  <section class="section section-alt"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why hand over one EXE instead of an archive</h2><p class="section-sub reveal">A self-extracting package explains itself: the client double-clicks, and the files are there - no archiver, no instructions, no support call.</p></div>
+    <div class="prose-grid">
+      <article class="card prose-card reveal"><h3>One file to deliver</h3><p>The EXE carries the archive and the extractor; nothing else needs to be sent or explained.</p></article>
+      <article class="card prose-card reveal"><h3>Looks like a real installer</h3><p>Installer mode adds a wizard, Start menu shortcuts, an uninstall entry and a UAC prompt when you need them.</p></article>
+      <article class="card prose-card reveal"><h3>Checked before shipping</h3><p>The Verify tab inspects the finished package - configuration, content and integrity - and reports what it finds.</p></article>
+      <article class="card prose-card reveal"><h3>Runs on a clean PC</h3><p>The target machine needs no 7-Zip and no runtime; the extraction stub travels inside the executable.</p></article>
+      <article class="card prose-card reveal"><h3>Fits your workflow</h3><p>Start from a folder or an archive, or repack an existing self-extracting EXE when the payload changes.</p></article>
+    </div>
+  </div></section>
+  <section class="section" id="faq"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Questions about 7-Zip to EXE</h2></div>
+    <div class="faq">
+      <details class="faq-item reveal" open><summary>Is 7-Zip to EXE the same as a 7z SFX?</summary><p>Yes. A self-extracting EXE carries the archive and a small extractor; 7-Zip's own SFX module reads a configuration file to know what to do. The Builder writes that setup for you from graphical fields.</p></details>
+      <details class="faq-item reveal"><summary>Does the target PC need 7-Zip installed?</summary><p>No. The extraction stub is part of the EXE, so it opens on a clean Windows machine with no archiver.</p></details>
+      <details class="faq-item reveal"><summary>Can the EXE run a program after extracting?</summary><p>Yes. Set the program and its parameters, and the package starts it once unpacking finishes; post-unpack steps work the same way.</p></details>
+      <details class="faq-item reveal"><summary>What is installer mode?</summary><p>An optional wizard around the self-extracting package: Start menu and desktop shortcuts, an uninstall entry and a UAC prompt. Without it the EXE simply extracts.</p></details>
+      <details class="faq-item reveal"><summary>Can I edit an EXE that I built earlier?</summary><p>The Builder can repack an existing self-extracting EXE - useful when the payload changed but the settings should stay.</p></details>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Build a self-extracting EXE in minutes</h2></div>
+    <p class="prose-body">Try CPC 7z SFX Builder or see the full feature list.</p>
+    <p class="prose-body"><a href="/sfx-builder">CPC 7z SFX Builder details</a> - <a href="/download">Free download</a></p>
+  </div></section>`
+}));
+
+write('winpe-launcher.html', page({
+  title: 'WinPE Launcher - your toolkit on a USB drive | CPC Utils',
+  description: 'WinPE launcher for service toolkits: one native Win64 EXE, no .NET, no installer. The tool list you build in Windows opens the same in WinPE from a USB drive.',
+  canonical: SITE + '/winpe-launcher',
+  ld: articleLd('winpe-launcher', 'WinPE launcher for USB toolkits', 'WinPE launcher for service toolkits: one native Win64 EXE, no .NET, no installer. The tool list you build in Windows opens the same in WinPE from a USB drive.'),
+  content: `<section class="page-head"><div class="wrap">
+    <h1>WinPE launcher for USB toolkits</h1>
+    <p class="lead">WinPE boots without .NET or another runtime, so launchers that need one never open there. CPC MInst Launcher is a single native Win64 executable: set up the tool list in Windows, copy the folder to a USB drive, and the same list opens in WinPE with your groups, shortcuts and quick search.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/launcher-profiles-window.webp" alt="WinPE launcher - CPC MInst Launcher with the Profiles window and the active INI profile"><figcaption>A USB drive in the rescue environment: the same list, groups and shortcuts.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">From a Windows tool list to a WinPE USB drive</h2></div>
+    <ol class="article-list">
+      <li><strong>Set up the list in Windows.</strong> Add your tools to groups, arrange virtual folders and shortcuts, and choose the profile you want on the drive.</li>
+      <li><strong>Copy the folder to the USB drive.</strong> The executable, its settings and the profile live together; copy the folder, or unpack it next to the tools that are already on the drive.</li>
+      <li><strong>Start it in WinPE.</strong> Boot the rescue environment, open the Launcher from the drive, and the same list appears - no installer and no .NET needed.</li>
+    </ol>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Built for WinPE and USB toolkits</h2></div>
+    <ul class="article-list">
+      <li>WinPE does not ship with .NET; the Launcher is a native 64-bit executable, so it starts from a PE image or a USB drive without any runtime.</li>
+      <li>A tool list prepared in Windows opens in WinPE as it is: groups, virtual folders and shortcuts stay where you put them.</li>
+      <li>Nothing to install: the EXE, its settings and the tools sit together on the USB drive, so the list travels with them.</li>
+      <li>Quick search (Ctrl+Q) and instant filtering (Ctrl+F) work the same way in both environments.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Legacy USB / WinPE launchers vs CPC MInst Launcher</h2></div>
+    <div class="cmp-wrap"><table class="cmp-table"><thead><tr><th>Aspect</th><th>Legacy USB / WinPE launchers (e.g. MInstAll, PStart, ASuite)</th><th>CPC MInst Launcher</th></tr></thead><tbody>
+      <tr><td>Architecture &amp; dependencies</td><td>Legacy 32-bit builds</td><td>Native Win64 EXE; no .NET or external runtime.</td></tr>
+      <tr><td>Development status</td><td>Discontinued or rarely updated projects</td><td>Active development (see Changelog).</td></tr>
+      <tr><td>Navigation &amp; search</td><td>Traditional flat list</td><td>Grouped tool list with Ctrl+Q quick search and Ctrl+F instant filtering in one window.</td></tr>
+      <tr><td>WinPE &amp; compatibility</td><td>WinPE support and profile formats vary by tool</td><td>Reads the MInstAll INI format you already have; the same file opens in Windows and WinPE.</td></tr>
+    </tbody></table></div>
+    <p class="hint" style="margin-top:14px">PortableApps, SyMenu and LiberKey wrap their tools in a package format or a runtime. CPC MInst Launcher starts any existing EXE or folder directly - and it still runs in WinPE, where .NET-based launchers cannot.</p>
+    <p class="table-date">Comparison as of December 2026.</p>
+  </div></section>
+  <section class="section section-alt"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why a native launcher matters in WinPE</h2><p class="section-sub reveal">In a rescue environment every dependency counts. This launcher asks the machine for nothing.</p></div>
+    <div class="prose-grid">
+      <article class="card prose-card reveal"><h3>Zero footprint on the bench</h3><p>Nothing is installed and nothing touches the registry: unplug the drive and the machine is as it was.</p></article>
+      <article class="card prose-card reveal"><h3>One list, two worlds</h3><p>The same tool list, groups and shortcuts you set up in Windows are waiting in WinPE.</p></article>
+      <article class="card prose-card reveal"><h3>Ready in seconds</h3><p>Copy the folder to the USB drive and start - there is no setup step to repeat on each machine.</p></article>
+      <article class="card prose-card reveal"><h3>Finds things fast</h3><p>Ctrl+Q quick search and Ctrl+F filtering narrow a hundred tools down in a couple of keystrokes.</p></article>
+      <article class="card prose-card reveal"><h3>Safe to edit</h3><p>An accidental edit is hard to lose: the last ten profile versions are kept as timestamped backups.</p></article>
+    </div>
+  </div></section>
+  <section class="section" id="faq"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Questions about the WinPE launcher</h2></div>
+    <div class="faq">
+      <details class="faq-item reveal" open><summary>Does WinPE include .NET?</summary><p>No. WinPE ships with a minimal set of components and .NET is not among them; a launcher that needs the .NET runtime cannot start there.</p></details>
+      <details class="faq-item reveal"><summary>Do I need a separate profile for WinPE?</summary><p>Only if you want one. A single profile works in both environments; per-item flags let you show or hide tools for WinPE or for 64-bit only.</p></details>
+      <details class="faq-item reveal"><summary>Which WinPE versions does it support?</summary><p>64-bit (x64) Windows 10 and 11 based WinPE images - the Launcher is a native Win64 executable.</p></details>
+      <details class="faq-item reveal"><summary>Can it run straight from the USB drive?</summary><p>Yes. Start the EXE from the drive; its settings and the profile stay next to it, so no installation step is involved.</p></details>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Take one tool list from Windows into WinPE</h2></div>
+    <p class="prose-body">Try CPC MInst Launcher or see the full feature list.</p>
+    <p class="prose-body"><a href="/launcher">CPC MInst Launcher details</a> - <a href="/download">Free download</a></p>
+  </div></section>`
+}));
+
+write('portable-windows-launcher.html', page({
+  title: 'Portable Windows Launcher - no .NET, quick launcher, WinPE | CPC Utils',
+  description: 'Portable Windows launcher: one native Win64 EXE (about 1.3 MB), no .NET, no installer, no registry. Ctrl+Q quick launcher with 250+ commands, a calculator, Start menu search - and it opens in WinPE.',
+  canonical: SITE + '/portable-windows-launcher',
+  ld: articleLd('portable-windows-launcher', 'Portable Windows launcher - one native EXE, no installation', 'Portable Windows launcher: one native Win64 EXE, no .NET, no installer, no registry; Ctrl+Q quick launcher with 250+ commands and a calculator; runs from USB, a network share and in WinPE.'),
+  content: `<section class="page-head"><div class="wrap">
+    <h1>Portable Windows launcher - one native EXE, no installation</h1>
+    <p class="lead">A portable Windows launcher needs nothing from the system it runs on: no setup, no registry entries, no runtime. CPC MInst Launcher is built that way - the executable, its settings and the tool list sit in one folder, so a USB drive, a network share or a rescue image carries the whole thing with it. It is also the lightweight alternative to .NET-based launchers: one native Win64 EXE of about 1.3 MB, with a Ctrl+Q quick launcher, 250+ built-in commands and a calculator.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <figure class="guide-fig"><img src="/assets/img/launcher-main.webp" alt="Portable Windows launcher - CPC MInst Launcher window with a grouped tool list"><figcaption>The whole folder travels: the executable, ui.dat and the INI profiles live together.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">What makes a Windows launcher truly portable</h2></div>
+    <ul class="article-list">
+      <li><strong>No installation, no runtime:</strong> a single native Win64 EXE of about 1.3 MB - no .NET, no Visual C++ redistributable, no setup.</li>
+      <li><strong>Settings next to the executable:</strong> ui.dat (window, language, launch behavior) and the INI profiles live in the same folder; on read-only media the launcher falls back to %TEMP%\\MInst\\ .</li>
+      <li><strong>Move the folder freely:</strong> another PC, a USB stick, a mapped network drive or a WinPE image - groups and shortcuts stay as arranged.</li>
+      <li><strong>No registry writes:</strong> nothing is left behind on a machine after you unplug the drive.</li>
+    </ul>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Installed launchers vs CPC MInst Launcher (portable use)</h2></div>
+    <div class="cmp-wrap"><table class="cmp-table"><thead><tr><th>Aspect</th><th>Typical launchers (Flow Launcher, PowerToys Run, Biniware Run)</th><th>CPC MInst Launcher</th></tr></thead><tbody>
+      <tr><td>Installation</td><td>Installer-driven (PowerToys, Flow Launcher) or .NET-based; portable use varies by launcher.</td><td>Unpack the folder and run the EXE: no installer, no .NET, nothing to set up.</td></tr>
+      <tr><td>Where the settings live</td><td>In the installed user's profile or application data (launcher-dependent).</td><td>In ui.dat and the INI profiles next to the executable, so they travel with the folder.</td></tr>
+      <tr><td>USB, network share and WinPE</td><td>Varies by tool; .NET-based launchers cannot start in WinPE.</td><td>Runs from a USB drive, a network share or a WinPE image; on read-only media settings go to %TEMP%\\MInst\\ .</td></tr>
+      <tr><td>Profile compatibility</td><td>Own profile format.</td><td>Keeps the MInstAll .ini format: copy an old profile in and it works straight away.</td></tr>
+    </tbody></table></div>
+    <p class="hint" style="margin-top:14px">The comparison assumes a standard desktop install; portable behaviour depends on the launcher. CPC MInst Launcher only launches what is already on the disk - it does not install programs.</p>
+    <p class="table-date">Comparison as of December 2026.</p>
+  </div></section>
+  <section class="section section-alt"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Flow Launcher and PowerToys Run alternative - a lightweight Windows launcher without .NET</h2><p class="section-sub reveal">Flow Launcher and PowerToys Run are good at what they do, but both bring .NET and an installation with them. CPC MInst Launcher goes for the same everyday job with one native Win64 executable: a grouped list of your programs, Ctrl+Q quick search and Ctrl+F filtering in a single window, with no runtime to load.</p></div>
+    <div class="prose-grid">
+      <article class="card prose-card reveal"><h3>No .NET runtime and no installer</h3><p>The whole launcher is one executable you can drop into any folder.</p></article>
+      <article class="card prose-card reveal"><h3>Grouped list with quick search</h3><p>A grouped list keeps rarely used tools in sight; Ctrl+Q Beacon and Ctrl+F narrow the same list as you type.</p></article>
+      <article class="card prose-card reveal"><h3>Runs where .NET launchers cannot</h3><p>Copy the folder and open it in WinPE as well - the .NET-based alternatives never start there.</p></article>
+      <article class="card prose-card reveal"><h3>Keyboard-first, 12 languages</h3><p>12 interface languages; Ctrl+Q brings up search from anywhere in the window.</p></article>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Flow Launcher, PowerToys Run and Biniware Run vs CPC MInst Launcher</h2></div>
+    <div class="cmp-wrap"><table class="cmp-table"><thead><tr><th>Aspect</th><th>Modern .NET launchers (Flow Launcher, PowerToys Run, Biniware Run)</th><th>CPC MInst Launcher</th></tr></thead><tbody>
+      <tr><td>Runtime &amp; installation</td><td>.NET apps; PowerToys needs an install and keeps background processes running.</td><td>One native Win64 EXE, no .NET, no installer, no background services.</td></tr>
+      <tr><td>Interface</td><td>Search bar (Flow Launcher, PowerToys Run) or a floating popup (Biniware Run)</td><td>Grouped tool list, Ctrl+Q quick search and Ctrl+F filtering in one window.</td></tr>
+      <tr><td>Portability &amp; WinPE</td><td>Each tool is different; Flow Launcher and PowerToys Run need .NET, so WinPE is out.</td><td>Runs from a folder on a USB drive; the same list opens in WinPE where .NET is absent.</td></tr>
+      <tr><td>What it is for</td><td>Plugin ecosystems and system utilities (Flow Launcher plugins, PowerToys tools).</td><td>Launching programs, folders and service tools fast; it does not try to copy PowerToys' built-in tools or Flow Launcher's plugin library.</td></tr>
+    </tbody></table></div>
+    <p class="hint" style="margin-top:14px">This comparison is about launching programs. For screen zoning, a colour picker or plugins, keep PowerToys or Flow Launcher - CPC MInst Launcher does not replace those.</p>
+    <p class="table-date">Comparison as of December 2026.</p>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Windows launcher and quick launcher for your programs</h2></div>
+    <p class="prose-body">A Windows launcher is the single window from which you start what you use: programs, folders, service tools. CPC MInst Launcher keeps your own list grouped and reorderable, and its Ctrl+Q quick launcher finds an item, runs a system command, evaluates an expression or searches the web without closing what is on screen.</p>
+    <ol class="article-list">
+      <li><strong>Build your list.</strong> Add the EXEs and folders you use, and sort them into groups and virtual folders. The layout is independent of where the files sit on disk.</li>
+      <li><strong>Press Ctrl+Q and start typing.</strong> The quick launcher appears over the active window and filters as you type: your items, Start menu applications and Windows tool shortcuts in the same list.</li>
+      <li><strong>Pick, run or calculate.</strong> Enter starts the highlighted item. Type &gt; before a command to run it (Enter in cmd, Ctrl+Enter in PowerShell), or type an expression and read the result.</li>
+    </ol>
+    <figure class="guide-fig"><img src="/assets/img/launcher-search-calc.webp" alt="Windows launcher calculator: the quick launcher evaluating an expression"><figcaption>Ctrl+Q in action: type an expression and the result is a row; commands and programs work the same way.</figcaption></figure>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Inside the Ctrl+Q quick launcher</h2></div>
+    <div class="prose-grid">
+      <article class="card prose-card reveal"><h3>250+ command templates</h3><p>Network (ipconfig, ping, tracert, netsh), disk (chkdsk, diskpart, fsutil), system (sfc, DISM, systeminfo, tasklist) and PowerShell one-liners, each with a plain description.</p></article>
+      <article class="card prose-card reveal"><h3>Type &gt; and go</h3><p>The '&gt;' prefix turns the box into a command runner: Enter starts cmd.exe with the command, Ctrl+Enter starts PowerShell.</p></article>
+      <article class="card prose-card reveal"><h3>PowerShell without a console</h3><p>Commands like Get-CimInstance Win32_BIOS or Get-BitLockerVolume go to PowerShell; press Ctrl+Enter and read the output in place.</p></article>
+      <article class="card prose-card reveal"><h3>Calculator</h3><p>Type 2+2*10 or (3+5)/2; brackets, percent, powers (^), sqrt, round and abs are understood, and the result appears as a row.</p></article>
+      <article class="card prose-card reveal"><h3>Start menu and web</h3><p>Start menu applications can join the results (a setting); the last row offers a Google search for whatever you typed.</p></article>
+      <article class="card prose-card reveal"><h3>Your own commands</h3><p>Put your command lines in commands.txt next to the EXE: they appear with the built-ins, and the panel rereads the file each time it opens.</p></article>
+      <article class="card prose-card reveal"><h3>System commands with aliases</h3><p>shutdown, restart, BIOS/UEFI, sleep, lock, empty the recycle bin and Explorer, accepted in English and in Hungarian (e.g. kikapcsolas).</p></article>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Start menu and desktop shortcuts vs CPC MInst Launcher</h2></div>
+    <div class="cmp-wrap"><table class="cmp-table"><thead><tr><th>Aspect</th><th>Windows Start menu / desktop shortcuts</th><th>CPC MInst Launcher</th></tr></thead><tbody>
+      <tr><td>Organising programs</td><td>Alphabetical Start menu or pinned tiles; folders mean manual shortcut work.</td><td>Groups, virtual folders and reorderable entries in one window.</td></tr>
+      <tr><td>Finding a program</td><td>Typing in Start, or remembering which shortcut is where.</td><td>Ctrl+Q quick launcher filters as you type; Ctrl+F narrows the open list.</td></tr>
+      <tr><td>Running commands</td><td>Open a console and type the command by hand.</td><td>Type &gt; in the quick launcher: 250+ templates with descriptions; Enter runs in cmd, Ctrl+Enter in PowerShell.</td></tr>
+      <tr><td>Calculator</td><td>Another app or window to open.</td><td>Type the expression in the quick launcher and the result appears inline.</td></tr>
+      <tr><td>Profiles and WinPE</td><td>Tied to the Windows account.</td><td>Own INI profiles; the same folder runs from a USB drive or in WinPE.</td></tr>
+    </tbody></table></div>
+    <p class="hint" style="margin-top:14px">The comparison covers launching only. The Windows Start menu and desktop shortcuts keep working as before; the launcher sits next to them, not instead of them.</p>
+    <p class="table-date">Comparison as of December 2026.</p>
+  </div></section>
+  <section class="section section-alt"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Why a portable launcher is worth it</h2><p class="section-sub reveal">Carry your tools and their list on the same drive: no installation, no admin rights, no leftovers.</p></div>
+    <div class="prose-grid">
+      <article class="card prose-card reveal"><h3>Plug in, open, go</h3><p>The folder is the installation: the executable, the settings and the tool list already fit together.</p></article>
+      <article class="card prose-card reveal"><h3>No admin rights, no registry</h3><p>Run it on a locked-down machine without asking anyone for permission or leaving a trace.</p></article>
+      <article class="card prose-card reveal"><h3>Read-only media welcome</h3><p>CD/DVD or a locked USB stick: when the folder cannot be written, settings fall back to %TEMP%\\MInst\\ .</p></article>
+      <article class="card prose-card reveal"><h3>Same list everywhere</h3><p>Groups, virtual folders and shortcuts stay as you arranged them on every PC you plug into.</p></article>
+      <article class="card prose-card reveal"><h3>Your old profile still works</h3><p>Point it at an existing collection: no conversion step, no rebuilding.</p></article>
+    </div>
+  </div></section>
+  <section class="section" id="faq"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Questions about the portable and lightweight launcher</h2></div>
+    <div class="faq">
+      <details class="faq-item reveal" open><summary>What makes a launcher portable?</summary><p>It runs without installation and keeps its settings and tool list next to the executable, so the whole folder can be copied anywhere.</p></details>
+      <details class="faq-item reveal"><summary>Can I use it from a read-only USB drive or CD?</summary><p>Yes. When the media cannot be written, the launcher stores its temporary settings in %TEMP%\\MInst\\ instead.</p></details>
+      <details class="faq-item reveal"><summary>Does it write to the Windows registry?</summary><p>No. Settings live in ui.dat and the INI profiles in the program folder.</p></details>
+      <details class="faq-item reveal"><summary>Can I move my existing MInstAll profile?</summary><p>Yes - the MInstAll .ini format is read and written directly, so an old collection opens without rebuilding.</p></details>
+      <details class="faq-item reveal"><summary>Does it work from a network share?</summary><p>Yes; run the EXE from the share and the settings stay beside it in the same folder.</p></details>
+      <details class="faq-item reveal"><summary>Does it need .NET?</summary><p>No. It is a native Win64 executable; nothing else needs to be installed on the machine.</p></details>
+      <details class="faq-item reveal"><summary>Is it a Flow Launcher or PowerToys Run replacement?</summary><p>For starting programs, folders and tools, yes. If you depend on Flow Launcher's plugins or PowerToys' utilities, keep those; this launcher covers only the launching part.</p></details>
+      <details class="faq-item reveal"><summary>What is a Windows quick launcher?</summary><p>A small panel that opens with a hotkey (Ctrl+Q here) over any window, where you type a few letters and press Enter to start a program, run a command or calculate something.</p></details>
+      <details class="faq-item reveal"><summary>Does it replace the Start menu?</summary><p>No. It launches what you put in its list and leaves the Start menu, desktop shortcuts and the taskbar untouched.</p></details>
+      <details class="faq-item reveal"><summary>Can I run PowerShell from it?</summary><p>Yes: type &gt; to enter command mode, then Ctrl+Enter starts the command in PowerShell instead of cmd.</p></details>
+      <details class="faq-item reveal"><summary>Does it work in WinPE?</summary><p>Yes - that is one reason it is a native EXE: it starts where .NET-based launchers cannot.</p></details>
+      <details class="faq-item reveal"><summary>Is it free?</summary><p>The free edition is fully usable. A lifetime PRO licence is optional; the pricing page lists what it adds.</p></details>
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2 class="reveal">Try a portable Windows launcher without installation</h2></div>
+    <p class="prose-body">Explore the full feature list or download the portable EXE.</p>
+    <p class="prose-body"><a href="/launcher">CPC MInst Launcher details</a> - <a href="/download">Free download</a></p>
+  </div></section>`
+}));
 
 // ---------- Cikk: Ten minutes to a WinPE launcher (2026-12-30) ----------
 write('winpe-launcher-ten-minutes.html', page({
@@ -1467,13 +1725,13 @@ if (!HU) write('docs/index.html', page({
    Nincs magyar sugo. A HU oldalak kozvetlenul a /docs/ (angol) oldalakra mutatnak,
    a korabbi /hu/docs/ tukor megszunt, a _redirects 301-gyel a /docs/-ra visz. */
 const HU_DOC_NOTE = 'A műszaki dokumentáció jelenleg angol nyelven érhető el.';
-const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
+const urls = ['', 'sfx-builder', 'launcher', '7zip-to-exe', 'winpe-launcher', 'portable-windows-launcher', 'winpe-launcher-ten-minutes', 'extract-7zip-sfx', 'silent-install-without-admin', 'antivirus-flags-sfx-exe', '7zip-sfx-config-txt', 'sfx-vs-msi-vs-nsis', '7zip-sfx-vs-inno-setup-vs-iexpress', 'download', 'buy', 'faq', 'about', 'contact', 'changelog', 'docs/',
     'legal/eula', 'legal/privacy', 'legal/terms', 'legal/refunds', 'legal/third-party']
   .concat(chapters.map(c => 'docs/en/' + c.href.replace(/\.html$/, '')))
   .concat(launcherChapters.map(c => 'docs/launcher/en/' + c.href.replace(/\.html$/, '')));
 const huUrls = urls.filter(u => !u.startsWith('docs') && !u.startsWith('legal') && !['7zip-to-exe', 'winpe-launcher', 'lightweight-windows-launcher', 'portable-windows-launcher', 'windows-launcher'].includes(u) && !EN_ONLY_ARTICLES.includes(u)).map(u => 'hu/' + u);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.concat(huUrls).map(u => `  <url><loc>https://cpcutils.com/${u}</loc></url>`).join('\n')}\n</urlset>\n`);
-write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/hu/7zip-bol-exe /7zip-to-exe 301', '/hu/winpe-gyorsindito /winpe-launcher 301', '/hu/konnyu-windows-gyorsindito /lightweight-windows-launcher 301', '/hu/hordozhato-windows-gyorsindito /portable-windows-launcher 301', '/hu/legal /legal/ 301', '/hu/legal/* /legal/:splat 301', '/hu/docs /docs/ 301', '/hu/docs/* /docs/:splat 301'].concat(EN_ONLY_ARTICLES.flatMap(s => ['/hu/' + s + ' /' + s + ' 301', '/hu/' + s + '/ /' + s + ' 301'])).join('\n') + '\n');
+write('_redirects', ['/docs/en /docs/en/01-what-is-it 301', '/docs/en/ /docs/en/01-what-is-it 301', '/docs/launcher/en /docs/launcher/en/01-what-is-it 301', '/docs/launcher/en/ /docs/launcher/en/01-what-is-it 301', '/lightweight-windows-launcher /portable-windows-launcher 301', '/windows-launcher /portable-windows-launcher 301', '/hu/legal /legal/ 301', '/hu/legal/* /legal/:splat 301', '/hu/docs /docs/ 301', '/hu/docs/* /docs/:splat 301'].concat(EN_ONLY_ARTICLES.flatMap(s => ['/hu/' + s + ' /' + s + ' 301', '/hu/' + s + '/ /' + s + ' 301'])).join('\n') + '\n');
 write('_headers', `/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
